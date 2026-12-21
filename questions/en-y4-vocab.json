@@ -1,0 +1,4610 @@
+[
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Masa lapang",
+"standard": "Kosa kata",
+"id": "en4-s-001",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: hobi",
+"question_mcq": "Pilih ejaan yang betul: hobi",
+"hint": "h _ _ _ _",
+"answer": "hobby",
+"choices": [
+"habby",
+"hobb",
+"hboby",
+"hobby"
+],
+"explanation": "hobby = hobi\nEjaan: H-O-B-B-Y (5 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Masa lapang",
+"standard": "Kosa kata",
+"id": "en4-m-002",
+"input": "choice",
+"question": "Apakah maksud \"hobby\"?",
+"answer": "hobi",
+"choices": [
+"hobi",
+"menyanyi",
+"menari",
+"layang-layang"
+],
+"explanation": "hobby = hobi\nEjaan: H-O-B-B-Y (5 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Masa lapang",
+"standard": "Kosa kata",
+"id": "en4-s-003",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: bola sepak",
+"question_mcq": "Pilih ejaan yang betul: bola sepak",
+"hint": "f _ _ _ _ _ _ _",
+"answer": "football",
+"choices": [
+"fotball",
+"footbll",
+"footboll",
+"football"
+],
+"explanation": "football = bola sepak\nEjaan: F-O-O-T-B-A-L-L (8 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Masa lapang",
+"standard": "Kosa kata",
+"id": "en4-m-004",
+"input": "choice",
+"question": "Apakah maksud \"football\"?",
+"answer": "bola sepak",
+"choices": [
+"berenang",
+"berbasikal",
+"bola sepak",
+"muzik"
+],
+"explanation": "football = bola sepak\nEjaan: F-O-O-T-B-A-L-L (8 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Masa lapang",
+"standard": "Kosa kata",
+"id": "en4-s-005",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: berenang",
+"question_mcq": "Pilih ejaan yang betul: berenang",
+"hint": "s _ _ _ _ _ _ _",
+"answer": "swimming",
+"choices": [
+"swiming",
+"swimimng",
+"swimming",
+"swimmin"
+],
+"explanation": "swimming = berenang\nEjaan: S-W-I-M-M-I-N-G (8 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Masa lapang",
+"standard": "Kosa kata",
+"id": "en4-m-006",
+"input": "choice",
+"question": "Apakah maksud \"swimming\"?",
+"answer": "berenang",
+"choices": [
+"taman",
+"berenang",
+"berkelah",
+"permainan"
+],
+"explanation": "swimming = berenang\nEjaan: S-W-I-M-M-I-N-G (8 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Masa lapang",
+"standard": "Kosa kata",
+"id": "en4-s-007",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: membaca",
+"question_mcq": "Pilih ejaan yang betul: membaca",
+"hint": "r _ _ _ _ _ _",
+"answer": "reading",
+"choices": [
+"reading",
+"rading",
+"readinng",
+"readin"
+],
+"explanation": "reading = membaca\nEjaan: R-E-A-D-I-N-G (7 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Masa lapang",
+"standard": "Kosa kata",
+"id": "en4-m-008",
+"input": "choice",
+"question": "Apakah maksud \"reading\"?",
+"answer": "membaca",
+"choices": [
+"berkelah",
+"menari",
+"hujung minggu",
+"membaca"
+],
+"explanation": "reading = membaca\nEjaan: R-E-A-D-I-N-G (7 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Masa lapang",
+"standard": "Kosa kata",
+"id": "en4-s-009",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: melukis",
+"question_mcq": "Pilih ejaan yang betul: melukis",
+"hint": "d _ _ _ _ _ _",
+"answer": "drawing",
+"choices": [
+"drawiing",
+"driwing",
+"drawing",
+"drawng"
+],
+"explanation": "drawing = melukis\nEjaan: D-R-A-W-I-N-G (7 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Masa lapang",
+"standard": "Kosa kata",
+"id": "en4-m-010",
+"input": "choice",
+"question": "Apakah maksud \"drawing\"?",
+"answer": "melukis",
+"choices": [
+"bola sepak",
+"membaca",
+"muzik",
+"melukis"
+],
+"explanation": "drawing = melukis\nEjaan: D-R-A-W-I-N-G (7 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Masa lapang",
+"standard": "Kosa kata",
+"id": "en4-s-011",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: berbasikal",
+"question_mcq": "Pilih ejaan yang betul: berbasikal",
+"hint": "c _ _ _ _ _ _",
+"answer": "cycling",
+"choices": [
+"cyclling",
+"cycling",
+"cyclinge",
+"cyclyng"
+],
+"explanation": "cycling = berbasikal\nEjaan: C-Y-C-L-I-N-G (7 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Masa lapang",
+"standard": "Kosa kata",
+"id": "en4-m-012",
+"input": "choice",
+"question": "Apakah maksud \"cycling\"?",
+"answer": "berbasikal",
+"choices": [
+"bola sepak",
+"berbasikal",
+"melukis",
+"hobi"
+],
+"explanation": "cycling = berbasikal\nEjaan: C-Y-C-L-I-N-G (7 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Masa lapang",
+"standard": "Kosa kata",
+"id": "en4-s-013",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: muzik",
+"question_mcq": "Pilih ejaan yang betul: muzik",
+"hint": "m _ _ _ _",
+"answer": "music",
+"choices": [
+"music",
+"musice",
+"muic",
+"muusic"
+],
+"explanation": "music = muzik\nEjaan: M-U-S-I-C (5 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Masa lapang",
+"standard": "Kosa kata",
+"id": "en4-m-014",
+"input": "choice",
+"question": "Apakah maksud \"music\"?",
+"answer": "muzik",
+"choices": [
+"muzik",
+"teka-teki",
+"bola sepak",
+"melukis"
+],
+"explanation": "music = muzik\nEjaan: M-U-S-I-C (5 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Masa lapang",
+"standard": "Kosa kata",
+"id": "en4-s-015",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: gitar",
+"question_mcq": "Pilih ejaan yang betul: gitar",
+"hint": "g _ _ _ _ _",
+"answer": "guitar",
+"choices": [
+"guiar",
+"giutar",
+"guitar",
+"gutiar"
+],
+"explanation": "guitar = gitar\nEjaan: G-U-I-T-A-R (6 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Masa lapang",
+"standard": "Kosa kata",
+"id": "en4-m-016",
+"input": "choice",
+"question": "Apakah maksud \"guitar\"?",
+"answer": "gitar",
+"choices": [
+"taman",
+"muzik",
+"gitar",
+"berbasikal"
+],
+"explanation": "guitar = gitar\nEjaan: G-U-I-T-A-R (6 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Masa lapang",
+"standard": "Kosa kata",
+"id": "en4-s-017",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: teka-teki",
+"question_mcq": "Pilih ejaan yang betul: teka-teki",
+"hint": "p _ _ _ _ _",
+"answer": "puzzle",
+"choices": [
+"puzle",
+"puzzl",
+"puzzle",
+"puzze"
+],
+"explanation": "puzzle = teka-teki\nEjaan: P-U-Z-Z-L-E (6 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Masa lapang",
+"standard": "Kosa kata",
+"id": "en4-m-018",
+"input": "choice",
+"question": "Apakah maksud \"puzzle\"?",
+"answer": "teka-teki",
+"choices": [
+"bola sepak",
+"teka-teki",
+"layang-layang",
+"gitar"
+],
+"explanation": "puzzle = teka-teki\nEjaan: P-U-Z-Z-L-E (6 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Masa lapang",
+"standard": "Kosa kata",
+"id": "en4-s-019",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: layang-layang",
+"question_mcq": "Pilih ejaan yang betul: layang-layang",
+"hint": "k _ _ _",
+"answer": "kite",
+"choices": [
+"kie",
+"kote",
+"kite",
+"kiti"
+],
+"explanation": "kite = layang-layang\nEjaan: K-I-T-E (4 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Masa lapang",
+"standard": "Kosa kata",
+"id": "en4-m-020",
+"input": "choice",
+"question": "Apakah maksud \"kite\"?",
+"answer": "layang-layang",
+"choices": [
+"menari",
+"berbasikal",
+"layang-layang",
+"hobi"
+],
+"explanation": "kite = layang-layang\nEjaan: K-I-T-E (4 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Masa lapang",
+"standard": "Kosa kata",
+"id": "en4-s-021",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: hujung minggu",
+"question_mcq": "Pilih ejaan yang betul: hujung minggu",
+"hint": "w _ _ _ _ _ _",
+"answer": "weekend",
+"choices": [
+"wekend",
+"weeekend",
+"weekend",
+"weekand"
+],
+"explanation": "weekend = hujung minggu\nEjaan: W-E-E-K-E-N-D (7 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Masa lapang",
+"standard": "Kosa kata",
+"id": "en4-m-022",
+"input": "choice",
+"question": "Apakah maksud \"weekend\"?",
+"answer": "hujung minggu",
+"choices": [
+"taman",
+"hujung minggu",
+"berkelah",
+"permainan"
+],
+"explanation": "weekend = hujung minggu\nEjaan: W-E-E-K-E-N-D (7 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Masa lapang",
+"standard": "Kosa kata",
+"id": "en4-s-023",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: taman",
+"question_mcq": "Pilih ejaan yang betul: taman",
+"hint": "p _ _ _",
+"answer": "park",
+"choices": [
+"park",
+"prak",
+"prk",
+"parke"
+],
+"explanation": "park = taman\nEjaan: P-A-R-K (4 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Masa lapang",
+"standard": "Kosa kata",
+"id": "en4-m-024",
+"input": "choice",
+"question": "Apakah maksud \"park\"?",
+"answer": "taman",
+"choices": [
+"taman",
+"berbasikal",
+"muzik",
+"permainan"
+],
+"explanation": "park = taman\nEjaan: P-A-R-K (4 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Masa lapang",
+"standard": "Kosa kata",
+"id": "en4-s-025",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: menari",
+"question_mcq": "Pilih ejaan yang betul: menari",
+"hint": "d _ _ _ _",
+"answer": "dance",
+"choices": [
+"daance",
+"dane",
+"dance",
+"danc"
+],
+"explanation": "dance = menari\nEjaan: D-A-N-C-E (5 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Masa lapang",
+"standard": "Kosa kata",
+"id": "en4-m-026",
+"input": "choice",
+"question": "Apakah maksud \"dance\"?",
+"answer": "menari",
+"choices": [
+"menari",
+"berkelah",
+"gitar",
+"permainan"
+],
+"explanation": "dance = menari\nEjaan: D-A-N-C-E (5 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Masa lapang",
+"standard": "Kosa kata",
+"id": "en4-s-027",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: menyanyi",
+"question_mcq": "Pilih ejaan yang betul: menyanyi",
+"hint": "s _ _ _",
+"answer": "sing",
+"choices": [
+"sing",
+"singe",
+"sinng",
+"snig"
+],
+"explanation": "sing = menyanyi\nEjaan: S-I-N-G (4 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Masa lapang",
+"standard": "Kosa kata",
+"id": "en4-m-028",
+"input": "choice",
+"question": "Apakah maksud \"sing\"?",
+"answer": "menyanyi",
+"choices": [
+"layang-layang",
+"berkelah",
+"hobi",
+"menyanyi"
+],
+"explanation": "sing = menyanyi\nEjaan: S-I-N-G (4 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Masa lapang",
+"standard": "Kosa kata",
+"id": "en4-s-029",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: berkelah",
+"question_mcq": "Pilih ejaan yang betul: berkelah",
+"hint": "p _ _ _ _ _",
+"answer": "picnic",
+"choices": [
+"picniic",
+"pincic",
+"picnic",
+"picni"
+],
+"explanation": "picnic = berkelah\nEjaan: P-I-C-N-I-C (6 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Masa lapang",
+"standard": "Kosa kata",
+"id": "en4-m-030",
+"input": "choice",
+"question": "Apakah maksud \"picnic\"?",
+"answer": "berkelah",
+"choices": [
+"bola sepak",
+"berkelah",
+"hobi",
+"taman"
+],
+"explanation": "picnic = berkelah\nEjaan: P-I-C-N-I-C (6 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Masa lapang",
+"standard": "Kosa kata",
+"id": "en4-s-031",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: permainan",
+"question_mcq": "Pilih ejaan yang betul: permainan",
+"hint": "g _ _ _",
+"answer": "game",
+"choices": [
+"gae",
+"gaem",
+"gmae",
+"game"
+],
+"explanation": "game = permainan\nEjaan: G-A-M-E (4 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Masa lapang",
+"standard": "Kosa kata",
+"id": "en4-m-032",
+"input": "choice",
+"question": "Apakah maksud \"game\"?",
+"answer": "permainan",
+"choices": [
+"permainan",
+"hobi",
+"menari",
+"teka-teki"
+],
+"explanation": "game = permainan\nEjaan: G-A-M-E (4 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Haiwan",
+"standard": "Kosa kata",
+"id": "en4-s-033",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: harimau",
+"question_mcq": "Pilih ejaan yang betul: harimau",
+"hint": "t _ _ _ _",
+"answer": "tiger",
+"choices": [
+"tiger",
+"tigere",
+"tuger",
+"tige"
+],
+"explanation": "tiger = harimau\nEjaan: T-I-G-E-R (5 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Haiwan",
+"standard": "Kosa kata",
+"id": "en4-m-034",
+"input": "choice",
+"question": "Apakah maksud \"tiger\"?",
+"answer": "harimau",
+"choices": [
+"singa",
+"harimau",
+"ikan paus",
+"gajah"
+],
+"explanation": "tiger = harimau\nEjaan: T-I-G-E-R (5 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Haiwan",
+"standard": "Kosa kata",
+"id": "en4-s-035",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: gajah",
+"question_mcq": "Pilih ejaan yang betul: gajah",
+"hint": "e _ _ _ _ _ _ _",
+"answer": "elephant",
+"choices": [
+"elephante",
+"elephant",
+"elpehant",
+"elepahnt"
+],
+"explanation": "elephant = gajah\nEjaan: E-L-E-P-H-A-N-T (8 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Haiwan",
+"standard": "Kosa kata",
+"id": "en4-m-036",
+"input": "choice",
+"question": "Apakah maksud \"elephant\"?",
+"answer": "gajah",
+"choices": [
+"ikan paus",
+"burung hantu",
+"gajah",
+"kambing"
+],
+"explanation": "elephant = gajah\nEjaan: E-L-E-P-H-A-N-T (8 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Haiwan",
+"standard": "Kosa kata",
+"id": "en4-s-037",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: monyet",
+"question_mcq": "Pilih ejaan yang betul: monyet",
+"hint": "m _ _ _ _ _",
+"answer": "monkey",
+"choices": [
+"mnkey",
+"money",
+"monkey",
+"mnokey"
+],
+"explanation": "monkey = monyet\nEjaan: M-O-N-K-E-Y (6 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Haiwan",
+"standard": "Kosa kata",
+"id": "en4-m-038",
+"input": "choice",
+"question": "Apakah maksud \"monkey\"?",
+"answer": "monyet",
+"choices": [
+"kambing",
+"burung kakak tua",
+"monyet",
+"arnab"
+],
+"explanation": "monkey = monyet\nEjaan: M-O-N-K-E-Y (6 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Haiwan",
+"standard": "Kosa kata",
+"id": "en4-s-039",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: penyu",
+"question_mcq": "Pilih ejaan yang betul: penyu",
+"hint": "t _ _ _ _ _",
+"answer": "turtle",
+"choices": [
+"turtle",
+"turtl",
+"trtle",
+"turtlo"
+],
+"explanation": "turtle = penyu\nEjaan: T-U-R-T-L-E (6 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Haiwan",
+"standard": "Kosa kata",
+"id": "en4-m-040",
+"input": "choice",
+"question": "Apakah maksud \"turtle\"?",
+"answer": "penyu",
+"choices": [
+"kambing",
+"penyu",
+"ikan paus",
+"katak"
+],
+"explanation": "turtle = penyu\nEjaan: T-U-R-T-L-E (6 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Haiwan",
+"standard": "Kosa kata",
+"id": "en4-s-041",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: buaya",
+"question_mcq": "Pilih ejaan yang betul: buaya",
+"hint": "c _ _ _ _ _ _ _ _",
+"answer": "crocodile",
+"choices": [
+"crocadile",
+"croccodile",
+"croodile",
+"crocodile"
+],
+"explanation": "crocodile = buaya\nEjaan: C-R-O-C-O-D-I-L-E (9 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Haiwan",
+"standard": "Kosa kata",
+"id": "en4-m-042",
+"input": "choice",
+"question": "Apakah maksud \"crocodile\"?",
+"answer": "buaya",
+"choices": [
+"ikan paus",
+"buaya",
+"rama-rama",
+"burung kakak tua"
+],
+"explanation": "crocodile = buaya\nEjaan: C-R-O-C-O-D-I-L-E (9 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Haiwan",
+"standard": "Kosa kata",
+"id": "en4-s-043",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: ular",
+"question_mcq": "Pilih ejaan yang betul: ular",
+"hint": "s _ _ _ _",
+"answer": "snake",
+"choices": [
+"snake",
+"snak",
+"snke",
+"snnake"
+],
+"explanation": "snake = ular\nEjaan: S-N-A-K-E (5 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Haiwan",
+"standard": "Kosa kata",
+"id": "en4-m-044",
+"input": "choice",
+"question": "Apakah maksud \"snake\"?",
+"answer": "ular",
+"choices": [
+"harimau",
+"ular",
+"arnab",
+"ikan paus"
+],
+"explanation": "snake = ular\nEjaan: S-N-A-K-E (5 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Haiwan",
+"standard": "Kosa kata",
+"id": "en4-s-045",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: arnab",
+"question_mcq": "Pilih ejaan yang betul: arnab",
+"hint": "r _ _ _ _ _",
+"answer": "rabbit",
+"choices": [
+"rabbiit",
+"rabbit",
+"rabbite",
+"rabbitt"
+],
+"explanation": "rabbit = arnab\nEjaan: R-A-B-B-I-T (6 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Haiwan",
+"standard": "Kosa kata",
+"id": "en4-m-046",
+"input": "choice",
+"question": "Apakah maksud \"rabbit\"?",
+"answer": "arnab",
+"choices": [
+"arnab",
+"harimau",
+"monyet",
+"buaya"
+],
+"explanation": "rabbit = arnab\nEjaan: R-A-B-B-I-T (6 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Haiwan",
+"standard": "Kosa kata",
+"id": "en4-s-047",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: burung kakak tua",
+"question_mcq": "Pilih ejaan yang betul: burung kakak tua",
+"hint": "p _ _ _ _ _",
+"answer": "parrot",
+"choices": [
+"parro",
+"parrote",
+"parrot",
+"parrott"
+],
+"explanation": "parrot = burung kakak tua\nEjaan: P-A-R-R-O-T (6 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Haiwan",
+"standard": "Kosa kata",
+"id": "en4-m-048",
+"input": "choice",
+"question": "Apakah maksud \"parrot\"?",
+"answer": "burung kakak tua",
+"choices": [
+"burung kakak tua",
+"monyet",
+"kuda",
+"ular"
+],
+"explanation": "parrot = burung kakak tua\nEjaan: P-A-R-R-O-T (6 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Haiwan",
+"standard": "Kosa kata",
+"id": "en4-s-049",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: rama-rama",
+"question_mcq": "Pilih ejaan yang betul: rama-rama",
+"hint": "b _ _ _ _ _ _ _ _",
+"answer": "butterfly",
+"choices": [
+"butterfyl",
+"butterfly",
+"bitterfly",
+"butetrfly"
+],
+"explanation": "butterfly = rama-rama\nEjaan: B-U-T-T-E-R-F-L-Y (9 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Haiwan",
+"standard": "Kosa kata",
+"id": "en4-m-050",
+"input": "choice",
+"question": "Apakah maksud \"butterfly\"?",
+"answer": "rama-rama",
+"choices": [
+"singa",
+"rama-rama",
+"penyu",
+"ular"
+],
+"explanation": "butterfly = rama-rama\nEjaan: B-U-T-T-E-R-F-L-Y (9 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Haiwan",
+"standard": "Kosa kata",
+"id": "en4-s-051",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: ikan paus",
+"question_mcq": "Pilih ejaan yang betul: ikan paus",
+"hint": "w _ _ _ _",
+"answer": "whale",
+"choices": [
+"whali",
+"whal",
+"whale",
+"whae"
+],
+"explanation": "whale = ikan paus\nEjaan: W-H-A-L-E (5 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Haiwan",
+"standard": "Kosa kata",
+"id": "en4-m-052",
+"input": "choice",
+"question": "Apakah maksud \"whale\"?",
+"answer": "ikan paus",
+"choices": [
+"gajah",
+"ikan paus",
+"ular",
+"monyet"
+],
+"explanation": "whale = ikan paus\nEjaan: W-H-A-L-E (5 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Haiwan",
+"standard": "Kosa kata",
+"id": "en4-s-053",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: katak",
+"question_mcq": "Pilih ejaan yang betul: katak",
+"hint": "f _ _ _",
+"answer": "frog",
+"choices": [
+"froog",
+"frrog",
+"forg",
+"frog"
+],
+"explanation": "frog = katak\nEjaan: F-R-O-G (4 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Haiwan",
+"standard": "Kosa kata",
+"id": "en4-m-054",
+"input": "choice",
+"question": "Apakah maksud \"frog\"?",
+"answer": "katak",
+"choices": [
+"harimau",
+"kuda",
+"katak",
+"arnab"
+],
+"explanation": "frog = katak\nEjaan: F-R-O-G (4 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Haiwan",
+"standard": "Kosa kata",
+"id": "en4-s-055",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: labah-labah",
+"question_mcq": "Pilih ejaan yang betul: labah-labah",
+"hint": "s _ _ _ _ _",
+"answer": "spider",
+"choices": [
+"spider",
+"spidir",
+"sipder",
+"sider"
+],
+"explanation": "spider = labah-labah\nEjaan: S-P-I-D-E-R (6 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Haiwan",
+"standard": "Kosa kata",
+"id": "en4-m-056",
+"input": "choice",
+"question": "Apakah maksud \"spider\"?",
+"answer": "labah-labah",
+"choices": [
+"labah-labah",
+"arnab",
+"ular",
+"katak"
+],
+"explanation": "spider = labah-labah\nEjaan: S-P-I-D-E-R (6 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Haiwan",
+"standard": "Kosa kata",
+"id": "en4-s-057",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: singa",
+"question_mcq": "Pilih ejaan yang betul: singa",
+"hint": "l _ _ _",
+"answer": "lion",
+"choices": [
+"lion",
+"liion",
+"lionn",
+"liin"
+],
+"explanation": "lion = singa\nEjaan: L-I-O-N (4 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Haiwan",
+"standard": "Kosa kata",
+"id": "en4-m-058",
+"input": "choice",
+"question": "Apakah maksud \"lion\"?",
+"answer": "singa",
+"choices": [
+"burung hantu",
+"arnab",
+"singa",
+"harimau"
+],
+"explanation": "lion = singa\nEjaan: L-I-O-N (4 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Haiwan",
+"standard": "Kosa kata",
+"id": "en4-s-059",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: burung hantu",
+"question_mcq": "Pilih ejaan yang betul: burung hantu",
+"hint": "o _ _",
+"answer": "owl",
+"choices": [
+"owll",
+"owwl",
+"owle",
+"owl"
+],
+"explanation": "owl = burung hantu\nEjaan: O-W-L (3 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Haiwan",
+"standard": "Kosa kata",
+"id": "en4-m-060",
+"input": "choice",
+"question": "Apakah maksud \"owl\"?",
+"answer": "burung hantu",
+"choices": [
+"buaya",
+"katak",
+"burung hantu",
+"kuda"
+],
+"explanation": "owl = burung hantu\nEjaan: O-W-L (3 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Haiwan",
+"standard": "Kosa kata",
+"id": "en4-s-061",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: kuda",
+"question_mcq": "Pilih ejaan yang betul: kuda",
+"hint": "h _ _ _ _",
+"answer": "horse",
+"choices": [
+"hors",
+"hosre",
+"horse",
+"hore"
+],
+"explanation": "horse = kuda\nEjaan: H-O-R-S-E (5 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Haiwan",
+"standard": "Kosa kata",
+"id": "en4-m-062",
+"input": "choice",
+"question": "Apakah maksud \"horse\"?",
+"answer": "kuda",
+"choices": [
+"buaya",
+"kuda",
+"labah-labah",
+"gajah"
+],
+"explanation": "horse = kuda\nEjaan: H-O-R-S-E (5 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Haiwan",
+"standard": "Kosa kata",
+"id": "en4-s-063",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: kambing",
+"question_mcq": "Pilih ejaan yang betul: kambing",
+"hint": "g _ _ _",
+"answer": "goat",
+"choices": [
+"gota",
+"gooat",
+"goat",
+"goit"
+],
+"explanation": "goat = kambing\nEjaan: G-O-A-T (4 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Haiwan",
+"standard": "Kosa kata",
+"id": "en4-m-064",
+"input": "choice",
+"question": "Apakah maksud \"goat\"?",
+"answer": "kambing",
+"choices": [
+"burung hantu",
+"ikan paus",
+"singa",
+"kambing"
+],
+"explanation": "goat = kambing\nEjaan: G-O-A-T (4 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Makanan",
+"standard": "Kosa kata",
+"id": "en4-s-065",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: nasi",
+"question_mcq": "Pilih ejaan yang betul: nasi",
+"hint": "r _ _ _",
+"answer": "rice",
+"choices": [
+"ric",
+"rcie",
+"ricee",
+"rice"
+],
+"explanation": "rice = nasi\nEjaan: R-I-C-E (4 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Makanan",
+"standard": "Kosa kata",
+"id": "en4-m-066",
+"input": "choice",
+"question": "Apakah maksud \"rice\"?",
+"answer": "nasi",
+"choices": [
+"sarapan",
+"mi",
+"nasi",
+"sayur"
+],
+"explanation": "rice = nasi\nEjaan: R-I-C-E (4 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Makanan",
+"standard": "Kosa kata",
+"id": "en4-s-067",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: roti",
+"question_mcq": "Pilih ejaan yang betul: roti",
+"hint": "b _ _ _ _",
+"answer": "bread",
+"choices": [
+"bread",
+"breud",
+"breaad",
+"brea"
+],
+"explanation": "bread = roti\nEjaan: B-R-E-A-D (5 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Makanan",
+"standard": "Kosa kata",
+"id": "en4-m-068",
+"input": "choice",
+"question": "Apakah maksud \"bread\"?",
+"answer": "roti",
+"choices": [
+"roti",
+"pisang",
+"nasi",
+"mi"
+],
+"explanation": "bread = roti\nEjaan: B-R-E-A-D (5 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Makanan",
+"standard": "Kosa kata",
+"id": "en4-s-069",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: telur",
+"question_mcq": "Pilih ejaan yang betul: telur",
+"hint": "e _ _",
+"answer": "egg",
+"choices": [
+"eggs",
+"egge",
+"eggg",
+"egg"
+],
+"explanation": "egg = telur\nEjaan: E-G-G (3 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Makanan",
+"standard": "Kosa kata",
+"id": "en4-m-070",
+"input": "choice",
+"question": "Apakah maksud \"egg\"?",
+"answer": "telur",
+"choices": [
+"telur",
+"susu",
+"buah",
+"nasi"
+],
+"explanation": "egg = telur\nEjaan: E-G-G (3 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Makanan",
+"standard": "Kosa kata",
+"id": "en4-s-071",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: ayam",
+"question_mcq": "Pilih ejaan yang betul: ayam",
+"hint": "c _ _ _ _ _ _",
+"answer": "chicken",
+"choices": [
+"chicen",
+"chickenn",
+"chicken",
+"chiken"
+],
+"explanation": "chicken = ayam\nEjaan: C-H-I-C-K-E-N (7 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Makanan",
+"standard": "Kosa kata",
+"id": "en4-m-072",
+"input": "choice",
+"question": "Apakah maksud \"chicken\"?",
+"answer": "ayam",
+"choices": [
+"ayam",
+"bawang",
+"roti",
+"sihat"
+],
+"explanation": "chicken = ayam\nEjaan: C-H-I-C-K-E-N (7 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Makanan",
+"standard": "Kosa kata",
+"id": "en4-s-073",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: ikan",
+"question_mcq": "Pilih ejaan yang betul: ikan",
+"hint": "f _ _ _",
+"answer": "fish",
+"choices": [
+"fish",
+"fih",
+"fsih",
+"fishe"
+],
+"explanation": "fish = ikan\nEjaan: F-I-S-H (4 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Makanan",
+"standard": "Kosa kata",
+"id": "en4-m-074",
+"input": "choice",
+"question": "Apakah maksud \"fish\"?",
+"answer": "ikan",
+"choices": [
+"air",
+"nasi",
+"sihat",
+"ikan"
+],
+"explanation": "fish = ikan\nEjaan: F-I-S-H (4 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Makanan",
+"standard": "Kosa kata",
+"id": "en4-s-075",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: sayur",
+"question_mcq": "Pilih ejaan yang betul: sayur",
+"hint": "v _ _ _ _ _ _ _ _",
+"answer": "vegetable",
+"choices": [
+"vegeable",
+"vegetale",
+"veegtable",
+"vegetable"
+],
+"explanation": "vegetable = sayur\nEjaan: V-E-G-E-T-A-B-L-E (9 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Makanan",
+"standard": "Kosa kata",
+"id": "en4-m-076",
+"input": "choice",
+"question": "Apakah maksud \"vegetable\"?",
+"answer": "sayur",
+"choices": [
+"sarapan",
+"buah",
+"sayur",
+"bawang"
+],
+"explanation": "vegetable = sayur\nEjaan: V-E-G-E-T-A-B-L-E (9 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Makanan",
+"standard": "Kosa kata",
+"id": "en4-s-077",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: buah",
+"question_mcq": "Pilih ejaan yang betul: buah",
+"hint": "f _ _ _ _",
+"answer": "fruit",
+"choices": [
+"fruite",
+"fruit",
+"fruet",
+"frui"
+],
+"explanation": "fruit = buah\nEjaan: F-R-U-I-T (5 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Makanan",
+"standard": "Kosa kata",
+"id": "en4-m-078",
+"input": "choice",
+"question": "Apakah maksud \"fruit\"?",
+"answer": "buah",
+"choices": [
+"bawang",
+"sayur",
+"buah",
+"sarapan"
+],
+"explanation": "fruit = buah\nEjaan: F-R-U-I-T (5 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Makanan",
+"standard": "Kosa kata",
+"id": "en4-s-079",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: pisang",
+"question_mcq": "Pilih ejaan yang betul: pisang",
+"hint": "b _ _ _ _ _",
+"answer": "banana",
+"choices": [
+"baanna",
+"bananae",
+"banana",
+"banan"
+],
+"explanation": "banana = pisang\nEjaan: B-A-N-A-N-A (6 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Makanan",
+"standard": "Kosa kata",
+"id": "en4-m-080",
+"input": "choice",
+"question": "Apakah maksud \"banana\"?",
+"answer": "pisang",
+"choices": [
+"sarapan",
+"pisang",
+"bawang",
+"susu"
+],
+"explanation": "banana = pisang\nEjaan: B-A-N-A-N-A (6 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Makanan",
+"standard": "Kosa kata",
+"id": "en4-s-081",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: susu",
+"question_mcq": "Pilih ejaan yang betul: susu",
+"hint": "m _ _ _",
+"answer": "milk",
+"choices": [
+"milke",
+"miilk",
+"mikl",
+"milk"
+],
+"explanation": "milk = susu\nEjaan: M-I-L-K (4 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Makanan",
+"standard": "Kosa kata",
+"id": "en4-m-082",
+"input": "choice",
+"question": "Apakah maksud \"milk\"?",
+"answer": "susu",
+"choices": [
+"sihat",
+"mi",
+"bawang",
+"susu"
+],
+"explanation": "milk = susu\nEjaan: M-I-L-K (4 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Makanan",
+"standard": "Kosa kata",
+"id": "en4-s-083",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: air",
+"question_mcq": "Pilih ejaan yang betul: air",
+"hint": "w _ _ _ _",
+"answer": "water",
+"choices": [
+"water",
+"waetr",
+"waer",
+"woter"
+],
+"explanation": "water = air\nEjaan: W-A-T-E-R (5 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Makanan",
+"standard": "Kosa kata",
+"id": "en4-m-084",
+"input": "choice",
+"question": "Apakah maksud \"water\"?",
+"answer": "air",
+"choices": [
+"mi",
+"telur",
+"air",
+"bawang"
+],
+"explanation": "water = air\nEjaan: W-A-T-E-R (5 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Makanan",
+"standard": "Kosa kata",
+"id": "en4-s-085",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: sarapan",
+"question_mcq": "Pilih ejaan yang betul: sarapan",
+"hint": "b _ _ _ _ _ _ _ _",
+"answer": "breakfast",
+"choices": [
+"breakfast",
+"brekfast",
+"breakfsat",
+"breaakfast"
+],
+"explanation": "breakfast = sarapan\nEjaan: B-R-E-A-K-F-A-S-T (9 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Makanan",
+"standard": "Kosa kata",
+"id": "en4-m-086",
+"input": "choice",
+"question": "Apakah maksud \"breakfast\"?",
+"answer": "sarapan",
+"choices": [
+"air",
+"ayam",
+"pisang",
+"sarapan"
+],
+"explanation": "breakfast = sarapan\nEjaan: B-R-E-A-K-F-A-S-T (9 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Makanan",
+"standard": "Kosa kata",
+"id": "en4-s-087",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: makan malam",
+"question_mcq": "Pilih ejaan yang betul: makan malam",
+"hint": "d _ _ _ _ _",
+"answer": "dinner",
+"choices": [
+"dinner",
+"dinnor",
+"danner",
+"dinneer"
+],
+"explanation": "dinner = makan malam\nEjaan: D-I-N-N-E-R (6 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Makanan",
+"standard": "Kosa kata",
+"id": "en4-m-088",
+"input": "choice",
+"question": "Apakah maksud \"dinner\"?",
+"answer": "makan malam",
+"choices": [
+"bawang",
+"makan malam",
+"ikan",
+"sihat"
+],
+"explanation": "dinner = makan malam\nEjaan: D-I-N-N-E-R (6 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Makanan",
+"standard": "Kosa kata",
+"id": "en4-s-089",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: gula",
+"question_mcq": "Pilih ejaan yang betul: gula",
+"hint": "s _ _ _ _",
+"answer": "sugar",
+"choices": [
+"sugar",
+"suugar",
+"sugr",
+"suar"
+],
+"explanation": "sugar = gula\nEjaan: S-U-G-A-R (5 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Makanan",
+"standard": "Kosa kata",
+"id": "en4-m-090",
+"input": "choice",
+"question": "Apakah maksud \"sugar\"?",
+"answer": "gula",
+"choices": [
+"buah",
+"ikan",
+"susu",
+"gula"
+],
+"explanation": "sugar = gula\nEjaan: S-U-G-A-R (5 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Makanan",
+"standard": "Kosa kata",
+"id": "en4-s-091",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: sihat",
+"question_mcq": "Pilih ejaan yang betul: sihat",
+"hint": "h _ _ _ _ _ _",
+"answer": "healthy",
+"choices": [
+"healty",
+"healhy",
+"healthi",
+"healthy"
+],
+"explanation": "healthy = sihat\nEjaan: H-E-A-L-T-H-Y (7 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Makanan",
+"standard": "Kosa kata",
+"id": "en4-m-092",
+"input": "choice",
+"question": "Apakah maksud \"healthy\"?",
+"answer": "sihat",
+"choices": [
+"sayur",
+"telur",
+"makan malam",
+"sihat"
+],
+"explanation": "healthy = sihat\nEjaan: H-E-A-L-T-H-Y (7 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Makanan",
+"standard": "Kosa kata",
+"id": "en4-s-093",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: bawang",
+"question_mcq": "Pilih ejaan yang betul: bawang",
+"hint": "o _ _ _ _",
+"answer": "onion",
+"choices": [
+"onion",
+"onino",
+"onione",
+"onian"
+],
+"explanation": "onion = bawang\nEjaan: O-N-I-O-N (5 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Makanan",
+"standard": "Kosa kata",
+"id": "en4-m-094",
+"input": "choice",
+"question": "Apakah maksud \"onion\"?",
+"answer": "bawang",
+"choices": [
+"bawang",
+"pisang",
+"sayur",
+"mi"
+],
+"explanation": "onion = bawang\nEjaan: O-N-I-O-N (5 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Makanan",
+"standard": "Kosa kata",
+"id": "en4-s-095",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: mi",
+"question_mcq": "Pilih ejaan yang betul: mi",
+"hint": "n _ _ _ _ _ _",
+"answer": "noodles",
+"choices": [
+"noodles",
+"noodless",
+"noodlese",
+"noodlles"
+],
+"explanation": "noodles = mi\nEjaan: N-O-O-D-L-E-S (7 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Makanan",
+"standard": "Kosa kata",
+"id": "en4-m-096",
+"input": "choice",
+"question": "Apakah maksud \"noodles\"?",
+"answer": "mi",
+"choices": [
+"buah",
+"bawang",
+"mi",
+"telur"
+],
+"explanation": "noodles = mi\nEjaan: N-O-O-D-L-E-S (7 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Tempat",
+"standard": "Kosa kata",
+"id": "en4-s-097",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: sekolah",
+"question_mcq": "Pilih ejaan yang betul: sekolah",
+"hint": "s _ _ _ _ _",
+"answer": "school",
+"choices": [
+"school",
+"schoo",
+"skhool",
+"schol"
+],
+"explanation": "school = sekolah\nEjaan: S-C-H-O-O-L (6 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Tempat",
+"standard": "Kosa kata",
+"id": "en4-m-098",
+"input": "choice",
+"question": "Apakah maksud \"school\"?",
+"answer": "sekolah",
+"choices": [
+"panggung wayang",
+"jalan",
+"kedai",
+"sekolah"
+],
+"explanation": "school = sekolah\nEjaan: S-C-H-O-O-L (6 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Tempat",
+"standard": "Kosa kata",
+"id": "en4-s-099",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: perpustakaan",
+"question_mcq": "Pilih ejaan yang betul: perpustakaan",
+"hint": "l _ _ _ _ _ _",
+"answer": "library",
+"choices": [
+"librray",
+"librarye",
+"library",
+"librari"
+],
+"explanation": "library = perpustakaan\nEjaan: L-I-B-R-A-R-Y (7 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Tempat",
+"standard": "Kosa kata",
+"id": "en4-m-100",
+"input": "choice",
+"question": "Apakah maksud \"library\"?",
+"answer": "perpustakaan",
+"choices": [
+"kedai roti",
+"perpustakaan",
+"pasar",
+"sungai"
+],
+"explanation": "library = perpustakaan\nEjaan: L-I-B-R-A-R-Y (7 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Tempat",
+"standard": "Kosa kata",
+"id": "en4-s-101",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: pasar",
+"question_mcq": "Pilih ejaan yang betul: pasar",
+"hint": "m _ _ _ _ _",
+"answer": "market",
+"choices": [
+"markeet",
+"marekt",
+"market",
+"marrket"
+],
+"explanation": "market = pasar\nEjaan: M-A-R-K-E-T (6 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Tempat",
+"standard": "Kosa kata",
+"id": "en4-m-102",
+"input": "choice",
+"question": "Apakah maksud \"market\"?",
+"answer": "pasar",
+"choices": [
+"pasar",
+"perpustakaan",
+"sungai",
+"masjid"
+],
+"explanation": "market = pasar\nEjaan: M-A-R-K-E-T (6 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Tempat",
+"standard": "Kosa kata",
+"id": "en4-s-103",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: kedai roti",
+"question_mcq": "Pilih ejaan yang betul: kedai roti",
+"hint": "b _ _ _ _ _",
+"answer": "bakery",
+"choices": [
+"bakerry",
+"baakery",
+"bakery",
+"bakey"
+],
+"explanation": "bakery = kedai roti\nEjaan: B-A-K-E-R-Y (6 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Tempat",
+"standard": "Kosa kata",
+"id": "en4-m-104",
+"input": "choice",
+"question": "Apakah maksud \"bakery\"?",
+"answer": "kedai roti",
+"choices": [
+"perpustakaan",
+"pantai",
+"gereja",
+"kedai roti"
+],
+"explanation": "bakery = kedai roti\nEjaan: B-A-K-E-R-Y (6 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Tempat",
+"standard": "Kosa kata",
+"id": "en4-s-105",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: masjid",
+"question_mcq": "Pilih ejaan yang betul: masjid",
+"hint": "m _ _ _ _ _",
+"answer": "mosque",
+"choices": [
+"mosque",
+"mosqae",
+"msque",
+"mosqui"
+],
+"explanation": "mosque = masjid\nEjaan: M-O-S-Q-U-E (6 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Tempat",
+"standard": "Kosa kata",
+"id": "en4-m-106",
+"input": "choice",
+"question": "Apakah maksud \"mosque\"?",
+"answer": "masjid",
+"choices": [
+"lapangan terbang",
+"masjid",
+"pantai",
+"panggung wayang"
+],
+"explanation": "mosque = masjid\nEjaan: M-O-S-Q-U-E (6 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Tempat",
+"standard": "Kosa kata",
+"id": "en4-s-107",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: kuil",
+"question_mcq": "Pilih ejaan yang betul: kuil",
+"hint": "t _ _ _ _ _",
+"answer": "temple",
+"choices": [
+"templ",
+"temple",
+"templa",
+"temle"
+],
+"explanation": "temple = kuil\nEjaan: T-E-M-P-L-E (6 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Tempat",
+"standard": "Kosa kata",
+"id": "en4-m-108",
+"input": "choice",
+"question": "Apakah maksud \"temple\"?",
+"answer": "kuil",
+"choices": [
+"masjid",
+"pantai",
+"jambatan",
+"kuil"
+],
+"explanation": "temple = kuil\nEjaan: T-E-M-P-L-E (6 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Tempat",
+"standard": "Kosa kata",
+"id": "en4-s-109",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: gereja",
+"question_mcq": "Pilih ejaan yang betul: gereja",
+"hint": "c _ _ _ _ _",
+"answer": "church",
+"choices": [
+"churche",
+"churh",
+"church",
+"churchh"
+],
+"explanation": "church = gereja\nEjaan: C-H-U-R-C-H (6 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Tempat",
+"standard": "Kosa kata",
+"id": "en4-m-110",
+"input": "choice",
+"question": "Apakah maksud \"church\"?",
+"answer": "gereja",
+"choices": [
+"gereja",
+"masjid",
+"panggung wayang",
+"kampung"
+],
+"explanation": "church = gereja\nEjaan: C-H-U-R-C-H (6 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Tempat",
+"standard": "Kosa kata",
+"id": "en4-s-111",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: panggung wayang",
+"question_mcq": "Pilih ejaan yang betul: panggung wayang",
+"hint": "c _ _ _ _ _",
+"answer": "cinema",
+"choices": [
+"cinemae",
+"cinem",
+"cinema",
+"cinemi"
+],
+"explanation": "cinema = panggung wayang\nEjaan: C-I-N-E-M-A (6 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Tempat",
+"standard": "Kosa kata",
+"id": "en4-m-112",
+"input": "choice",
+"question": "Apakah maksud \"cinema\"?",
+"answer": "panggung wayang",
+"choices": [
+"gereja",
+"panggung wayang",
+"kuil",
+"kampung"
+],
+"explanation": "cinema = panggung wayang\nEjaan: C-I-N-E-M-A (6 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Tempat",
+"standard": "Kosa kata",
+"id": "en4-s-113",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: muzium",
+"question_mcq": "Pilih ejaan yang betul: muzium",
+"hint": "m _ _ _ _ _",
+"answer": "museum",
+"choices": [
+"museu",
+"museam",
+"museum",
+"museuum"
+],
+"explanation": "museum = muzium\nEjaan: M-U-S-E-U-M (6 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Tempat",
+"standard": "Kosa kata",
+"id": "en4-m-114",
+"input": "choice",
+"question": "Apakah maksud \"museum\"?",
+"answer": "muzium",
+"choices": [
+"sekolah",
+"muzium",
+"lapangan terbang",
+"jambatan"
+],
+"explanation": "museum = muzium\nEjaan: M-U-S-E-U-M (6 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Tempat",
+"standard": "Kosa kata",
+"id": "en4-s-115",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: lapangan terbang",
+"question_mcq": "Pilih ejaan yang betul: lapangan terbang",
+"hint": "a _ _ _ _ _ _",
+"answer": "airport",
+"choices": [
+"aiprort",
+"airpurt",
+"airport",
+"airportt"
+],
+"explanation": "airport = lapangan terbang\nEjaan: A-I-R-P-O-R-T (7 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Tempat",
+"standard": "Kosa kata",
+"id": "en4-m-116",
+"input": "choice",
+"question": "Apakah maksud \"airport\"?",
+"answer": "lapangan terbang",
+"choices": [
+"kuil",
+"muzium",
+"kampung",
+"lapangan terbang"
+],
+"explanation": "airport = lapangan terbang\nEjaan: A-I-R-P-O-R-T (7 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Tempat",
+"standard": "Kosa kata",
+"id": "en4-s-117",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: jambatan",
+"question_mcq": "Pilih ejaan yang betul: jambatan",
+"hint": "b _ _ _ _ _",
+"answer": "bridge",
+"choices": [
+"brdige",
+"brige",
+"bridg",
+"bridge"
+],
+"explanation": "bridge = jambatan\nEjaan: B-R-I-D-G-E (6 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Tempat",
+"standard": "Kosa kata",
+"id": "en4-m-118",
+"input": "choice",
+"question": "Apakah maksud \"bridge\"?",
+"answer": "jambatan",
+"choices": [
+"sungai",
+"lapangan terbang",
+"perpustakaan",
+"jambatan"
+],
+"explanation": "bridge = jambatan\nEjaan: B-R-I-D-G-E (6 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Tempat",
+"standard": "Kosa kata",
+"id": "en4-s-119",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: jalan",
+"question_mcq": "Pilih ejaan yang betul: jalan",
+"hint": "s _ _ _ _ _",
+"answer": "street",
+"choices": [
+"street",
+"streete",
+"stret",
+"srteet"
+],
+"explanation": "street = jalan\nEjaan: S-T-R-E-E-T (6 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Tempat",
+"standard": "Kosa kata",
+"id": "en4-m-120",
+"input": "choice",
+"question": "Apakah maksud \"street\"?",
+"answer": "jalan",
+"choices": [
+"pasar",
+"kedai",
+"jalan",
+"masjid"
+],
+"explanation": "street = jalan\nEjaan: S-T-R-E-E-T (6 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Tempat",
+"standard": "Kosa kata",
+"id": "en4-s-121",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: kampung",
+"question_mcq": "Pilih ejaan yang betul: kampung",
+"hint": "v _ _ _ _ _ _",
+"answer": "village",
+"choices": [
+"villag",
+"villagu",
+"village",
+"villaeg"
+],
+"explanation": "village = kampung\nEjaan: V-I-L-L-A-G-E (7 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Tempat",
+"standard": "Kosa kata",
+"id": "en4-m-122",
+"input": "choice",
+"question": "Apakah maksud \"village\"?",
+"answer": "kampung",
+"choices": [
+"panggung wayang",
+"kampung",
+"kedai",
+"perpustakaan"
+],
+"explanation": "village = kampung\nEjaan: V-I-L-L-A-G-E (7 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Tempat",
+"standard": "Kosa kata",
+"id": "en4-s-123",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: kedai",
+"question_mcq": "Pilih ejaan yang betul: kedai",
+"hint": "s _ _ _",
+"answer": "shop",
+"choices": [
+"shup",
+"shoop",
+"shpo",
+"shop"
+],
+"explanation": "shop = kedai\nEjaan: S-H-O-P (4 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Tempat",
+"standard": "Kosa kata",
+"id": "en4-m-124",
+"input": "choice",
+"question": "Apakah maksud \"shop\"?",
+"answer": "kedai",
+"choices": [
+"pantai",
+"kedai",
+"jambatan",
+"gereja"
+],
+"explanation": "shop = kedai\nEjaan: S-H-O-P (4 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Tempat",
+"standard": "Kosa kata",
+"id": "en4-s-125",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: pantai",
+"question_mcq": "Pilih ejaan yang betul: pantai",
+"hint": "b _ _ _ _",
+"answer": "beach",
+"choices": [
+"beah",
+"beach",
+"baech",
+"beeach"
+],
+"explanation": "beach = pantai\nEjaan: B-E-A-C-H (5 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Tempat",
+"standard": "Kosa kata",
+"id": "en4-m-126",
+"input": "choice",
+"question": "Apakah maksud \"beach\"?",
+"answer": "pantai",
+"choices": [
+"sekolah",
+"jambatan",
+"lapangan terbang",
+"pantai"
+],
+"explanation": "beach = pantai\nEjaan: B-E-A-C-H (5 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Tempat",
+"standard": "Kosa kata",
+"id": "en4-s-127",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: sungai",
+"question_mcq": "Pilih ejaan yang betul: sungai",
+"hint": "r _ _ _ _",
+"answer": "river",
+"choices": [
+"rver",
+"rivere",
+"river",
+"rievr"
+],
+"explanation": "river = sungai\nEjaan: R-I-V-E-R (5 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Tempat",
+"standard": "Kosa kata",
+"id": "en4-m-128",
+"input": "choice",
+"question": "Apakah maksud \"river\"?",
+"answer": "sungai",
+"choices": [
+"pantai",
+"panggung wayang",
+"masjid",
+"sungai"
+],
+"explanation": "river = sungai\nEjaan: R-I-V-E-R (5 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Pekerjaan",
+"standard": "Kosa kata",
+"id": "en4-s-129",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: guru",
+"question_mcq": "Pilih ejaan yang betul: guru",
+"hint": "t _ _ _ _ _ _",
+"answer": "teacher",
+"choices": [
+"teacer",
+"tacher",
+"teacher",
+"taecher"
+],
+"explanation": "teacher = guru\nEjaan: T-E-A-C-H-E-R (7 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Pekerjaan",
+"standard": "Kosa kata",
+"id": "en4-m-130",
+"input": "choice",
+"question": "Apakah maksud \"teacher\"?",
+"answer": "guru",
+"choices": [
+"bekerja",
+"guru",
+"membantu",
+"membasuh"
+],
+"explanation": "teacher = guru\nEjaan: T-E-A-C-H-E-R (7 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Pekerjaan",
+"standard": "Kosa kata",
+"id": "en4-s-131",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: doktor",
+"question_mcq": "Pilih ejaan yang betul: doktor",
+"hint": "d _ _ _ _ _",
+"answer": "doctor",
+"choices": [
+"dictor",
+"doctoor",
+"doctor",
+"doctore"
+],
+"explanation": "doctor = doktor\nEjaan: D-O-C-T-O-R (6 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Pekerjaan",
+"standard": "Kosa kata",
+"id": "en4-m-132",
+"input": "choice",
+"question": "Apakah maksud \"doctor\"?",
+"answer": "doktor",
+"choices": [
+"petani",
+"doktor",
+"nelayan",
+"jururawat"
+],
+"explanation": "doctor = doktor\nEjaan: D-O-C-T-O-R (6 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Pekerjaan",
+"standard": "Kosa kata",
+"id": "en4-s-133",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: jururawat",
+"question_mcq": "Pilih ejaan yang betul: jururawat",
+"hint": "n _ _ _ _",
+"answer": "nurse",
+"choices": [
+"nures",
+"nurse",
+"nuse",
+"nruse"
+],
+"explanation": "nurse = jururawat\nEjaan: N-U-R-S-E (5 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Pekerjaan",
+"standard": "Kosa kata",
+"id": "en4-m-134",
+"input": "choice",
+"question": "Apakah maksud \"nurse\"?",
+"answer": "jururawat",
+"choices": [
+"jururawat",
+"bekerja",
+"pemandu",
+"tukang masak"
+],
+"explanation": "nurse = jururawat\nEjaan: N-U-R-S-E (5 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Pekerjaan",
+"standard": "Kosa kata",
+"id": "en4-s-135",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: petani",
+"question_mcq": "Pilih ejaan yang betul: petani",
+"hint": "f _ _ _ _ _",
+"answer": "farmer",
+"choices": [
+"farmre",
+"farmr",
+"farmer",
+"farmere"
+],
+"explanation": "farmer = petani\nEjaan: F-A-R-M-E-R (6 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Pekerjaan",
+"standard": "Kosa kata",
+"id": "en4-m-136",
+"input": "choice",
+"question": "Apakah maksud \"farmer\"?",
+"answer": "petani",
+"choices": [
+"ahli bomba",
+"guru",
+"petani",
+"pemandu"
+],
+"explanation": "farmer = petani\nEjaan: F-A-R-M-E-R (6 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Pekerjaan",
+"standard": "Kosa kata",
+"id": "en4-s-137",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: tukang masak",
+"question_mcq": "Pilih ejaan yang betul: tukang masak",
+"hint": "c _ _ _",
+"answer": "cook",
+"choices": [
+"cok",
+"coko",
+"cook",
+"cooke"
+],
+"explanation": "cook = tukang masak\nEjaan: C-O-O-K (4 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Pekerjaan",
+"standard": "Kosa kata",
+"id": "en4-m-138",
+"input": "choice",
+"question": "Apakah maksud \"cook\"?",
+"answer": "tukang masak",
+"choices": [
+"juruterbang",
+"petani",
+"menyapu",
+"tukang masak"
+],
+"explanation": "cook = tukang masak\nEjaan: C-O-O-K (4 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Pekerjaan",
+"standard": "Kosa kata",
+"id": "en4-s-139",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: pemandu",
+"question_mcq": "Pilih ejaan yang betul: pemandu",
+"hint": "d _ _ _ _ _",
+"answer": "driver",
+"choices": [
+"driver",
+"drivere",
+"drivver",
+"drive"
+],
+"explanation": "driver = pemandu\nEjaan: D-R-I-V-E-R (6 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Pekerjaan",
+"standard": "Kosa kata",
+"id": "en4-m-140",
+"input": "choice",
+"question": "Apakah maksud \"driver\"?",
+"answer": "pemandu",
+"choices": [
+"petani",
+"pemandu",
+"menyapu",
+"doktor gigi"
+],
+"explanation": "driver = pemandu\nEjaan: D-R-I-V-E-R (6 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Pekerjaan",
+"standard": "Kosa kata",
+"id": "en4-s-141",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: juruterbang",
+"question_mcq": "Pilih ejaan yang betul: juruterbang",
+"hint": "p _ _ _ _",
+"answer": "pilot",
+"choices": [
+"pillot",
+"pilo",
+"piot",
+"pilot"
+],
+"explanation": "pilot = juruterbang\nEjaan: P-I-L-O-T (5 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Pekerjaan",
+"standard": "Kosa kata",
+"id": "en4-m-142",
+"input": "choice",
+"question": "Apakah maksud \"pilot\"?",
+"answer": "juruterbang",
+"choices": [
+"juruterbang",
+"posmen",
+"menyapu",
+"petani"
+],
+"explanation": "pilot = juruterbang\nEjaan: P-I-L-O-T (5 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Pekerjaan",
+"standard": "Kosa kata",
+"id": "en4-s-143",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: ahli bomba",
+"question_mcq": "Pilih ejaan yang betul: ahli bomba",
+"hint": "f _ _ _ _ _ _ _ _ _ _",
+"answer": "firefighter",
+"choices": [
+"firefighetr",
+"ferefighter",
+"firefighter",
+"firefghter"
+],
+"explanation": "firefighter = ahli bomba\nEjaan: F-I-R-E-F-I-G-H-T-E-R (11 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Pekerjaan",
+"standard": "Kosa kata",
+"id": "en4-m-144",
+"input": "choice",
+"question": "Apakah maksud \"firefighter\"?",
+"answer": "ahli bomba",
+"choices": [
+"ahli bomba",
+"jururawat",
+"guru",
+"nelayan"
+],
+"explanation": "firefighter = ahli bomba\nEjaan: F-I-R-E-F-I-G-H-T-E-R (11 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Pekerjaan",
+"standard": "Kosa kata",
+"id": "en4-s-145",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: doktor gigi",
+"question_mcq": "Pilih ejaan yang betul: doktor gigi",
+"hint": "d _ _ _ _ _ _",
+"answer": "dentist",
+"choices": [
+"detist",
+"dentist",
+"deentist",
+"dntist"
+],
+"explanation": "dentist = doktor gigi\nEjaan: D-E-N-T-I-S-T (7 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Pekerjaan",
+"standard": "Kosa kata",
+"id": "en4-m-146",
+"input": "choice",
+"question": "Apakah maksud \"dentist\"?",
+"answer": "doktor gigi",
+"choices": [
+"guru",
+"pemandu",
+"jururawat",
+"doktor gigi"
+],
+"explanation": "dentist = doktor gigi\nEjaan: D-E-N-T-I-S-T (7 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Pekerjaan",
+"standard": "Kosa kata",
+"id": "en4-s-147",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: pembuat roti",
+"question_mcq": "Pilih ejaan yang betul: pembuat roti",
+"hint": "b _ _ _ _",
+"answer": "baker",
+"choices": [
+"biker",
+"baer",
+"baker",
+"bker"
+],
+"explanation": "baker = pembuat roti\nEjaan: B-A-K-E-R (5 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Pekerjaan",
+"standard": "Kosa kata",
+"id": "en4-m-148",
+"input": "choice",
+"question": "Apakah maksud \"baker\"?",
+"answer": "pembuat roti",
+"choices": [
+"tukang masak",
+"pembuat roti",
+"posmen",
+"ahli bomba"
+],
+"explanation": "baker = pembuat roti\nEjaan: B-A-K-E-R (5 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Pekerjaan",
+"standard": "Kosa kata",
+"id": "en4-s-149",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: posmen",
+"question_mcq": "Pilih ejaan yang betul: posmen",
+"hint": "p _ _ _ _ _ _",
+"answer": "postman",
+"choices": [
+"postman",
+"postma",
+"posmtan",
+"postmna"
+],
+"explanation": "postman = posmen\nEjaan: P-O-S-T-M-A-N (7 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Pekerjaan",
+"standard": "Kosa kata",
+"id": "en4-m-150",
+"input": "choice",
+"question": "Apakah maksud \"postman\"?",
+"answer": "posmen",
+"choices": [
+"bekerja",
+"posmen",
+"tukang masak",
+"jururawat"
+],
+"explanation": "postman = posmen\nEjaan: P-O-S-T-M-A-N (7 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Pekerjaan",
+"standard": "Kosa kata",
+"id": "en4-s-151",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: nelayan",
+"question_mcq": "Pilih ejaan yang betul: nelayan",
+"hint": "f _ _ _ _ _ _ _ _",
+"answer": "fisherman",
+"choices": [
+"fisherman",
+"fishermane",
+"fishermn",
+"fisherrman"
+],
+"explanation": "fisherman = nelayan\nEjaan: F-I-S-H-E-R-M-A-N (9 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Pekerjaan",
+"standard": "Kosa kata",
+"id": "en4-m-152",
+"input": "choice",
+"question": "Apakah maksud \"fisherman\"?",
+"answer": "nelayan",
+"choices": [
+"pembuat roti",
+"nelayan",
+"juruterbang",
+"doktor"
+],
+"explanation": "fisherman = nelayan\nEjaan: F-I-S-H-E-R-M-A-N (9 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Pekerjaan",
+"standard": "Kosa kata",
+"id": "en4-s-153",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: menyapu",
+"question_mcq": "Pilih ejaan yang betul: menyapu",
+"hint": "s _ _ _ _",
+"answer": "sweep",
+"choices": [
+"swweep",
+"swep",
+"sweep",
+"swee"
+],
+"explanation": "sweep = menyapu\nEjaan: S-W-E-E-P (5 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Pekerjaan",
+"standard": "Kosa kata",
+"id": "en4-m-154",
+"input": "choice",
+"question": "Apakah maksud \"sweep\"?",
+"answer": "menyapu",
+"choices": [
+"nelayan",
+"posmen",
+"bekerja",
+"menyapu"
+],
+"explanation": "sweep = menyapu\nEjaan: S-W-E-E-P (5 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Pekerjaan",
+"standard": "Kosa kata",
+"id": "en4-s-155",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: membasuh",
+"question_mcq": "Pilih ejaan yang betul: membasuh",
+"hint": "w _ _ _",
+"answer": "wash",
+"choices": [
+"wash",
+"wahs",
+"washh",
+"washe"
+],
+"explanation": "wash = membasuh\nEjaan: W-A-S-H (4 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Pekerjaan",
+"standard": "Kosa kata",
+"id": "en4-m-156",
+"input": "choice",
+"question": "Apakah maksud \"wash\"?",
+"answer": "membasuh",
+"choices": [
+"petani",
+"membasuh",
+"pemandu",
+"doktor gigi"
+],
+"explanation": "wash = membasuh\nEjaan: W-A-S-H (4 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Pekerjaan",
+"standard": "Kosa kata",
+"id": "en4-s-157",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: membantu",
+"question_mcq": "Pilih ejaan yang betul: membantu",
+"hint": "h _ _ _",
+"answer": "help",
+"choices": [
+"hel",
+"help",
+"hepl",
+"hlep"
+],
+"explanation": "help = membantu\nEjaan: H-E-L-P (4 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Pekerjaan",
+"standard": "Kosa kata",
+"id": "en4-m-158",
+"input": "choice",
+"question": "Apakah maksud \"help\"?",
+"answer": "membantu",
+"choices": [
+"doktor gigi",
+"membantu",
+"pembuat roti",
+"petani"
+],
+"explanation": "help = membantu\nEjaan: H-E-L-P (4 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Pekerjaan",
+"standard": "Kosa kata",
+"id": "en4-s-159",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: bekerja",
+"question_mcq": "Pilih ejaan yang betul: bekerja",
+"hint": "w _ _ _",
+"answer": "work",
+"choices": [
+"wrok",
+"work",
+"wor",
+"worrk"
+],
+"explanation": "work = bekerja\nEjaan: W-O-R-K (4 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Pekerjaan",
+"standard": "Kosa kata",
+"id": "en4-m-160",
+"input": "choice",
+"question": "Apakah maksud \"work\"?",
+"answer": "bekerja",
+"choices": [
+"pemandu",
+"bekerja",
+"pembuat roti",
+"tukang masak"
+],
+"explanation": "work = bekerja\nEjaan: W-O-R-K (4 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Badan dan kesihatan",
+"standard": "Kosa kata",
+"id": "en4-s-161",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: kepala",
+"question_mcq": "Pilih ejaan yang betul: kepala",
+"hint": "h _ _ _",
+"answer": "head",
+"choices": [
+"head",
+"heade",
+"hiad",
+"heda"
+],
+"explanation": "head = kepala\nEjaan: H-E-A-D (4 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Badan dan kesihatan",
+"standard": "Kosa kata",
+"id": "en4-m-162",
+"input": "choice",
+"question": "Apakah maksud \"head\"?",
+"answer": "kepala",
+"choices": [
+"kaki",
+"telinga",
+"kepala",
+"perut"
+],
+"explanation": "head = kepala\nEjaan: H-E-A-D (4 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Badan dan kesihatan",
+"standard": "Kosa kata",
+"id": "en4-s-163",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: tangan",
+"question_mcq": "Pilih ejaan yang betul: tangan",
+"hint": "h _ _ _",
+"answer": "hand",
+"choices": [
+"hnad",
+"hand",
+"hannd",
+"hande"
+],
+"explanation": "hand = tangan\nEjaan: H-A-N-D (4 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Badan dan kesihatan",
+"standard": "Kosa kata",
+"id": "en4-m-164",
+"input": "choice",
+"question": "Apakah maksud \"hand\"?",
+"answer": "tangan",
+"choices": [
+"tangan",
+"penat",
+"sakit gigi",
+"perut"
+],
+"explanation": "hand = tangan\nEjaan: H-A-N-D (4 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Badan dan kesihatan",
+"standard": "Kosa kata",
+"id": "en4-s-165",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: kaki",
+"question_mcq": "Pilih ejaan yang betul: kaki",
+"hint": "f _ _ _",
+"answer": "foot",
+"choices": [
+"foto",
+"foot",
+"foit",
+"foott"
+],
+"explanation": "foot = kaki\nEjaan: F-O-O-T (4 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Badan dan kesihatan",
+"standard": "Kosa kata",
+"id": "en4-m-166",
+"input": "choice",
+"question": "Apakah maksud \"foot\"?",
+"answer": "kaki",
+"choices": [
+"penat",
+"kaki",
+"kepala",
+"perut"
+],
+"explanation": "foot = kaki\nEjaan: F-O-O-T (4 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Badan dan kesihatan",
+"standard": "Kosa kata",
+"id": "en4-s-167",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: lutut",
+"question_mcq": "Pilih ejaan yang betul: lutut",
+"hint": "k _ _ _",
+"answer": "knee",
+"choices": [
+"knae",
+"knee",
+"knue",
+"kne"
+],
+"explanation": "knee = lutut\nEjaan: K-N-E-E (4 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Badan dan kesihatan",
+"standard": "Kosa kata",
+"id": "en4-m-168",
+"input": "choice",
+"question": "Apakah maksud \"knee\"?",
+"answer": "lutut",
+"choices": [
+"lutut",
+"hidung",
+"kaki",
+"penat"
+],
+"explanation": "knee = lutut\nEjaan: K-N-E-E (4 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Badan dan kesihatan",
+"standard": "Kosa kata",
+"id": "en4-s-169",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: gigi",
+"question_mcq": "Pilih ejaan yang betul: gigi",
+"hint": "t _ _ _ _",
+"answer": "tooth",
+"choices": [
+"tooth",
+"toooth",
+"toth",
+"toothe"
+],
+"explanation": "tooth = gigi\nEjaan: T-O-O-T-H (5 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Badan dan kesihatan",
+"standard": "Kosa kata",
+"id": "en4-m-170",
+"input": "choice",
+"question": "Apakah maksud \"tooth\"?",
+"answer": "gigi",
+"choices": [
+"bahu",
+"gigi",
+"hidung",
+"tangan"
+],
+"explanation": "tooth = gigi\nEjaan: T-O-O-T-H (5 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Badan dan kesihatan",
+"standard": "Kosa kata",
+"id": "en4-s-171",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: perut",
+"question_mcq": "Pilih ejaan yang betul: perut",
+"hint": "s _ _ _ _ _ _",
+"answer": "stomach",
+"choices": [
+"stmoach",
+"stomach",
+"stomache",
+"stomachh"
+],
+"explanation": "stomach = perut\nEjaan: S-T-O-M-A-C-H (7 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Badan dan kesihatan",
+"standard": "Kosa kata",
+"id": "en4-m-172",
+"input": "choice",
+"question": "Apakah maksud \"stomach\"?",
+"answer": "perut",
+"choices": [
+"telinga",
+"lutut",
+"kepala",
+"perut"
+],
+"explanation": "stomach = perut\nEjaan: S-T-O-M-A-C-H (7 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Badan dan kesihatan",
+"standard": "Kosa kata",
+"id": "en4-s-173",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: telinga",
+"question_mcq": "Pilih ejaan yang betul: telinga",
+"hint": "e _ _",
+"answer": "ear",
+"choices": [
+"earr",
+"ear",
+"eare",
+"eir"
+],
+"explanation": "ear = telinga\nEjaan: E-A-R (3 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Badan dan kesihatan",
+"standard": "Kosa kata",
+"id": "en4-m-174",
+"input": "choice",
+"question": "Apakah maksud \"ear\"?",
+"answer": "telinga",
+"choices": [
+"telinga",
+"demam",
+"hidung",
+"lutut"
+],
+"explanation": "ear = telinga\nEjaan: E-A-R (3 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Badan dan kesihatan",
+"standard": "Kosa kata",
+"id": "en4-s-175",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: hidung",
+"question_mcq": "Pilih ejaan yang betul: hidung",
+"hint": "n _ _ _",
+"answer": "nose",
+"choices": [
+"nse",
+"nuse",
+"nosee",
+"nose"
+],
+"explanation": "nose = hidung\nEjaan: N-O-S-E (4 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Badan dan kesihatan",
+"standard": "Kosa kata",
+"id": "en4-m-176",
+"input": "choice",
+"question": "Apakah maksud \"nose\"?",
+"answer": "hidung",
+"choices": [
+"hidung",
+"kaki",
+"telinga",
+"sakit gigi"
+],
+"explanation": "nose = hidung\nEjaan: N-O-S-E (4 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Badan dan kesihatan",
+"standard": "Kosa kata",
+"id": "en4-s-177",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: bahu",
+"question_mcq": "Pilih ejaan yang betul: bahu",
+"hint": "s _ _ _ _ _ _ _",
+"answer": "shoulder",
+"choices": [
+"shoulder",
+"shooulder",
+"shouldere",
+"shoudler"
+],
+"explanation": "shoulder = bahu\nEjaan: S-H-O-U-L-D-E-R (8 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Badan dan kesihatan",
+"standard": "Kosa kata",
+"id": "en4-m-178",
+"input": "choice",
+"question": "Apakah maksud \"shoulder\"?",
+"answer": "bahu",
+"choices": [
+"penat",
+"lutut",
+"kaki",
+"bahu"
+],
+"explanation": "shoulder = bahu\nEjaan: S-H-O-U-L-D-E-R (8 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Badan dan kesihatan",
+"standard": "Kosa kata",
+"id": "en4-s-179",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: demam",
+"question_mcq": "Pilih ejaan yang betul: demam",
+"hint": "f _ _ _ _",
+"answer": "fever",
+"choices": [
+"feve",
+"fevver",
+"fever",
+"fevere"
+],
+"explanation": "fever = demam\nEjaan: F-E-V-E-R (5 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Badan dan kesihatan",
+"standard": "Kosa kata",
+"id": "en4-m-180",
+"input": "choice",
+"question": "Apakah maksud \"fever\"?",
+"answer": "demam",
+"choices": [
+"demam",
+"kaki",
+"bahu",
+"ubat"
+],
+"explanation": "fever = demam\nEjaan: F-E-V-E-R (5 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Badan dan kesihatan",
+"standard": "Kosa kata",
+"id": "en4-s-181",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: batuk",
+"question_mcq": "Pilih ejaan yang betul: batuk",
+"hint": "c _ _ _ _",
+"answer": "cough",
+"choices": [
+"coough",
+"cough",
+"coughe",
+"couh"
+],
+"explanation": "cough = batuk\nEjaan: C-O-U-G-H (5 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Badan dan kesihatan",
+"standard": "Kosa kata",
+"id": "en4-m-182",
+"input": "choice",
+"question": "Apakah maksud \"cough\"?",
+"answer": "batuk",
+"choices": [
+"demam",
+"batuk",
+"ubat",
+"bahu"
+],
+"explanation": "cough = batuk\nEjaan: C-O-U-G-H (5 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Badan dan kesihatan",
+"standard": "Kosa kata",
+"id": "en4-s-183",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: ubat",
+"question_mcq": "Pilih ejaan yang betul: ubat",
+"hint": "m _ _ _ _ _ _ _",
+"answer": "medicine",
+"choices": [
+"medicine",
+"medicin",
+"medciine",
+"meedicine"
+],
+"explanation": "medicine = ubat\nEjaan: M-E-D-I-C-I-N-E (8 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Badan dan kesihatan",
+"standard": "Kosa kata",
+"id": "en4-m-184",
+"input": "choice",
+"question": "Apakah maksud \"medicine\"?",
+"answer": "ubat",
+"choices": [
+"lutut",
+"ubat",
+"kepala",
+"telinga"
+],
+"explanation": "medicine = ubat\nEjaan: M-E-D-I-C-I-N-E (8 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Badan dan kesihatan",
+"standard": "Kosa kata",
+"id": "en4-s-185",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: sakit kepala",
+"question_mcq": "Pilih ejaan yang betul: sakit kepala",
+"hint": "h _ _ _ _ _ _ _",
+"answer": "headache",
+"choices": [
+"heodache",
+"hadache",
+"headach",
+"headache"
+],
+"explanation": "headache = sakit kepala\nEjaan: H-E-A-D-A-C-H-E (8 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Badan dan kesihatan",
+"standard": "Kosa kata",
+"id": "en4-m-186",
+"input": "choice",
+"question": "Apakah maksud \"headache\"?",
+"answer": "sakit kepala",
+"choices": [
+"demam",
+"hidung",
+"batuk",
+"sakit kepala"
+],
+"explanation": "headache = sakit kepala\nEjaan: H-E-A-D-A-C-H-E (8 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Badan dan kesihatan",
+"standard": "Kosa kata",
+"id": "en4-s-187",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: sakit gigi",
+"question_mcq": "Pilih ejaan yang betul: sakit gigi",
+"hint": "t _ _ _ _ _ _ _ _",
+"answer": "toothache",
+"choices": [
+"totohache",
+"toothachu",
+"toothache",
+"toothach"
+],
+"explanation": "toothache = sakit gigi\nEjaan: T-O-O-T-H-A-C-H-E (9 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Badan dan kesihatan",
+"standard": "Kosa kata",
+"id": "en4-m-188",
+"input": "choice",
+"question": "Apakah maksud \"toothache\"?",
+"answer": "sakit gigi",
+"choices": [
+"tangan",
+"sakit gigi",
+"sakit kepala",
+"hidung"
+],
+"explanation": "toothache = sakit gigi\nEjaan: T-O-O-T-H-A-C-H-E (9 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Badan dan kesihatan",
+"standard": "Kosa kata",
+"id": "en4-s-189",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: penat",
+"question_mcq": "Pilih ejaan yang betul: penat",
+"hint": "t _ _ _ _",
+"answer": "tired",
+"choices": [
+"tiired",
+"tired",
+"tird",
+"tied"
+],
+"explanation": "tired = penat\nEjaan: T-I-R-E-D (5 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Badan dan kesihatan",
+"standard": "Kosa kata",
+"id": "en4-m-190",
+"input": "choice",
+"question": "Apakah maksud \"tired\"?",
+"answer": "penat",
+"choices": [
+"sakit kepala",
+"penat",
+"kaki",
+"demam"
+],
+"explanation": "tired = penat\nEjaan: T-I-R-E-D (5 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Badan dan kesihatan",
+"standard": "Kosa kata",
+"id": "en4-s-191",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: lapar",
+"question_mcq": "Pilih ejaan yang betul: lapar",
+"hint": "h _ _ _ _ _",
+"answer": "hungry",
+"choices": [
+"hungry",
+"hungr",
+"hengry",
+"hungrye"
+],
+"explanation": "hungry = lapar\nEjaan: H-U-N-G-R-Y (6 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Badan dan kesihatan",
+"standard": "Kosa kata",
+"id": "en4-m-192",
+"input": "choice",
+"question": "Apakah maksud \"hungry\"?",
+"answer": "lapar",
+"choices": [
+"kepala",
+"lapar",
+"kaki",
+"perut"
+],
+"explanation": "hungry = lapar\nEjaan: H-U-N-G-R-Y (6 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Hari dan cuaca",
+"standard": "Kosa kata",
+"id": "en4-s-193",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: cerah",
+"question_mcq": "Pilih ejaan yang betul: cerah",
+"hint": "s _ _ _ _",
+"answer": "sunny",
+"choices": [
+"suny",
+"senny",
+"sunny",
+"sunnyy"
+],
+"explanation": "sunny = cerah\nEjaan: S-U-N-N-Y (5 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Hari dan cuaca",
+"standard": "Kosa kata",
+"id": "en4-m-194",
+"input": "choice",
+"question": "Apakah maksud \"sunny\"?",
+"answer": "cerah",
+"choices": [
+"esok",
+"cerah",
+"Jumaat",
+"Rabu"
+],
+"explanation": "sunny = cerah\nEjaan: S-U-N-N-Y (5 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Hari dan cuaca",
+"standard": "Kosa kata",
+"id": "en4-s-195",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: hujan",
+"question_mcq": "Pilih ejaan yang betul: hujan",
+"hint": "r _ _ _ _",
+"answer": "rainy",
+"choices": [
+"raiy",
+"rainy",
+"riny",
+"raiyn"
+],
+"explanation": "rainy = hujan\nEjaan: R-A-I-N-Y (5 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Hari dan cuaca",
+"standard": "Kosa kata",
+"id": "en4-m-196",
+"input": "choice",
+"question": "Apakah maksud \"rainy\"?",
+"answer": "hujan",
+"choices": [
+"Rabu",
+"cerah",
+"Isnin",
+"hujan"
+],
+"explanation": "rainy = hujan\nEjaan: R-A-I-N-Y (5 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Hari dan cuaca",
+"standard": "Kosa kata",
+"id": "en4-s-197",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: mendung",
+"question_mcq": "Pilih ejaan yang betul: mendung",
+"hint": "c _ _ _ _ _",
+"answer": "cloudy",
+"choices": [
+"cloudye",
+"cloudy",
+"cloudyy",
+"coludy"
+],
+"explanation": "cloudy = mendung\nEjaan: C-L-O-U-D-Y (6 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Hari dan cuaca",
+"standard": "Kosa kata",
+"id": "en4-m-198",
+"input": "choice",
+"question": "Apakah maksud \"cloudy\"?",
+"answer": "mendung",
+"choices": [
+"mendung",
+"Jumaat",
+"petang",
+"berangin"
+],
+"explanation": "cloudy = mendung\nEjaan: C-L-O-U-D-Y (6 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Hari dan cuaca",
+"standard": "Kosa kata",
+"id": "en4-s-199",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: berangin",
+"question_mcq": "Pilih ejaan yang betul: berangin",
+"hint": "w _ _ _ _",
+"answer": "windy",
+"choices": [
+"windye",
+"windy",
+"widny",
+"winyd"
+],
+"explanation": "windy = berangin\nEjaan: W-I-N-D-Y (5 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Hari dan cuaca",
+"standard": "Kosa kata",
+"id": "en4-m-200",
+"input": "choice",
+"question": "Apakah maksud \"windy\"?",
+"answer": "berangin",
+"choices": [
+"hujan",
+"pagi",
+"berangin",
+"Isnin"
+],
+"explanation": "windy = berangin\nEjaan: W-I-N-D-Y (5 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Hari dan cuaca",
+"standard": "Kosa kata",
+"id": "en4-s-201",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: panas",
+"question_mcq": "Pilih ejaan yang betul: panas",
+"hint": "h _ _",
+"answer": "hot",
+"choices": [
+"hott",
+"hoot",
+"hot",
+"hote"
+],
+"explanation": "hot = panas\nEjaan: H-O-T (3 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Hari dan cuaca",
+"standard": "Kosa kata",
+"id": "en4-m-202",
+"input": "choice",
+"question": "Apakah maksud \"hot\"?",
+"answer": "panas",
+"choices": [
+"Selasa",
+"panas",
+"Ahad",
+"petang"
+],
+"explanation": "hot = panas\nEjaan: H-O-T (3 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Hari dan cuaca",
+"standard": "Kosa kata",
+"id": "en4-s-203",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: Isnin",
+"question_mcq": "Pilih ejaan yang betul: Isnin",
+"hint": "M _ _ _ _ _",
+"answer": "Monday",
+"choices": [
+"Monda",
+"Manday",
+"Modnay",
+"Monday"
+],
+"explanation": "Monday = Isnin\nEjaan: M-O-N-D-A-Y (6 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Hari dan cuaca",
+"standard": "Kosa kata",
+"id": "en4-m-204",
+"input": "choice",
+"question": "Apakah maksud \"Monday\"?",
+"answer": "Isnin",
+"choices": [
+"Isnin",
+"Selasa",
+"Rabu",
+"Jumaat"
+],
+"explanation": "Monday = Isnin\nEjaan: M-O-N-D-A-Y (6 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Hari dan cuaca",
+"standard": "Kosa kata",
+"id": "en4-s-205",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: Selasa",
+"question_mcq": "Pilih ejaan yang betul: Selasa",
+"hint": "T _ _ _ _ _ _",
+"answer": "Tuesday",
+"choices": [
+"Tuusday",
+"Tuesday",
+"Tuesdai",
+"Tueday"
+],
+"explanation": "Tuesday = Selasa\nEjaan: T-U-E-S-D-A-Y (7 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Hari dan cuaca",
+"standard": "Kosa kata",
+"id": "en4-m-206",
+"input": "choice",
+"question": "Apakah maksud \"Tuesday\"?",
+"answer": "Selasa",
+"choices": [
+"cerah",
+"Sabtu",
+"Selasa",
+"panas"
+],
+"explanation": "Tuesday = Selasa\nEjaan: T-U-E-S-D-A-Y (7 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Hari dan cuaca",
+"standard": "Kosa kata",
+"id": "en4-s-207",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: Rabu",
+"question_mcq": "Pilih ejaan yang betul: Rabu",
+"hint": "W _ _ _ _ _ _ _ _",
+"answer": "Wednesday",
+"choices": [
+"Wednecday",
+"Wednesday",
+"Weddnesday",
+"Wednesady"
+],
+"explanation": "Wednesday = Rabu\nEjaan: W-E-D-N-E-S-D-A-Y (9 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Hari dan cuaca",
+"standard": "Kosa kata",
+"id": "en4-m-208",
+"input": "choice",
+"question": "Apakah maksud \"Wednesday\"?",
+"answer": "Rabu",
+"choices": [
+"Selasa",
+"semalam",
+"Rabu",
+"berangin"
+],
+"explanation": "Wednesday = Rabu\nEjaan: W-E-D-N-E-S-D-A-Y (9 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Hari dan cuaca",
+"standard": "Kosa kata",
+"id": "en4-s-209",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: Khamis",
+"question_mcq": "Pilih ejaan yang betul: Khamis",
+"hint": "T _ _ _ _ _ _ _",
+"answer": "Thursday",
+"choices": [
+"Thurssday",
+"Thursday",
+"Thursdaye",
+"Tuhrsday"
+],
+"explanation": "Thursday = Khamis\nEjaan: T-H-U-R-S-D-A-Y (8 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Hari dan cuaca",
+"standard": "Kosa kata",
+"id": "en4-m-210",
+"input": "choice",
+"question": "Apakah maksud \"Thursday\"?",
+"answer": "Khamis",
+"choices": [
+"Khamis",
+"cerah",
+"petang",
+"Rabu"
+],
+"explanation": "Thursday = Khamis\nEjaan: T-H-U-R-S-D-A-Y (8 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Hari dan cuaca",
+"standard": "Kosa kata",
+"id": "en4-s-211",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: Jumaat",
+"question_mcq": "Pilih ejaan yang betul: Jumaat",
+"hint": "F _ _ _ _ _",
+"answer": "Friday",
+"choices": [
+"Fridaay",
+"Fridya",
+"Friiday",
+"Friday"
+],
+"explanation": "Friday = Jumaat\nEjaan: F-R-I-D-A-Y (6 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Hari dan cuaca",
+"standard": "Kosa kata",
+"id": "en4-m-212",
+"input": "choice",
+"question": "Apakah maksud \"Friday\"?",
+"answer": "Jumaat",
+"choices": [
+"Sabtu",
+"Jumaat",
+"cerah",
+"Ahad"
+],
+"explanation": "Friday = Jumaat\nEjaan: F-R-I-D-A-Y (6 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Hari dan cuaca",
+"standard": "Kosa kata",
+"id": "en4-s-213",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: Sabtu",
+"question_mcq": "Pilih ejaan yang betul: Sabtu",
+"hint": "S _ _ _ _ _ _ _",
+"answer": "Saturday",
+"choices": [
+"Saturday",
+"Saturdiy",
+"Sautrday",
+"Saturdaye"
+],
+"explanation": "Saturday = Sabtu\nEjaan: S-A-T-U-R-D-A-Y (8 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Hari dan cuaca",
+"standard": "Kosa kata",
+"id": "en4-m-214",
+"input": "choice",
+"question": "Apakah maksud \"Saturday\"?",
+"answer": "Sabtu",
+"choices": [
+"Isnin",
+"berangin",
+"Sabtu",
+"Jumaat"
+],
+"explanation": "Saturday = Sabtu\nEjaan: S-A-T-U-R-D-A-Y (8 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Hari dan cuaca",
+"standard": "Kosa kata",
+"id": "en4-s-215",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: Ahad",
+"question_mcq": "Pilih ejaan yang betul: Ahad",
+"hint": "S _ _ _ _ _",
+"answer": "Sunday",
+"choices": [
+"Sunday",
+"Sunay",
+"Suday",
+"Sundy"
+],
+"explanation": "Sunday = Ahad\nEjaan: S-U-N-D-A-Y (6 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Hari dan cuaca",
+"standard": "Kosa kata",
+"id": "en4-m-216",
+"input": "choice",
+"question": "Apakah maksud \"Sunday\"?",
+"answer": "Ahad",
+"choices": [
+"semalam",
+"Ahad",
+"berangin",
+"Isnin"
+],
+"explanation": "Sunday = Ahad\nEjaan: S-U-N-D-A-Y (6 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Hari dan cuaca",
+"standard": "Kosa kata",
+"id": "en4-s-217",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: pagi",
+"question_mcq": "Pilih ejaan yang betul: pagi",
+"hint": "m _ _ _ _ _ _",
+"answer": "morning",
+"choices": [
+"morning",
+"mornyng",
+"morninge",
+"mornnig"
+],
+"explanation": "morning = pagi\nEjaan: M-O-R-N-I-N-G (7 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Hari dan cuaca",
+"standard": "Kosa kata",
+"id": "en4-m-218",
+"input": "choice",
+"question": "Apakah maksud \"morning\"?",
+"answer": "pagi",
+"choices": [
+"Khamis",
+"Selasa",
+"esok",
+"pagi"
+],
+"explanation": "morning = pagi\nEjaan: M-O-R-N-I-N-G (7 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Hari dan cuaca",
+"standard": "Kosa kata",
+"id": "en4-s-219",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: petang",
+"question_mcq": "Pilih ejaan yang betul: petang",
+"hint": "e _ _ _ _ _ _",
+"answer": "evening",
+"choices": [
+"evening",
+"evvening",
+"evenig",
+"evenning"
+],
+"explanation": "evening = petang\nEjaan: E-V-E-N-I-N-G (7 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Hari dan cuaca",
+"standard": "Kosa kata",
+"id": "en4-m-220",
+"input": "choice",
+"question": "Apakah maksud \"evening\"?",
+"answer": "petang",
+"choices": [
+"Khamis",
+"Ahad",
+"petang",
+"hujan"
+],
+"explanation": "evening = petang\nEjaan: E-V-E-N-I-N-G (7 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Hari dan cuaca",
+"standard": "Kosa kata",
+"id": "en4-s-221",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: semalam",
+"question_mcq": "Pilih ejaan yang betul: semalam",
+"hint": "y _ _ _ _ _ _ _ _",
+"answer": "yesterday",
+"choices": [
+"yesterdaye",
+"yessterday",
+"yesterdiy",
+"yesterday"
+],
+"explanation": "yesterday = semalam\nEjaan: Y-E-S-T-E-R-D-A-Y (9 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Hari dan cuaca",
+"standard": "Kosa kata",
+"id": "en4-m-222",
+"input": "choice",
+"question": "Apakah maksud \"yesterday\"?",
+"answer": "semalam",
+"choices": [
+"Rabu",
+"cerah",
+"semalam",
+"esok"
+],
+"explanation": "yesterday = semalam\nEjaan: Y-E-S-T-E-R-D-A-Y (9 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Hari dan cuaca",
+"standard": "Kosa kata",
+"id": "en4-s-223",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: esok",
+"question_mcq": "Pilih ejaan yang betul: esok",
+"hint": "t _ _ _ _ _ _ _",
+"answer": "tomorrow",
+"choices": [
+"tomororw",
+"timorrow",
+"tomorrow",
+"tomerrow"
+],
+"explanation": "tomorrow = esok\nEjaan: T-O-M-O-R-R-O-W (8 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Hari dan cuaca",
+"standard": "Kosa kata",
+"id": "en4-m-224",
+"input": "choice",
+"question": "Apakah maksud \"tomorrow\"?",
+"answer": "esok",
+"choices": [
+"cerah",
+"esok",
+"mendung",
+"Khamis"
+],
+"explanation": "tomorrow = esok\nEjaan: T-O-M-O-R-R-O-W (8 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Pengangkutan dan arah",
+"standard": "Kosa kata",
+"id": "en4-s-225",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: basikal",
+"question_mcq": "Pilih ejaan yang betul: basikal",
+"hint": "b _ _ _ _ _ _",
+"answer": "bicycle",
+"choices": [
+"bicycl",
+"bicycla",
+"bicycle",
+"bacycle"
+],
+"explanation": "bicycle = basikal\nEjaan: B-I-C-Y-C-L-E (7 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Pengangkutan dan arah",
+"standard": "Kosa kata",
+"id": "en4-m-226",
+"input": "choice",
+"question": "Apakah maksud \"bicycle\"?",
+"answer": "basikal",
+"choices": [
+"berjalan kaki",
+"motosikal",
+"basikal",
+"kapal terbang"
+],
+"explanation": "bicycle = basikal\nEjaan: B-I-C-Y-C-L-E (7 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Pengangkutan dan arah",
+"standard": "Kosa kata",
+"id": "en4-s-227",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: kereta",
+"question_mcq": "Pilih ejaan yang betul: kereta",
+"hint": "c _ _",
+"answer": "car",
+"choices": [
+"cir",
+"carr",
+"caar",
+"car"
+],
+"explanation": "car = kereta\nEjaan: C-A-R (3 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Pengangkutan dan arah",
+"standard": "Kosa kata",
+"id": "en4-m-228",
+"input": "choice",
+"question": "Apakah maksud \"car\"?",
+"answer": "kereta",
+"choices": [
+"basikal",
+"kereta",
+"kiri",
+"jauh"
+],
+"explanation": "car = kereta\nEjaan: C-A-R (3 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Pengangkutan dan arah",
+"standard": "Kosa kata",
+"id": "en4-s-229",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: kereta api",
+"question_mcq": "Pilih ejaan yang betul: kereta api",
+"hint": "t _ _ _ _",
+"answer": "train",
+"choices": [
+"trin",
+"train",
+"trai",
+"trein"
+],
+"explanation": "train = kereta api\nEjaan: T-R-A-I-N (5 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Pengangkutan dan arah",
+"standard": "Kosa kata",
+"id": "en4-m-230",
+"input": "choice",
+"question": "Apakah maksud \"train\"?",
+"answer": "kereta api",
+"choices": [
+"kereta",
+"peta",
+"basikal",
+"kereta api"
+],
+"explanation": "train = kereta api\nEjaan: T-R-A-I-N (5 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Pengangkutan dan arah",
+"standard": "Kosa kata",
+"id": "en4-s-231",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: kapal",
+"question_mcq": "Pilih ejaan yang betul: kapal",
+"hint": "s _ _ _",
+"answer": "ship",
+"choices": [
+"sihp",
+"ship",
+"shpi",
+"shup"
+],
+"explanation": "ship = kapal\nEjaan: S-H-I-P (4 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Pengangkutan dan arah",
+"standard": "Kosa kata",
+"id": "en4-m-232",
+"input": "choice",
+"question": "Apakah maksud \"ship\"?",
+"answer": "kapal",
+"choices": [
+"kereta api",
+"kapal",
+"kiri",
+"kereta"
+],
+"explanation": "ship = kapal\nEjaan: S-H-I-P (4 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Pengangkutan dan arah",
+"standard": "Kosa kata",
+"id": "en4-s-233",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: kapal terbang",
+"question_mcq": "Pilih ejaan yang betul: kapal terbang",
+"hint": "a _ _ _ _ _ _ _ _",
+"answer": "aeroplane",
+"choices": [
+"aeroplnae",
+"aeroplane",
+"aeroplae",
+"aerplane"
+],
+"explanation": "aeroplane = kapal terbang\nEjaan: A-E-R-O-P-L-A-N-E (9 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Pengangkutan dan arah",
+"standard": "Kosa kata",
+"id": "en4-m-234",
+"input": "choice",
+"question": "Apakah maksud \"aeroplane\"?",
+"answer": "kapal terbang",
+"choices": [
+"kereta",
+"kapal terbang",
+"basikal",
+"selekoh"
+],
+"explanation": "aeroplane = kapal terbang\nEjaan: A-E-R-O-P-L-A-N-E (9 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Pengangkutan dan arah",
+"standard": "Kosa kata",
+"id": "en4-s-235",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: motosikal",
+"question_mcq": "Pilih ejaan yang betul: motosikal",
+"hint": "m _ _ _ _ _ _ _ _ _",
+"answer": "motorcycle",
+"choices": [
+"motorcycel",
+"motorcyycle",
+"motorcycle",
+"motorcycl"
+],
+"explanation": "motorcycle = motosikal\nEjaan: M-O-T-O-R-C-Y-C-L-E (10 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Pengangkutan dan arah",
+"standard": "Kosa kata",
+"id": "en4-m-236",
+"input": "choice",
+"question": "Apakah maksud \"motorcycle\"?",
+"answer": "motosikal",
+"choices": [
+"peta",
+"berjalan kaki",
+"motosikal",
+"dekat"
+],
+"explanation": "motorcycle = motosikal\nEjaan: M-O-T-O-R-C-Y-C-L-E (10 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Pengangkutan dan arah",
+"standard": "Kosa kata",
+"id": "en4-s-237",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: kiri",
+"question_mcq": "Pilih ejaan yang betul: kiri",
+"hint": "l _ _ _",
+"answer": "left",
+"choices": [
+"left",
+"lefte",
+"lef",
+"luft"
+],
+"explanation": "left = kiri\nEjaan: L-E-F-T (4 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Pengangkutan dan arah",
+"standard": "Kosa kata",
+"id": "en4-m-238",
+"input": "choice",
+"question": "Apakah maksud \"left\"?",
+"answer": "kiri",
+"choices": [
+"kiri",
+"berjalan kaki",
+"kanan",
+"jalan raya"
+],
+"explanation": "left = kiri\nEjaan: L-E-F-T (4 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Pengangkutan dan arah",
+"standard": "Kosa kata",
+"id": "en4-s-239",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: kanan",
+"question_mcq": "Pilih ejaan yang betul: kanan",
+"hint": "r _ _ _ _",
+"answer": "right",
+"choices": [
+"right",
+"rightt",
+"riight",
+"rigt"
+],
+"explanation": "right = kanan\nEjaan: R-I-G-H-T (5 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Pengangkutan dan arah",
+"standard": "Kosa kata",
+"id": "en4-m-240",
+"input": "choice",
+"question": "Apakah maksud \"right\"?",
+"answer": "kanan",
+"choices": [
+"berjalan kaki",
+"lurus",
+"basikal",
+"kanan"
+],
+"explanation": "right = kanan\nEjaan: R-I-G-H-T (5 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Pengangkutan dan arah",
+"standard": "Kosa kata",
+"id": "en4-s-241",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: lurus",
+"question_mcq": "Pilih ejaan yang betul: lurus",
+"hint": "s _ _ _ _ _ _ _",
+"answer": "straight",
+"choices": [
+"staight",
+"straighte",
+"straight",
+"striaght"
+],
+"explanation": "straight = lurus\nEjaan: S-T-R-A-I-G-H-T (8 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Pengangkutan dan arah",
+"standard": "Kosa kata",
+"id": "en4-m-242",
+"input": "choice",
+"question": "Apakah maksud \"straight\"?",
+"answer": "lurus",
+"choices": [
+"lurus",
+"basikal",
+"kereta api",
+"kapal"
+],
+"explanation": "straight = lurus\nEjaan: S-T-R-A-I-G-H-T (8 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Pengangkutan dan arah",
+"standard": "Kosa kata",
+"id": "en4-s-243",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: tiket",
+"question_mcq": "Pilih ejaan yang betul: tiket",
+"hint": "t _ _ _ _ _",
+"answer": "ticket",
+"choices": [
+"ticket",
+"tickett",
+"ticet",
+"ticke"
+],
+"explanation": "ticket = tiket\nEjaan: T-I-C-K-E-T (6 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Pengangkutan dan arah",
+"standard": "Kosa kata",
+"id": "en4-m-244",
+"input": "choice",
+"question": "Apakah maksud \"ticket\"?",
+"answer": "tiket",
+"choices": [
+"kapal",
+"basikal",
+"lurus",
+"tiket"
+],
+"explanation": "ticket = tiket\nEjaan: T-I-C-K-E-T (6 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Pengangkutan dan arah",
+"standard": "Kosa kata",
+"id": "en4-s-245",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: jalan raya",
+"question_mcq": "Pilih ejaan yang betul: jalan raya",
+"hint": "r _ _ _",
+"answer": "road",
+"choices": [
+"road",
+"roda",
+"roa",
+"roade"
+],
+"explanation": "road = jalan raya\nEjaan: R-O-A-D (4 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Pengangkutan dan arah",
+"standard": "Kosa kata",
+"id": "en4-m-246",
+"input": "choice",
+"question": "Apakah maksud \"road\"?",
+"answer": "jalan raya",
+"choices": [
+"jalan raya",
+"basikal",
+"kereta api",
+"tiket"
+],
+"explanation": "road = jalan raya\nEjaan: R-O-A-D (4 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Pengangkutan dan arah",
+"standard": "Kosa kata",
+"id": "en4-s-247",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: selekoh",
+"question_mcq": "Pilih ejaan yang betul: selekoh",
+"hint": "c _ _ _ _ _",
+"answer": "corner",
+"choices": [
+"coner",
+"corner",
+"corer",
+"conrer"
+],
+"explanation": "corner = selekoh\nEjaan: C-O-R-N-E-R (6 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Pengangkutan dan arah",
+"standard": "Kosa kata",
+"id": "en4-m-248",
+"input": "choice",
+"question": "Apakah maksud \"corner\"?",
+"answer": "selekoh",
+"choices": [
+"basikal",
+"kapal",
+"dekat",
+"selekoh"
+],
+"explanation": "corner = selekoh\nEjaan: C-O-R-N-E-R (6 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Pengangkutan dan arah",
+"standard": "Kosa kata",
+"id": "en4-s-249",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: dekat",
+"question_mcq": "Pilih ejaan yang betul: dekat",
+"hint": "n _ _ _",
+"answer": "near",
+"choices": [
+"near",
+"neaar",
+"nera",
+"nea"
+],
+"explanation": "near = dekat\nEjaan: N-E-A-R (4 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Pengangkutan dan arah",
+"standard": "Kosa kata",
+"id": "en4-m-250",
+"input": "choice",
+"question": "Apakah maksud \"near\"?",
+"answer": "dekat",
+"choices": [
+"jauh",
+"jalan raya",
+"dekat",
+"kanan"
+],
+"explanation": "near = dekat\nEjaan: N-E-A-R (4 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Pengangkutan dan arah",
+"standard": "Kosa kata",
+"id": "en4-s-251",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: jauh",
+"question_mcq": "Pilih ejaan yang betul: jauh",
+"hint": "f _ _",
+"answer": "far",
+"choices": [
+"far",
+"farr",
+"fir",
+"fer"
+],
+"explanation": "far = jauh\nEjaan: F-A-R (3 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Pengangkutan dan arah",
+"standard": "Kosa kata",
+"id": "en4-m-252",
+"input": "choice",
+"question": "Apakah maksud \"far\"?",
+"answer": "jauh",
+"choices": [
+"tiket",
+"kereta",
+"berjalan kaki",
+"jauh"
+],
+"explanation": "far = jauh\nEjaan: F-A-R (3 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Pengangkutan dan arah",
+"standard": "Kosa kata",
+"id": "en4-s-253",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: berjalan kaki",
+"question_mcq": "Pilih ejaan yang betul: berjalan kaki",
+"hint": "w _ _ _",
+"answer": "walk",
+"choices": [
+"wlk",
+"walk",
+"walke",
+"walkk"
+],
+"explanation": "walk = berjalan kaki\nEjaan: W-A-L-K (4 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Pengangkutan dan arah",
+"standard": "Kosa kata",
+"id": "en4-m-254",
+"input": "choice",
+"question": "Apakah maksud \"walk\"?",
+"answer": "berjalan kaki",
+"choices": [
+"lurus",
+"kiri",
+"berjalan kaki",
+"kapal terbang"
+],
+"explanation": "walk = berjalan kaki\nEjaan: W-A-L-K (4 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Pengangkutan dan arah",
+"standard": "Kosa kata",
+"id": "en4-s-255",
+"input": "text",
+"question": "Eja dalam bahasa Inggeris: peta",
+"question_mcq": "Pilih ejaan yang betul: peta",
+"hint": "m _ _",
+"answer": "map",
+"choices": [
+"maap",
+"map",
+"mapp",
+"mep"
+],
+"explanation": "map = peta\nEjaan: M-A-P (3 huruf)"
+},
+{
+"subject": "Bahasa Inggeris",
+"year": 4,
+"topic": "Pengangkutan dan arah",
+"standard": "Kosa kata",
+"id": "en4-m-256",
+"input": "choice",
+"question": "Apakah maksud \"map\"?",
+"answer": "peta",
+"choices": [
+"jalan raya",
+"berjalan kaki",
+"kanan",
+"peta"
+],
+"explanation": "map = peta\nEjaan: M-A-P (3 huruf)"
+}
+]

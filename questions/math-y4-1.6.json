@@ -1,0 +1,4802 @@
+[
+{
+"id": "m4-1.6.1-001",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.1",
+"question": "16 726 + 42 514 = ?",
+"answer": "59 240",
+"choices": [
+"59 230",
+"59 250",
+"59 240",
+"58 230"
+],
+"explanation": "Susun ikut nilai tempat, tambah dari sa.\nIngat mengumpul semula.\n  16 726\n+ 42 514\n--------\n  59 240"
+},
+{
+"id": "m4-1.6.1-002",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.1",
+"question": "16 425 + 18 924 = ?",
+"answer": "35 349",
+"choices": [
+"35 348",
+"24 349",
+"45 349",
+"35 349"
+],
+"explanation": "Susun ikut nilai tempat, tambah dari sa.\nIngat mengumpul semula.\n  16 425\n+ 18 924\n--------\n  35 349"
+},
+{
+"id": "m4-1.6.1-003",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.1",
+"question": "29 144 + 18 366 + 17 731 = ?",
+"answer": "65 241",
+"choices": [
+"65 341",
+"64 241",
+"44 131",
+"65 241"
+],
+"explanation": "Susun ikut nilai tempat, tambah dari sa.\nIngat mengumpul semula.\n  29 144\n  18 366\n+ 17 731\n--------\n  65 241"
+},
+{
+"id": "m4-1.6.1-004",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.1",
+"question": "43 184 + 3 915 + 14 040 = ?",
+"answer": "61 139",
+"choices": [
+"61 129",
+"61 149",
+"61 139",
+"50 039"
+],
+"explanation": "Susun ikut nilai tempat, tambah dari sa.\nIngat mengumpul semula.\n  43 184\n   3 915\n+ 14 040\n--------\n  61 139"
+},
+{
+"id": "m4-1.6.1-005",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.1",
+"question": "16 722 + 17 244 + 29 159 + 22 070 = ?",
+"answer": "85 195",
+"choices": [
+"85 195",
+"64 085",
+"86 195",
+"85 095"
+],
+"explanation": "Susun ikut nilai tempat, tambah dari sa.\nIngat mengumpul semula.\n  16 722\n  17 244\n  29 159\n+ 22 070\n--------\n  85 195"
+},
+{
+"id": "m4-1.6.1-006",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.1",
+"question": "45 923 + 20 260 = ?",
+"answer": "66 183",
+"choices": [
+"66 183",
+"76 183",
+"67 183",
+"65 183"
+],
+"explanation": "Susun ikut nilai tempat, tambah dari sa.\nIngat mengumpul semula.\n  45 923\n+ 20 260\n--------\n  66 183"
+},
+{
+"id": "m4-1.6.1-007",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.1",
+"question": "33 588 + 32 181 = ?",
+"answer": "65 769",
+"choices": [
+"64 769",
+"65 669",
+"65 769",
+"65 759"
+],
+"explanation": "Susun ikut nilai tempat, tambah dari sa.\nIngat mengumpul semula.\n  33 588\n+ 32 181\n--------\n  65 769"
+},
+{
+"id": "m4-1.6.1-008",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.1",
+"question": "43 762 + 23 578 + 25 825 = ?",
+"answer": "93 165",
+"choices": [
+"83 165",
+"93 165",
+"81 055",
+"93 175"
+],
+"explanation": "Susun ikut nilai tempat, tambah dari sa.\nIngat mengumpul semula.\n  43 762\n  23 578\n+ 25 825\n--------\n  93 165"
+},
+{
+"id": "m4-1.6.1-009",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.1",
+"question": "36 955 + 24 595 + 28 170 = ?",
+"answer": "89 720",
+"choices": [
+"90 720",
+"99 720",
+"89 720",
+"78 510"
+],
+"explanation": "Susun ikut nilai tempat, tambah dari sa.\nIngat mengumpul semula.\n  36 955\n  24 595\n+ 28 170\n--------\n  89 720"
+},
+{
+"id": "m4-1.6.1-010",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.1",
+"question": "30 541 + 11 806 + 5 171 + 268 = ?",
+"answer": "47 786",
+"choices": [
+"46 786",
+"47 785",
+"46 676",
+"47 786"
+],
+"explanation": "Susun ikut nilai tempat, tambah dari sa.\nIngat mengumpul semula.\n  30 541\n  11 806\n   5 171\n+    268\n--------\n  47 786"
+},
+{
+"id": "m4-1.6.1-011",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.1",
+"question": "30 054 + 38 506 = ?",
+"answer": "68 560",
+"choices": [
+"68 561",
+"68 550",
+"69 560",
+"68 560"
+],
+"explanation": "Susun ikut nilai tempat, tambah dari sa.\nIngat mengumpul semula.\n  30 054\n+ 38 506\n--------\n  68 560"
+},
+{
+"id": "m4-1.6.1-012",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.1",
+"question": "11 690 + 23 260 = ?",
+"answer": "34 950",
+"choices": [
+"34 850",
+"34 950",
+"34 960",
+"24 950"
+],
+"explanation": "Susun ikut nilai tempat, tambah dari sa.\nIngat mengumpul semula.\n  11 690\n+ 23 260\n--------\n  34 950"
+},
+{
+"id": "m4-1.6.1-013",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.1",
+"question": "23 565 + 19 474 + 17 126 = ?",
+"answer": "60 165",
+"choices": [
+"60 155",
+"60 164",
+"60 165",
+"49 055"
+],
+"explanation": "Susun ikut nilai tempat, tambah dari sa.\nIngat mengumpul semula.\n  23 565\n  19 474\n+ 17 126\n--------\n  60 165"
+},
+{
+"id": "m4-1.6.1-014",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.1",
+"question": "54 474 + 15 954 + 23 396 = ?",
+"answer": "93 824",
+"choices": [
+"93 824",
+"93 825",
+"82 614",
+"83 824"
+],
+"explanation": "Susun ikut nilai tempat, tambah dari sa.\nIngat mengumpul semula.\n  54 474\n  15 954\n+ 23 396\n--------\n  93 824"
+},
+{
+"id": "m4-1.6.1-015",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.1",
+"question": "35 112 + 13 668 + 28 544 + 2 677 = ?",
+"answer": "80 001",
+"choices": [
+"80 001",
+"79 001",
+"80 011",
+"68 881"
+],
+"explanation": "Susun ikut nilai tempat, tambah dari sa.\nIngat mengumpul semula.\n  35 112\n  13 668\n  28 544\n+  2 677\n--------\n  80 001"
+},
+{
+"id": "m4-1.6.1-016",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.1",
+"question": "44 553 + 7 971 = ?",
+"answer": "52 524",
+"choices": [
+"41 424",
+"52 524",
+"62 524",
+"51 524"
+],
+"explanation": "Susun ikut nilai tempat, tambah dari sa.\nIngat mengumpul semula.\n  44 553\n+  7 971\n--------\n  52 524"
+},
+{
+"id": "m4-1.6.1-017",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.1",
+"question": "20 273 + 23 165 = ?",
+"answer": "43 438",
+"choices": [
+"43 338",
+"43 438",
+"43 439",
+"42 438"
+],
+"explanation": "Susun ikut nilai tempat, tambah dari sa.\nIngat mengumpul semula.\n  20 273\n+ 23 165\n--------\n  43 438"
+},
+{
+"id": "m4-1.6.1-018",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.1",
+"question": "16 319 + 25 709 + 8 741 = ?",
+"answer": "50 769",
+"choices": [
+"39 759",
+"50 769",
+"50 669",
+"50 869"
+],
+"explanation": "Susun ikut nilai tempat, tambah dari sa.\nIngat mengumpul semula.\n  16 319\n  25 709\n+  8 741\n--------\n  50 769"
+},
+{
+"id": "m4-1.6.1-019",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.1",
+"question": "27 095 + 10 408 + 5 388 = ?",
+"answer": "42 891",
+"choices": [
+"52 891",
+"43 891",
+"42 891",
+"32 771"
+],
+"explanation": "Susun ikut nilai tempat, tambah dari sa.\nIngat mengumpul semula.\n  27 095\n  10 408\n+  5 388\n--------\n  42 891"
+},
+{
+"id": "m4-1.6.1-020",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.1",
+"question": "47 780 + 3 175 + 22 573 + 18 488 = ?",
+"answer": "92 016",
+"choices": [
+"92 016",
+"92 006",
+"92 116",
+"70 706"
+],
+"explanation": "Susun ikut nilai tempat, tambah dari sa.\nIngat mengumpul semula.\n  47 780\n   3 175\n  22 573\n+ 18 488\n--------\n  92 016"
+},
+{
+"id": "m4-1.6.1-021",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.1",
+"question": "17 827 + 44 397 = ?",
+"answer": "62 224",
+"choices": [
+"62 234",
+"61 224",
+"51 114",
+"62 224"
+],
+"explanation": "Susun ikut nilai tempat, tambah dari sa.\nIngat mengumpul semula.\n  17 827\n+ 44 397\n--------\n  62 224"
+},
+{
+"id": "m4-1.6.1-022",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.1",
+"question": "29 460 + 8 116 = ?",
+"answer": "37 576",
+"choices": [
+"27 576",
+"37 566",
+"37 676",
+"37 576"
+],
+"explanation": "Susun ikut nilai tempat, tambah dari sa.\nIngat mengumpul semula.\n  29 460\n+  8 116\n--------\n  37 576"
+},
+{
+"id": "m4-1.6.1-023",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.1",
+"question": "52 460 + 11 701 + 19 660 = ?",
+"answer": "83 821",
+"choices": [
+"83 820",
+"83 821",
+"83 822",
+"72 721"
+],
+"explanation": "Susun ikut nilai tempat, tambah dari sa.\nIngat mengumpul semula.\n  52 460\n  11 701\n+ 19 660\n--------\n  83 821"
+},
+{
+"id": "m4-1.6.1-024",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.1",
+"question": "45 581 + 4 202 + 6 111 = ?",
+"answer": "55 894",
+"choices": [
+"55 894",
+"55 895",
+"45 894",
+"55 794"
+],
+"explanation": "Susun ikut nilai tempat, tambah dari sa.\nIngat mengumpul semula.\n  45 581\n   4 202\n+  6 111\n--------\n  55 894"
+},
+{
+"id": "m4-1.6.1-025",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.1",
+"question": "15 861 + 4 643 + 20 638 + 19 552 = ?",
+"answer": "60 694",
+"choices": [
+"60 704",
+"60 694",
+"60 794",
+"48 584"
+],
+"explanation": "Susun ikut nilai tempat, tambah dari sa.\nIngat mengumpul semula.\n  15 861\n   4 643\n  20 638\n+ 19 552\n--------\n  60 694"
+},
+{
+"id": "m4-1.6.1-026",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.1",
+"question": "43 332 + 44 608 = ?",
+"answer": "87 940",
+"choices": [
+"87 940",
+"87 930",
+"97 940",
+"87 941"
+],
+"explanation": "Susun ikut nilai tempat, tambah dari sa.\nIngat mengumpul semula.\n  43 332\n+ 44 608\n--------\n  87 940"
+},
+{
+"id": "m4-1.6.1-027",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.1",
+"question": "54 132 + 31 168 = ?",
+"answer": "85 300",
+"choices": [
+"85 290",
+"85 301",
+"85 300",
+"75 300"
+],
+"explanation": "Susun ikut nilai tempat, tambah dari sa.\nIngat mengumpul semula.\n  54 132\n+ 31 168\n--------\n  85 300"
+},
+{
+"id": "m4-1.6.1-028",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.1",
+"question": "45 830 + 9 898 + 12 315 = ?",
+"answer": "68 043",
+"choices": [
+"69 043",
+"68 043",
+"56 933",
+"68 044"
+],
+"explanation": "Susun ikut nilai tempat, tambah dari sa.\nIngat mengumpul semula.\n  45 830\n   9 898\n+ 12 315\n--------\n  68 043"
+},
+{
+"id": "m4-1.6.1-029",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.1",
+"question": "19 299 + 3 538 + 2 902 = ?",
+"answer": "25 739",
+"choices": [
+"25 739",
+"14 629",
+"25 839",
+"15 739"
+],
+"explanation": "Susun ikut nilai tempat, tambah dari sa.\nIngat mengumpul semula.\n  19 299\n   3 538\n+  2 902\n--------\n  25 739"
+},
+{
+"id": "m4-1.6.1-030",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.1",
+"question": "58 955 + 4 491 + 12 834 + 6 283 = ?",
+"answer": "82 563",
+"choices": [
+"83 563",
+"82 562",
+"82 563",
+"60 353"
+],
+"explanation": "Susun ikut nilai tempat, tambah dari sa.\nIngat mengumpul semula.\n  58 955\n   4 491\n  12 834\n+  6 283\n--------\n  82 563"
+},
+{
+"id": "m4-1.6.1-031",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.1",
+"question": "53 758 + 33 850 = ?",
+"answer": "87 608",
+"choices": [
+"87 708",
+"97 608",
+"87 608",
+"86 508"
+],
+"explanation": "Susun ikut nilai tempat, tambah dari sa.\nIngat mengumpul semula.\n  53 758\n+ 33 850\n--------\n  87 608"
+},
+{
+"id": "m4-1.6.1-032",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.1",
+"question": "57 620 + 7 138 = ?",
+"answer": "64 758",
+"choices": [
+"64 758",
+"64 759",
+"74 758",
+"54 758"
+],
+"explanation": "Susun ikut nilai tempat, tambah dari sa.\nIngat mengumpul semula.\n  57 620\n+  7 138\n--------\n  64 758"
+},
+{
+"id": "m4-1.6.1-033",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.1",
+"question": "14 524 + 11 408 + 2 804 = ?",
+"answer": "28 736",
+"choices": [
+"28 736",
+"28 836",
+"27 726",
+"28 726"
+],
+"explanation": "Susun ikut nilai tempat, tambah dari sa.\nIngat mengumpul semula.\n  14 524\n  11 408\n+  2 804\n--------\n  28 736"
+},
+{
+"id": "m4-1.6.1-034",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.1",
+"question": "22 876 + 10 378 + 5 891 = ?",
+"answer": "39 145",
+"choices": [
+"39 145",
+"39 135",
+"29 145",
+"37 935"
+],
+"explanation": "Susun ikut nilai tempat, tambah dari sa.\nIngat mengumpul semula.\n  22 876\n  10 378\n+  5 891\n--------\n  39 145"
+},
+{
+"id": "m4-1.6.1-035",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.1",
+"question": "27 462 + 27 482 + 3 961 + 10 586 = ?",
+"answer": "69 491",
+"choices": [
+"69 491",
+"57 281",
+"69 591",
+"70 491"
+],
+"explanation": "Susun ikut nilai tempat, tambah dari sa.\nIngat mengumpul semula.\n  27 462\n  27 482\n   3 961\n+ 10 586\n--------\n  69 491"
+},
+{
+"id": "m4-1.6.1-036",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.1",
+"question": "46 027 + 1 523 = ?",
+"answer": "47 550",
+"choices": [
+"47 551",
+"47 540",
+"47 550",
+"57 550"
+],
+"explanation": "Susun ikut nilai tempat, tambah dari sa.\nIngat mengumpul semula.\n  46 027\n+  1 523\n--------\n  47 550"
+},
+{
+"id": "m4-1.6.1-037",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.1",
+"question": "27 501 + 789 = ?",
+"answer": "28 290",
+"choices": [
+"27 280",
+"28 300",
+"28 290",
+"18 290"
+],
+"explanation": "Susun ikut nilai tempat, tambah dari sa.\nIngat mengumpul semula.\n  27 501\n+    789\n--------\n  28 290"
+},
+{
+"id": "m4-1.6.1-038",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.1",
+"question": "17 919 + 7 304 + 20 949 = ?",
+"answer": "46 172",
+"choices": [
+"34 152",
+"46 171",
+"46 173",
+"46 172"
+],
+"explanation": "Susun ikut nilai tempat, tambah dari sa.\nIngat mengumpul semula.\n  17 919\n   7 304\n+ 20 949\n--------\n  46 172"
+},
+{
+"id": "m4-1.6.1-039",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.1",
+"question": "16 264 + 25 296 + 473 = ?",
+"answer": "42 033",
+"choices": [
+"52 033",
+"42 032",
+"42 033",
+"31 823"
+],
+"explanation": "Susun ikut nilai tempat, tambah dari sa.\nIngat mengumpul semula.\n  16 264\n  25 296\n+    473\n--------\n  42 033"
+},
+{
+"id": "m4-1.6.1-040",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.1",
+"question": "46 060 + 13 847 + 1 557 + 6 170 = ?",
+"answer": "67 634",
+"choices": [
+"67 644",
+"67 634",
+"56 424",
+"67 534"
+],
+"explanation": "Susun ikut nilai tempat, tambah dari sa.\nIngat mengumpul semula.\n  46 060\n  13 847\n   1 557\n+  6 170\n--------\n  67 634"
+},
+{
+"id": "m4-1.6.1-041",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.1",
+"question": "18 731 + 32 212 = ?",
+"answer": "50 943",
+"choices": [
+"40 943",
+"60 943",
+"50 943",
+"50 942"
+],
+"explanation": "Susun ikut nilai tempat, tambah dari sa.\nIngat mengumpul semula.\n  18 731\n+ 32 212\n--------\n  50 943"
+},
+{
+"id": "m4-1.6.1-042",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.1",
+"question": "57 571 + 4 330 = ?",
+"answer": "61 901",
+"choices": [
+"60 901",
+"61 901",
+"51 801",
+"62 901"
+],
+"explanation": "Susun ikut nilai tempat, tambah dari sa.\nIngat mengumpul semula.\n  57 571\n+  4 330\n--------\n  61 901"
+},
+{
+"id": "m4-1.6.1-043",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.1",
+"question": "21 426 + 18 517 + 28 395 = ?",
+"answer": "68 338",
+"choices": [
+"68 328",
+"68 438",
+"68 338",
+"57 228"
+],
+"explanation": "Susun ikut nilai tempat, tambah dari sa.\nIngat mengumpul semula.\n  21 426\n  18 517\n+ 28 395\n--------\n  68 338"
+},
+{
+"id": "m4-1.6.1-044",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.1",
+"question": "18 289 + 28 132 + 17 354 = ?",
+"answer": "63 775",
+"choices": [
+"73 775",
+"62 775",
+"63 775",
+"43 665"
+],
+"explanation": "Susun ikut nilai tempat, tambah dari sa.\nIngat mengumpul semula.\n  18 289\n  28 132\n+ 17 354\n--------\n  63 775"
+},
+{
+"id": "m4-1.6.1-045",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.1",
+"question": "53 055 + 4 817 + 4 401 + 26 226 = ?",
+"answer": "88 499",
+"choices": [
+"88 498",
+"88 499",
+"89 499",
+"77 489"
+],
+"explanation": "Susun ikut nilai tempat, tambah dari sa.\nIngat mengumpul semula.\n  53 055\n   4 817\n   4 401\n+ 26 226\n--------\n  88 499"
+},
+{
+"id": "m4-1.6.1-046",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.1",
+"question": "59 241 + 3 615 = ?",
+"answer": "62 856",
+"choices": [
+"62 956",
+"63 856",
+"52 856",
+"62 856"
+],
+"explanation": "Susun ikut nilai tempat, tambah dari sa.\nIngat mengumpul semula.\n  59 241\n+  3 615\n--------\n  62 856"
+},
+{
+"id": "m4-1.6.1-047",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.1",
+"question": "19 545 + 21 366 = ?",
+"answer": "40 911",
+"choices": [
+"41 911",
+"40 911",
+"41 011",
+"30 801"
+],
+"explanation": "Susun ikut nilai tempat, tambah dari sa.\nIngat mengumpul semula.\n  19 545\n+ 21 366\n--------\n  40 911"
+},
+{
+"id": "m4-1.6.1-048",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.1",
+"question": "37 711 + 26 853 + 3 050 = ?",
+"answer": "67 614",
+"choices": [
+"67 614",
+"56 514",
+"67 615",
+"67 514"
+],
+"explanation": "Susun ikut nilai tempat, tambah dari sa.\nIngat mengumpul semula.\n  37 711\n  26 853\n+  3 050\n--------\n  67 614"
+},
+{
+"id": "m4-1.6.1-049",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.1",
+"question": "56 205 + 28 154 + 12 001 = ?",
+"answer": "96 360",
+"choices": [
+"96 370",
+"86 350",
+"96 350",
+"96 360"
+],
+"explanation": "Susun ikut nilai tempat, tambah dari sa.\nIngat mengumpul semula.\n  56 205\n  28 154\n+ 12 001\n--------\n  96 360"
+},
+{
+"id": "m4-1.6.1-050",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.1",
+"question": "20 359 + 22 350 + 20 487 + 22 641 = ?",
+"answer": "85 837",
+"choices": [
+"85 837",
+"84 627",
+"86 837",
+"85 737"
+],
+"explanation": "Susun ikut nilai tempat, tambah dari sa.\nIngat mengumpul semula.\n  20 359\n  22 350\n  20 487\n+ 22 641\n--------\n  85 837"
+},
+{
+"id": "m4-1.6.1-051",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.1",
+"question": "27 896 + 30 259 = ?",
+"answer": "58 155",
+"choices": [
+"57 045",
+"58 155",
+"58 154",
+"58 255"
+],
+"explanation": "Susun ikut nilai tempat, tambah dari sa.\nIngat mengumpul semula.\n  27 896\n+ 30 259\n--------\n  58 155"
+},
+{
+"id": "m4-1.6.1-052",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.1",
+"question": "31 381 + 36 812 = ?",
+"answer": "68 193",
+"choices": [
+"67 193",
+"68 293",
+"78 193",
+"68 193"
+],
+"explanation": "Susun ikut nilai tempat, tambah dari sa.\nIngat mengumpul semula.\n  31 381\n+ 36 812\n--------\n  68 193"
+},
+{
+"id": "m4-1.6.1-053",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.1",
+"question": "46 987 + 17 389 + 14 925 = ?",
+"answer": "79 301",
+"choices": [
+"89 301",
+"79 401",
+"67 181",
+"79 301"
+],
+"explanation": "Susun ikut nilai tempat, tambah dari sa.\nIngat mengumpul semula.\n  46 987\n  17 389\n+ 14 925\n--------\n  79 301"
+},
+{
+"id": "m4-1.6.1-054",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.1",
+"question": "26 708 + 17 623 + 28 296 = ?",
+"answer": "72 627",
+"choices": [
+"72 627",
+"51 517",
+"82 627",
+"72 727"
+],
+"explanation": "Susun ikut nilai tempat, tambah dari sa.\nIngat mengumpul semula.\n  26 708\n  17 623\n+ 28 296\n--------\n  72 627"
+},
+{
+"id": "m4-1.6.1-055",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.1",
+"question": "43 691 + 8 047 + 13 208 + 7 912 = ?",
+"answer": "72 858",
+"choices": [
+"72 858",
+"51 748",
+"62 858",
+"72 848"
+],
+"explanation": "Susun ikut nilai tempat, tambah dari sa.\nIngat mengumpul semula.\n  43 691\n   8 047\n  13 208\n+  7 912\n--------\n  72 858"
+},
+{
+"id": "m4-1.6.1-056",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.1",
+"question": "40 501 + 34 803 = ?",
+"answer": "75 304",
+"choices": [
+"75 314",
+"74 304",
+"75 305",
+"75 304"
+],
+"explanation": "Susun ikut nilai tempat, tambah dari sa.\nIngat mengumpul semula.\n  40 501\n+ 34 803\n--------\n  75 304"
+},
+{
+"id": "m4-1.6.1-057",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.1",
+"question": "14 979 + 38 541 = ?",
+"answer": "53 520",
+"choices": [
+"53 420",
+"63 520",
+"53 520",
+"42 410"
+],
+"explanation": "Susun ikut nilai tempat, tambah dari sa.\nIngat mengumpul semula.\n  14 979\n+ 38 541\n--------\n  53 520"
+},
+{
+"id": "m4-1.6.1-058",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.1",
+"question": "21 075 + 24 733 + 26 327 = ?",
+"answer": "72 135",
+"choices": [
+"61 025",
+"72 135",
+"72 235",
+"82 135"
+],
+"explanation": "Susun ikut nilai tempat, tambah dari sa.\nIngat mengumpul semula.\n  21 075\n  24 733\n+ 26 327\n--------\n  72 135"
+},
+{
+"id": "m4-1.6.1-059",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.1",
+"question": "40 603 + 29 023 + 22 836 = ?",
+"answer": "92 462",
+"choices": [
+"92 362",
+"92 462",
+"92 452",
+"81 452"
+],
+"explanation": "Susun ikut nilai tempat, tambah dari sa.\nIngat mengumpul semula.\n  40 603\n  29 023\n+ 22 836\n--------\n  92 462"
+},
+{
+"id": "m4-1.6.1-060",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.1",
+"question": "50 484 + 6 804 + 339 + 9 501 = ?",
+"answer": "67 128",
+"choices": [
+"67 228",
+"55 018",
+"67 128",
+"66 128"
+],
+"explanation": "Susun ikut nilai tempat, tambah dari sa.\nIngat mengumpul semula.\n  50 484\n   6 804\n     339\n+  9 501\n--------\n  67 128"
+},
+{
+"id": "m4-1.6.2-061",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.2",
+"question": "49 923 − 36 177 = ?",
+"answer": "13 746",
+"choices": [
+"13 854",
+"13 746",
+"13 745",
+"14 746"
+],
+"explanation": "Tolak dari sa. Jika tidak cukup, kumpul semula dari nilai tempat di sebelah kiri.\n  49 923\n− 36 177\n--------\n  13 746"
+},
+{
+"id": "m4-1.6.2-062",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.2",
+"question": "42 488 − 16 524 = ?",
+"answer": "25 964",
+"choices": [
+"34 164",
+"25 965",
+"25 964",
+"25 864"
+],
+"explanation": "Tolak dari sa. Jika tidak cukup, kumpul semula dari nilai tempat di sebelah kiri.\n  42 488\n− 16 524\n--------\n  25 964"
+},
+{
+"id": "m4-1.6.2-063",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.2",
+"question": "94 303 − 68 740 = ?",
+"answer": "25 563",
+"choices": [
+"24 563",
+"34 443",
+"25 563",
+"25 562"
+],
+"explanation": "Tolak dari sa. Jika tidak cukup, kumpul semula dari nilai tempat di sebelah kiri.\n  94 303\n− 68 740\n--------\n  25 563"
+},
+{
+"id": "m4-1.6.2-064",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.2",
+"question": "74 870 − 45 382 = ?",
+"answer": "29 488",
+"choices": [
+"31 512",
+"29 488",
+"29 588",
+"28 488"
+],
+"explanation": "Tolak dari sa. Jika tidak cukup, kumpul semula dari nilai tempat di sebelah kiri.\n  74 870\n− 45 382\n--------\n  29 488"
+},
+{
+"id": "m4-1.6.2-065",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.2",
+"question": "60 222 − 49 924 = ?",
+"answer": "10 298",
+"choices": [
+"10 298",
+"9 298",
+"10 288",
+"29 702"
+],
+"explanation": "Tolak dari sa. Jika tidak cukup, kumpul semula dari nilai tempat di sebelah kiri.\n  60 222\n− 49 924\n--------\n  10 298"
+},
+{
+"id": "m4-1.6.2-066",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.2",
+"question": "34 828 − 5 424 = ?",
+"answer": "29 404",
+"choices": [
+"30 404",
+"29 404",
+"29 405",
+"31 404"
+],
+"explanation": "Tolak dari sa. Jika tidak cukup, kumpul semula dari nilai tempat di sebelah kiri.\n  34 828\n−  5 424\n--------\n  29 404"
+},
+{
+"id": "m4-1.6.2-067",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.2",
+"question": "78 206 − 16 923 = ?",
+"answer": "61 283",
+"choices": [
+"61 283",
+"61 183",
+"62 723",
+"61 282"
+],
+"explanation": "Tolak dari sa. Jika tidak cukup, kumpul semula dari nilai tempat di sebelah kiri.\n  78 206\n− 16 923\n--------\n  61 283"
+},
+{
+"id": "m4-1.6.2-068",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.2",
+"question": "73 797 − 62 538 = ?",
+"answer": "11 259",
+"choices": [
+"11 258",
+"11 261",
+"11 259",
+"11 359"
+],
+"explanation": "Tolak dari sa. Jika tidak cukup, kumpul semula dari nilai tempat di sebelah kiri.\n  73 797\n− 62 538\n--------\n  11 259"
+},
+{
+"id": "m4-1.6.2-069",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.2",
+"question": "41 741 − 7 652 = ?",
+"answer": "34 089",
+"choices": [
+"34 089",
+"46 111",
+"44 089",
+"34 088"
+],
+"explanation": "Tolak dari sa. Jika tidak cukup, kumpul semula dari nilai tempat di sebelah kiri.\n  41 741\n−  7 652\n--------\n  34 089"
+},
+{
+"id": "m4-1.6.2-070",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.2",
+"question": "65 565 − 57 730 = ?",
+"answer": "7 835",
+"choices": [
+"12 235",
+"7 835",
+"8 835",
+"6 835"
+],
+"explanation": "Tolak dari sa. Jika tidak cukup, kumpul semula dari nilai tempat di sebelah kiri.\n  65 565\n− 57 730\n--------\n   7 835"
+},
+{
+"id": "m4-1.6.2-071",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.2",
+"question": "78 304 − 50 172 = ?",
+"answer": "28 132",
+"choices": [
+"27 132",
+"28 272",
+"28 132",
+"28 142"
+],
+"explanation": "Tolak dari sa. Jika tidak cukup, kumpul semula dari nilai tempat di sebelah kiri.\n  78 304\n− 50 172\n--------\n  28 132"
+},
+{
+"id": "m4-1.6.2-072",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.2",
+"question": "86 325 − 46 897 = ?",
+"answer": "39 428",
+"choices": [
+"39 428",
+"39 418",
+"49 428",
+"40 572"
+],
+"explanation": "Tolak dari sa. Jika tidak cukup, kumpul semula dari nilai tempat di sebelah kiri.\n  86 325\n− 46 897\n--------\n  39 428"
+},
+{
+"id": "m4-1.6.2-073",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.2",
+"question": "66 691 − 57 596 = ?",
+"answer": "9 095",
+"choices": [
+"11 105",
+"9 095",
+"9 085",
+"19 095"
+],
+"explanation": "Tolak dari sa. Jika tidak cukup, kumpul semula dari nilai tempat di sebelah kiri.\n  66 691\n− 57 596\n--------\n   9 095"
+},
+{
+"id": "m4-1.6.2-074",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.2",
+"question": "69 020 − 5 072 = ?",
+"answer": "63 948",
+"choices": [
+"63 848",
+"62 948",
+"64 052",
+"63 948"
+],
+"explanation": "Tolak dari sa. Jika tidak cukup, kumpul semula dari nilai tempat di sebelah kiri.\n  69 020\n−  5 072\n--------\n  63 948"
+},
+{
+"id": "m4-1.6.2-075",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.2",
+"question": "62 099 − 21 355 = ?",
+"answer": "40 744",
+"choices": [
+"40 744",
+"40 734",
+"39 744",
+"41 344"
+],
+"explanation": "Tolak dari sa. Jika tidak cukup, kumpul semula dari nilai tempat di sebelah kiri.\n  62 099\n− 21 355\n--------\n  40 744"
+},
+{
+"id": "m4-1.6.2-076",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.2",
+"question": "64 680 − 39 957 = ?",
+"answer": "24 723",
+"choices": [
+"24 724",
+"14 723",
+"24 723",
+"35 337"
+],
+"explanation": "Tolak dari sa. Jika tidak cukup, kumpul semula dari nilai tempat di sebelah kiri.\n  64 680\n− 39 957\n--------\n  24 723"
+},
+{
+"id": "m4-1.6.2-077",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.2",
+"question": "80 787 − 56 449 = ?",
+"answer": "24 338",
+"choices": [
+"24 238",
+"24 338",
+"14 338",
+"36 342"
+],
+"explanation": "Tolak dari sa. Jika tidak cukup, kumpul semula dari nilai tempat di sebelah kiri.\n  80 787\n− 56 449\n--------\n  24 338"
+},
+{
+"id": "m4-1.6.2-078",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.2",
+"question": "53 520 − 47 718 = ?",
+"answer": "5 802",
+"choices": [
+"5 802",
+"5 702",
+"14 218",
+"4 802"
+],
+"explanation": "Tolak dari sa. Jika tidak cukup, kumpul semula dari nilai tempat di sebelah kiri.\n  53 520\n− 47 718\n--------\n   5 802"
+},
+{
+"id": "m4-1.6.2-079",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.2",
+"question": "33 413 − 23 769 = ?",
+"answer": "9 644",
+"choices": [
+"10 356",
+"8 644",
+"9 644",
+"9 544"
+],
+"explanation": "Tolak dari sa. Jika tidak cukup, kumpul semula dari nilai tempat di sebelah kiri.\n  33 413\n− 23 769\n--------\n   9 644"
+},
+{
+"id": "m4-1.6.2-080",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.2",
+"question": "89 149 − 55 927 = ?",
+"answer": "33 222",
+"choices": [
+"33 222",
+"33 232",
+"43 222",
+"34 822"
+],
+"explanation": "Tolak dari sa. Jika tidak cukup, kumpul semula dari nilai tempat di sebelah kiri.\n  89 149\n− 55 927\n--------\n  33 222"
+},
+{
+"id": "m4-1.6.2-081",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.2",
+"question": "41 362 − 24 450 = ?",
+"answer": "16 912",
+"choices": [
+"23 112",
+"16 912",
+"17 912",
+"16 902"
+],
+"explanation": "Tolak dari sa. Jika tidak cukup, kumpul semula dari nilai tempat di sebelah kiri.\n  41 362\n− 24 450\n--------\n  16 912"
+},
+{
+"id": "m4-1.6.2-082",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.2",
+"question": "64 097 − 27 607 = ?",
+"answer": "36 490",
+"choices": [
+"36 490",
+"43 690",
+"36 500",
+"36 489"
+],
+"explanation": "Tolak dari sa. Jika tidak cukup, kumpul semula dari nilai tempat di sebelah kiri.\n  64 097\n− 27 607\n--------\n  36 490"
+},
+{
+"id": "m4-1.6.2-083",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.2",
+"question": "66 690 − 26 319 = ?",
+"answer": "40 371",
+"choices": [
+"40 389",
+"40 371",
+"50 371",
+"40 381"
+],
+"explanation": "Tolak dari sa. Jika tidak cukup, kumpul semula dari nilai tempat di sebelah kiri.\n  66 690\n− 26 319\n--------\n  40 371"
+},
+{
+"id": "m4-1.6.2-084",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.2",
+"question": "35 224 − 22 683 = ?",
+"answer": "12 541",
+"choices": [
+"13 461",
+"12 551",
+"12 542",
+"12 541"
+],
+"explanation": "Tolak dari sa. Jika tidak cukup, kumpul semula dari nilai tempat di sebelah kiri.\n  35 224\n− 22 683\n--------\n  12 541"
+},
+{
+"id": "m4-1.6.2-085",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.2",
+"question": "43 140 − 4 258 = ?",
+"answer": "38 882",
+"choices": [
+"38 872",
+"38 982",
+"41 118",
+"38 882"
+],
+"explanation": "Tolak dari sa. Jika tidak cukup, kumpul semula dari nilai tempat di sebelah kiri.\n  43 140\n−  4 258\n--------\n  38 882"
+},
+{
+"id": "m4-1.6.2-086",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.2",
+"question": "35 276 − 5 378 = ?",
+"answer": "29 898",
+"choices": [
+"29 898",
+"30 102",
+"29 888",
+"30 898"
+],
+"explanation": "Tolak dari sa. Jika tidak cukup, kumpul semula dari nilai tempat di sebelah kiri.\n  35 276\n−  5 378\n--------\n  29 898"
+},
+{
+"id": "m4-1.6.2-087",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.2",
+"question": "44 925 − 4 346 = ?",
+"answer": "40 579",
+"choices": [
+"40 578",
+"30 579",
+"40 621",
+"40 579"
+],
+"explanation": "Tolak dari sa. Jika tidak cukup, kumpul semula dari nilai tempat di sebelah kiri.\n  44 925\n−  4 346\n--------\n  40 579"
+},
+{
+"id": "m4-1.6.2-088",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.2",
+"question": "82 651 − 58 814 = ?",
+"answer": "23 837",
+"choices": [
+"36 243",
+"23 837",
+"33 837",
+"23 838"
+],
+"explanation": "Tolak dari sa. Jika tidak cukup, kumpul semula dari nilai tempat di sebelah kiri.\n  82 651\n− 58 814\n--------\n  23 837"
+},
+{
+"id": "m4-1.6.2-089",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.2",
+"question": "46 942 − 22 061 = ?",
+"answer": "24 881",
+"choices": [
+"34 881",
+"24 921",
+"14 881",
+"24 881"
+],
+"explanation": "Tolak dari sa. Jika tidak cukup, kumpul semula dari nilai tempat di sebelah kiri.\n  46 942\n− 22 061\n--------\n  24 881"
+},
+{
+"id": "m4-1.6.2-090",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.2",
+"question": "95 629 − 88 821 = ?",
+"answer": "6 808",
+"choices": [
+"13 208",
+"6 809",
+"6 807",
+"6 808"
+],
+"explanation": "Tolak dari sa. Jika tidak cukup, kumpul semula dari nilai tempat di sebelah kiri.\n  95 629\n− 88 821\n--------\n   6 808"
+},
+{
+"id": "m4-1.6.2-091",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.2",
+"question": "80 815 − 74 168 = ?",
+"answer": "6 647",
+"choices": [
+"6 647",
+"16 647",
+"14 753",
+"6 747"
+],
+"explanation": "Tolak dari sa. Jika tidak cukup, kumpul semula dari nilai tempat di sebelah kiri.\n  80 815\n− 74 168\n--------\n   6 647"
+},
+{
+"id": "m4-1.6.2-092",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.2",
+"question": "44 597 − 12 664 = ?",
+"answer": "31 933",
+"choices": [
+"31 933",
+"31 932",
+"32 033",
+"32 133"
+],
+"explanation": "Tolak dari sa. Jika tidak cukup, kumpul semula dari nilai tempat di sebelah kiri.\n  44 597\n− 12 664\n--------\n  31 933"
+},
+{
+"id": "m4-1.6.2-093",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.2",
+"question": "82 094 − 5 460 = ?",
+"answer": "76 634",
+"choices": [
+"76 634",
+"83 434",
+"76 633",
+"86 634"
+],
+"explanation": "Tolak dari sa. Jika tidak cukup, kumpul semula dari nilai tempat di sebelah kiri.\n  82 094\n−  5 460\n--------\n  76 634"
+},
+{
+"id": "m4-1.6.2-094",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.2",
+"question": "29 416 − 16 688 = ?",
+"answer": "12 728",
+"choices": [
+"12 727",
+"12 728",
+"12 828",
+"13 272"
+],
+"explanation": "Tolak dari sa. Jika tidak cukup, kumpul semula dari nilai tempat di sebelah kiri.\n  29 416\n− 16 688\n--------\n  12 728"
+},
+{
+"id": "m4-1.6.2-095",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.2",
+"question": "90 808 − 2 485 = ?",
+"answer": "88 323",
+"choices": [
+"92 483",
+"88 323",
+"88 322",
+"88 223"
+],
+"explanation": "Tolak dari sa. Jika tidak cukup, kumpul semula dari nilai tempat di sebelah kiri.\n  90 808\n−  2 485\n--------\n  88 323"
+},
+{
+"id": "m4-1.6.2-096",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.2",
+"question": "25 601 − 12 727 = ?",
+"answer": "12 874",
+"choices": [
+"12 874",
+"13 126",
+"12 774",
+"11 874"
+],
+"explanation": "Tolak dari sa. Jika tidak cukup, kumpul semula dari nilai tempat di sebelah kiri.\n  25 601\n− 12 727\n--------\n  12 874"
+},
+{
+"id": "m4-1.6.2-097",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.2",
+"question": "72 760 − 71 424 = ?",
+"answer": "1 336",
+"choices": [
+"1 326",
+"1 336",
+"1 344",
+"1 337"
+],
+"explanation": "Tolak dari sa. Jika tidak cukup, kumpul semula dari nilai tempat di sebelah kiri.\n  72 760\n− 71 424\n--------\n   1 336"
+},
+{
+"id": "m4-1.6.2-098",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.2",
+"question": "66 652 − 63 746 = ?",
+"answer": "2 906",
+"choices": [
+"3 114",
+"2 906",
+"2 896",
+"3 906"
+],
+"explanation": "Tolak dari sa. Jika tidak cukup, kumpul semula dari nilai tempat di sebelah kiri.\n  66 652\n− 63 746\n--------\n   2 906"
+},
+{
+"id": "m4-1.6.2-099",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.2",
+"question": "35 893 − 3 516 = ?",
+"answer": "32 377",
+"choices": [
+"32 377",
+"31 377",
+"42 377",
+"32 383"
+],
+"explanation": "Tolak dari sa. Jika tidak cukup, kumpul semula dari nilai tempat di sebelah kiri.\n  35 893\n−  3 516\n--------\n  32 377"
+},
+{
+"id": "m4-1.6.2-100",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.2",
+"question": "57 506 − 28 696 = ?",
+"answer": "28 810",
+"choices": [
+"28 820",
+"28 810",
+"31 190",
+"28 710"
+],
+"explanation": "Tolak dari sa. Jika tidak cukup, kumpul semula dari nilai tempat di sebelah kiri.\n  57 506\n− 28 696\n--------\n  28 810"
+},
+{
+"id": "m4-1.6.2-101",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.2",
+"question": "63 344 − 37 039 = ?",
+"answer": "26 305",
+"choices": [
+"26 305",
+"34 315",
+"25 305",
+"27 305"
+],
+"explanation": "Tolak dari sa. Jika tidak cukup, kumpul semula dari nilai tempat di sebelah kiri.\n  63 344\n− 37 039\n--------\n  26 305"
+},
+{
+"id": "m4-1.6.2-102",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.2",
+"question": "81 146 − 60 593 = ?",
+"answer": "20 553",
+"choices": [
+"20 553",
+"21 453",
+"20 552",
+"19 553"
+],
+"explanation": "Tolak dari sa. Jika tidak cukup, kumpul semula dari nilai tempat di sebelah kiri.\n  81 146\n− 60 593\n--------\n  20 553"
+},
+{
+"id": "m4-1.6.2-103",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.2",
+"question": "61 212 − 28 454 = ?",
+"answer": "32 758",
+"choices": [
+"32 858",
+"47 242",
+"32 758",
+"32 748"
+],
+"explanation": "Tolak dari sa. Jika tidak cukup, kumpul semula dari nilai tempat di sebelah kiri.\n  61 212\n− 28 454\n--------\n  32 758"
+},
+{
+"id": "m4-1.6.2-104",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.2",
+"question": "55 415 − 1 886 = ?",
+"answer": "53 529",
+"choices": [
+"53 529",
+"53 539",
+"53 530",
+"54 471"
+],
+"explanation": "Tolak dari sa. Jika tidak cukup, kumpul semula dari nilai tempat di sebelah kiri.\n  55 415\n−  1 886\n--------\n  53 529"
+},
+{
+"id": "m4-1.6.2-105",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.2",
+"question": "72 119 − 2 035 = ?",
+"answer": "70 084",
+"choices": [
+"70 124",
+"60 084",
+"70 083",
+"70 084"
+],
+"explanation": "Tolak dari sa. Jika tidak cukup, kumpul semula dari nilai tempat di sebelah kiri.\n  72 119\n−  2 035\n--------\n  70 084"
+},
+{
+"id": "m4-1.6.2-106",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.2",
+"question": "61 089 − 42 596 = ?",
+"answer": "18 493",
+"choices": [
+"18 593",
+"18 493",
+"8 493",
+"21 513"
+],
+"explanation": "Tolak dari sa. Jika tidak cukup, kumpul semula dari nilai tempat di sebelah kiri.\n  61 089\n− 42 596\n--------\n  18 493"
+},
+{
+"id": "m4-1.6.2-107",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.2",
+"question": "84 585 − 27 321 = ?",
+"answer": "57 264",
+"choices": [
+"63 264",
+"57 264",
+"57 164",
+"57 263"
+],
+"explanation": "Tolak dari sa. Jika tidak cukup, kumpul semula dari nilai tempat di sebelah kiri.\n  84 585\n− 27 321\n--------\n  57 264"
+},
+{
+"id": "m4-1.6.2-108",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.2",
+"question": "75 116 − 53 402 = ?",
+"answer": "21 714",
+"choices": [
+"22 314",
+"21 715",
+"22 714",
+"21 714"
+],
+"explanation": "Tolak dari sa. Jika tidak cukup, kumpul semula dari nilai tempat di sebelah kiri.\n  75 116\n− 53 402\n--------\n  21 714"
+},
+{
+"id": "m4-1.6.2-109",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.2",
+"question": "25 103 − 2 631 = ?",
+"answer": "22 472",
+"choices": [
+"12 472",
+"23 472",
+"23 532",
+"22 472"
+],
+"explanation": "Tolak dari sa. Jika tidak cukup, kumpul semula dari nilai tempat di sebelah kiri.\n  25 103\n−  2 631\n--------\n  22 472"
+},
+{
+"id": "m4-1.6.2-110",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.2",
+"question": "32 921 − 12 049 = ?",
+"answer": "20 872",
+"choices": [
+"20 872",
+"30 872",
+"10 872",
+"20 928"
+],
+"explanation": "Tolak dari sa. Jika tidak cukup, kumpul semula dari nilai tempat di sebelah kiri.\n  32 921\n− 12 049\n--------\n  20 872"
+},
+{
+"id": "m4-1.6.2-111",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.2",
+"question": "82 196 − 3 669 = ?",
+"answer": "78 527",
+"choices": [
+"77 527",
+"78 527",
+"78 627",
+"81 533"
+],
+"explanation": "Tolak dari sa. Jika tidak cukup, kumpul semula dari nilai tempat di sebelah kiri.\n  82 196\n−  3 669\n--------\n  78 527"
+},
+{
+"id": "m4-1.6.2-112",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.2",
+"question": "33 206 − 17 783 = ?",
+"answer": "15 423",
+"choices": [
+"15 413",
+"24 583",
+"15 523",
+"15 423"
+],
+"explanation": "Tolak dari sa. Jika tidak cukup, kumpul semula dari nilai tempat di sebelah kiri.\n  33 206\n− 17 783\n--------\n  15 423"
+},
+{
+"id": "m4-1.6.2-113",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.2",
+"question": "81 708 − 45 670 = ?",
+"answer": "36 038",
+"choices": [
+"36 038",
+"36 028",
+"44 178",
+"35 038"
+],
+"explanation": "Tolak dari sa. Jika tidak cukup, kumpul semula dari nilai tempat di sebelah kiri.\n  81 708\n− 45 670\n--------\n  36 038"
+},
+{
+"id": "m4-1.6.2-114",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.2",
+"question": "61 492 − 39 127 = ?",
+"answer": "22 365",
+"choices": [
+"21 365",
+"22 365",
+"38 375",
+"22 364"
+],
+"explanation": "Tolak dari sa. Jika tidak cukup, kumpul semula dari nilai tempat di sebelah kiri.\n  61 492\n− 39 127\n--------\n  22 365"
+},
+{
+"id": "m4-1.6.2-115",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.2",
+"question": "73 307 − 52 847 = ?",
+"answer": "20 460",
+"choices": [
+"21 540",
+"20 560",
+"20 460",
+"19 460"
+],
+"explanation": "Tolak dari sa. Jika tidak cukup, kumpul semula dari nilai tempat di sebelah kiri.\n  73 307\n− 52 847\n--------\n  20 460"
+},
+{
+"id": "m4-1.6.2-116",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.2",
+"question": "23 540 − 10 636 = ?",
+"answer": "12 904",
+"choices": [
+"13 116",
+"12 914",
+"22 904",
+"12 904"
+],
+"explanation": "Tolak dari sa. Jika tidak cukup, kumpul semula dari nilai tempat di sebelah kiri.\n  23 540\n− 10 636\n--------\n  12 904"
+},
+{
+"id": "m4-1.6.2-117",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.2",
+"question": "91 097 − 69 277 = ?",
+"answer": "21 820",
+"choices": [
+"38 220",
+"21 720",
+"21 920",
+"21 820"
+],
+"explanation": "Tolak dari sa. Jika tidak cukup, kumpul semula dari nilai tempat di sebelah kiri.\n  91 097\n− 69 277\n--------\n  21 820"
+},
+{
+"id": "m4-1.6.2-118",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.2",
+"question": "38 770 − 23 473 = ?",
+"answer": "15 297",
+"choices": [
+"15 303",
+"15 197",
+"5 297",
+"15 297"
+],
+"explanation": "Tolak dari sa. Jika tidak cukup, kumpul semula dari nilai tempat di sebelah kiri.\n  38 770\n− 23 473\n--------\n  15 297"
+},
+{
+"id": "m4-1.6.2-119",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.2",
+"question": "32 518 − 23 554 = ?",
+"answer": "8 964",
+"choices": [
+"11 044",
+"9 064",
+"8 964",
+"9 964"
+],
+"explanation": "Tolak dari sa. Jika tidak cukup, kumpul semula dari nilai tempat di sebelah kiri.\n  32 518\n− 23 554\n--------\n   8 964"
+},
+{
+"id": "m4-1.6.2-120",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.2",
+"question": "41 817 − 9 395 = ?",
+"answer": "32 422",
+"choices": [
+"32 422",
+"32 423",
+"48 582",
+"22 422"
+],
+"explanation": "Tolak dari sa. Jika tidak cukup, kumpul semula dari nilai tempat di sebelah kiri.\n  41 817\n−  9 395\n--------\n  32 422"
+},
+{
+"id": "m4-1.6.3-121",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.3",
+"question": "70 873 − 7 153 − 13 696 = ?",
+"answer": "50 024",
+"choices": [
+"77 416",
+"50 124",
+"57 177",
+"50 024"
+],
+"explanation": "Langkah 1: 70 873 − 7 153 = 63 720\nLangkah 2: 63 720 − 13 696 = 50 024"
+},
+{
+"id": "m4-1.6.3-122",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.3",
+"question": "98 000 − 19 839 − 31 361 = ?",
+"answer": "46 800",
+"choices": [
+"46 799",
+"66 639",
+"109 522",
+"46 800"
+],
+"explanation": "Langkah 1: 98 000 − 19 839 = 78 161\nLangkah 2: 78 161 − 31 361 = 46 800"
+},
+{
+"id": "m4-1.6.3-123",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.3",
+"question": "56 000 − 7 498 − 3 238 = ?",
+"answer": "45 264",
+"choices": [
+"52 762",
+"46 264",
+"51 740",
+"45 264"
+],
+"explanation": "Langkah 1: 56 000 − 7 498 = 48 502\nLangkah 2: 48 502 − 3 238 = 45 264"
+},
+{
+"id": "m4-1.6.3-124",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.3",
+"question": "55 514 − 24 699 − 21 855 = ?",
+"answer": "8 960",
+"choices": [
+"8 960",
+"8 959",
+"33 659",
+"52 670"
+],
+"explanation": "Langkah 1: 55 514 − 24 699 = 30 815\nLangkah 2: 30 815 − 21 855 = 8 960"
+},
+{
+"id": "m4-1.6.3-125",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.3",
+"question": "98 325 − 19 883 − 49 645 = ?",
+"answer": "28 797",
+"choices": [
+"28 797",
+"48 680",
+"128 087",
+"27 797"
+],
+"explanation": "Langkah 1: 98 325 − 19 883 = 78 442\nLangkah 2: 78 442 − 49 645 = 28 797"
+},
+{
+"id": "m4-1.6.3-126",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.3",
+"question": "53 020 − 16 782 − 20 483 = ?",
+"answer": "15 755",
+"choices": [
+"32 537",
+"15 755",
+"56 721",
+"15 745"
+],
+"explanation": "Langkah 1: 53 020 − 16 782 = 36 238\nLangkah 2: 36 238 − 20 483 = 15 755"
+},
+{
+"id": "m4-1.6.3-127",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.3",
+"question": "91 620 − 45 249 − 41 660 = ?",
+"answer": "4 711",
+"choices": [
+"88 031",
+"49 960",
+"4 712",
+"4 711"
+],
+"explanation": "Langkah 1: 91 620 − 45 249 = 46 371\nLangkah 2: 46 371 − 41 660 = 4 711"
+},
+{
+"id": "m4-1.6.3-128",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.3",
+"question": "75 642 − 28 692 − 22 817 = ?",
+"answer": "24 133",
+"choices": [
+"52 825",
+"24 133",
+"69 767",
+"24 143"
+],
+"explanation": "Langkah 1: 75 642 − 28 692 = 46 950\nLangkah 2: 46 950 − 22 817 = 24 133"
+},
+{
+"id": "m4-1.6.3-129",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.3",
+"question": "63 000 − 30 812 − 28 247 = ?",
+"answer": "3 941",
+"choices": [
+"3 941",
+"3 942",
+"60 435",
+"34 753"
+],
+"explanation": "Langkah 1: 63 000 − 30 812 = 32 188\nLangkah 2: 32 188 − 28 247 = 3 941"
+},
+{
+"id": "m4-1.6.3-130",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.3",
+"question": "88 000 − 7 937 − 32 489 = ?",
+"answer": "47 574",
+"choices": [
+"47 574",
+"55 511",
+"112 552",
+"57 574"
+],
+"explanation": "Langkah 1: 88 000 − 7 937 = 80 063\nLangkah 2: 80 063 − 32 489 = 47 574"
+},
+{
+"id": "m4-1.6.3-131",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.3",
+"question": "87 000 − 28 194 − 5 728 = ?",
+"answer": "53 078",
+"choices": [
+"64 534",
+"81 272",
+"53 078",
+"52 978"
+],
+"explanation": "Langkah 1: 87 000 − 28 194 = 58 806\nLangkah 2: 58 806 − 5 728 = 53 078"
+},
+{
+"id": "m4-1.6.3-132",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.3",
+"question": "87 000 − 31 858 − 38 094 = ?",
+"answer": "17 048",
+"choices": [
+"93 236",
+"48 906",
+"17 058",
+"17 048"
+],
+"explanation": "Langkah 1: 87 000 − 31 858 = 55 142\nLangkah 2: 55 142 − 38 094 = 17 048"
+},
+{
+"id": "m4-1.6.3-133",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.3",
+"question": "50 000 − 5 553 − 6 232 = ?",
+"answer": "38 215",
+"choices": [
+"38 215",
+"43 768",
+"28 215",
+"50 679"
+],
+"explanation": "Langkah 1: 50 000 − 5 553 = 44 447\nLangkah 2: 44 447 − 6 232 = 38 215"
+},
+{
+"id": "m4-1.6.3-134",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.3",
+"question": "54 000 − 19 386 − 18 403 = ?",
+"answer": "16 211",
+"choices": [
+"35 597",
+"16 211",
+"53 017",
+"16 210"
+],
+"explanation": "Langkah 1: 54 000 − 19 386 = 34 614\nLangkah 2: 34 614 − 18 403 = 16 211"
+},
+{
+"id": "m4-1.6.3-135",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.3",
+"question": "55 549 − 17 201 − 14 645 = ?",
+"answer": "23 703",
+"choices": [
+"23 693",
+"40 904",
+"23 703",
+"52 993"
+],
+"explanation": "Langkah 1: 55 549 − 17 201 = 38 348\nLangkah 2: 38 348 − 14 645 = 23 703"
+},
+{
+"id": "m4-1.6.3-136",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.3",
+"question": "58 000 − 28 117 − 13 480 = ?",
+"answer": "16 403",
+"choices": [
+"16 403",
+"43 363",
+"26 403",
+"44 520"
+],
+"explanation": "Langkah 1: 58 000 − 28 117 = 29 883\nLangkah 2: 29 883 − 13 480 = 16 403"
+},
+{
+"id": "m4-1.6.3-137",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.3",
+"question": "55 950 − 26 955 − 4 662 = ?",
+"answer": "24 333",
+"choices": [
+"25 333",
+"24 333",
+"33 657",
+"51 288"
+],
+"explanation": "Langkah 1: 55 950 − 26 955 = 28 995\nLangkah 2: 28 995 − 4 662 = 24 333"
+},
+{
+"id": "m4-1.6.3-138",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.3",
+"question": "56 000 − 27 853 − 13 744 = ?",
+"answer": "14 403",
+"choices": [
+"42 256",
+"41 891",
+"24 403",
+"14 403"
+],
+"explanation": "Langkah 1: 56 000 − 27 853 = 28 147\nLangkah 2: 28 147 − 13 744 = 14 403"
+},
+{
+"id": "m4-1.6.3-139",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.3",
+"question": "89 000 − 31 922 − 2 642 = ?",
+"answer": "54 436",
+"choices": [
+"54 426",
+"59 720",
+"54 436",
+"86 358"
+],
+"explanation": "Langkah 1: 89 000 − 31 922 = 57 078\nLangkah 2: 57 078 − 2 642 = 54 436"
+},
+{
+"id": "m4-1.6.3-140",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.3",
+"question": "85 607 − 12 306 − 27 638 = ?",
+"answer": "45 663",
+"choices": [
+"45 663",
+"100 939",
+"45 664",
+"57 969"
+],
+"explanation": "Langkah 1: 85 607 − 12 306 = 73 301\nLangkah 2: 73 301 − 27 638 = 45 663"
+},
+{
+"id": "m4-1.6.3-141",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.3",
+"question": "54 225 − 7 040 − 8 017 = ?",
+"answer": "39 168",
+"choices": [
+"55 202",
+"39 168",
+"40 168",
+"46 208"
+],
+"explanation": "Langkah 1: 54 225 − 7 040 = 47 185\nLangkah 2: 47 185 − 8 017 = 39 168"
+},
+{
+"id": "m4-1.6.3-142",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.3",
+"question": "90 517 − 9 527 − 7 011 = ?",
+"answer": "73 979",
+"choices": [
+"73 969",
+"83 506",
+"88 001",
+"73 979"
+],
+"explanation": "Langkah 1: 90 517 − 9 527 = 80 990\nLangkah 2: 80 990 − 7 011 = 73 979"
+},
+{
+"id": "m4-1.6.3-143",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.3",
+"question": "54 000 − 10 862 − 14 986 = ?",
+"answer": "28 152",
+"choices": [
+"18 152",
+"28 152",
+"58 124",
+"39 014"
+],
+"explanation": "Langkah 1: 54 000 − 10 862 = 43 138\nLangkah 2: 43 138 − 14 986 = 28 152"
+},
+{
+"id": "m4-1.6.3-144",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.3",
+"question": "79 000 − 22 401 − 47 606 = ?",
+"answer": "8 993",
+"choices": [
+"18 993",
+"8 993",
+"104 205",
+"31 394"
+],
+"explanation": "Langkah 1: 79 000 − 22 401 = 56 599\nLangkah 2: 56 599 − 47 606 = 8 993"
+},
+{
+"id": "m4-1.6.3-145",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.3",
+"question": "99 487 − 39 945 − 18 343 = ?",
+"answer": "41 199",
+"choices": [
+"77 885",
+"81 144",
+"41 199",
+"41 189"
+],
+"explanation": "Langkah 1: 99 487 − 39 945 = 59 542\nLangkah 2: 59 542 − 18 343 = 41 199"
+},
+{
+"id": "m4-1.6.3-146",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.3",
+"question": "81 000 − 6 504 − 54 264 = ?",
+"answer": "20 232",
+"choices": [
+"20 222",
+"26 736",
+"20 232",
+"128 760"
+],
+"explanation": "Langkah 1: 81 000 − 6 504 = 74 496\nLangkah 2: 74 496 − 54 264 = 20 232"
+},
+{
+"id": "m4-1.6.3-147",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.3",
+"question": "80 554 − 22 919 − 15 032 = ?",
+"answer": "42 603",
+"choices": [
+"72 667",
+"52 603",
+"65 522",
+"42 603"
+],
+"explanation": "Langkah 1: 80 554 − 22 919 = 57 635\nLangkah 2: 57 635 − 15 032 = 42 603"
+},
+{
+"id": "m4-1.6.3-148",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.3",
+"question": "97 000 − 9 918 − 68 610 = ?",
+"answer": "18 472",
+"choices": [
+"28 390",
+"18 372",
+"155 692",
+"18 472"
+],
+"explanation": "Langkah 1: 97 000 − 9 918 = 87 082\nLangkah 2: 87 082 − 68 610 = 18 472"
+},
+{
+"id": "m4-1.6.3-149",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.3",
+"question": "93 000 − 23 077 − 53 342 = ?",
+"answer": "16 581",
+"choices": [
+"16 581",
+"123 265",
+"16 591",
+"39 658"
+],
+"explanation": "Langkah 1: 93 000 − 23 077 = 69 923\nLangkah 2: 69 923 − 53 342 = 16 581"
+},
+{
+"id": "m4-1.6.3-150",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.3",
+"question": "76 186 − 16 175 − 57 295 = ?",
+"answer": "2 716",
+"choices": [
+"2 716",
+"3 716",
+"18 891",
+"117 306"
+],
+"explanation": "Langkah 1: 76 186 − 16 175 = 60 011\nLangkah 2: 60 011 − 57 295 = 2 716"
+},
+{
+"id": "m4-1.6.3-151",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.3",
+"question": "79 000 − 9 167 − 64 242 = ?",
+"answer": "5 591",
+"choices": [
+"5 591",
+"134 075",
+"14 758",
+"5 491"
+],
+"explanation": "Langkah 1: 79 000 − 9 167 = 69 833\nLangkah 2: 69 833 − 64 242 = 5 591"
+},
+{
+"id": "m4-1.6.3-152",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.3",
+"question": "91 000 − 25 741 − 32 630 = ?",
+"answer": "32 629",
+"choices": [
+"58 370",
+"97 889",
+"32 629",
+"32 630"
+],
+"explanation": "Langkah 1: 91 000 − 25 741 = 65 259\nLangkah 2: 65 259 − 32 630 = 32 629"
+},
+{
+"id": "m4-1.6.3-153",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.3",
+"question": "82 914 − 9 563 − 51 851 = ?",
+"answer": "21 500",
+"choices": [
+"21 500",
+"125 202",
+"31 063",
+"22 500"
+],
+"explanation": "Langkah 1: 82 914 − 9 563 = 73 351\nLangkah 2: 73 351 − 51 851 = 21 500"
+},
+{
+"id": "m4-1.6.3-154",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.3",
+"question": "52 757 − 5 428 − 5 186 = ?",
+"answer": "42 143",
+"choices": [
+"47 571",
+"42 043",
+"52 515",
+"42 143"
+],
+"explanation": "Langkah 1: 52 757 − 5 428 = 47 329\nLangkah 2: 47 329 − 5 186 = 42 143"
+},
+{
+"id": "m4-1.6.3-155",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.3",
+"question": "81 000 − 38 205 − 22 636 = ?",
+"answer": "20 159",
+"choices": [
+"58 364",
+"30 159",
+"20 159",
+"65 431"
+],
+"explanation": "Langkah 1: 81 000 − 38 205 = 42 795\nLangkah 2: 42 795 − 22 636 = 20 159"
+},
+{
+"id": "m4-1.6.3-156",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.3",
+"question": "80 000 − 25 601 − 50 809 = ?",
+"answer": "3 590",
+"choices": [
+"3 590",
+"105 208",
+"29 191",
+"13 590"
+],
+"explanation": "Langkah 1: 80 000 − 25 601 = 54 399\nLangkah 2: 54 399 − 50 809 = 3 590"
+},
+{
+"id": "m4-1.6.3-157",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.3",
+"question": "75 000 − 20 746 − 51 101 = ?",
+"answer": "3 153",
+"choices": [
+"4 153",
+"3 153",
+"105 355",
+"23 899"
+],
+"explanation": "Langkah 1: 75 000 − 20 746 = 54 254\nLangkah 2: 54 254 − 51 101 = 3 153"
+},
+{
+"id": "m4-1.6.3-158",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.3",
+"question": "81 000 − 12 532 − 30 170 = ?",
+"answer": "38 298",
+"choices": [
+"50 830",
+"38 298",
+"39 298",
+"98 638"
+],
+"explanation": "Langkah 1: 81 000 − 12 532 = 68 468\nLangkah 2: 68 468 − 30 170 = 38 298"
+},
+{
+"id": "m4-1.6.3-159",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.3",
+"question": "58 000 − 11 450 − 22 571 = ?",
+"answer": "23 979",
+"choices": [
+"13 979",
+"69 121",
+"23 979",
+"35 429"
+],
+"explanation": "Langkah 1: 58 000 − 11 450 = 46 550\nLangkah 2: 46 550 − 22 571 = 23 979"
+},
+{
+"id": "m4-1.6.3-160",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.3",
+"question": "74 000 − 10 548 − 56 225 = ?",
+"answer": "7 227",
+"choices": [
+"7 227",
+"17 775",
+"7 217",
+"119 677"
+],
+"explanation": "Langkah 1: 74 000 − 10 548 = 63 452\nLangkah 2: 63 452 − 56 225 = 7 227"
+},
+{
+"id": "m4-1.6.3-161",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.3",
+"question": "55 000 − 10 895 − 26 293 = ?",
+"answer": "17 812",
+"choices": [
+"17 822",
+"70 398",
+"28 707",
+"17 812"
+],
+"explanation": "Langkah 1: 55 000 − 10 895 = 44 105\nLangkah 2: 44 105 − 26 293 = 17 812"
+},
+{
+"id": "m4-1.6.3-162",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.3",
+"question": "84 000 − 28 196 − 49 069 = ?",
+"answer": "6 735",
+"choices": [
+"34 931",
+"6 725",
+"104 873",
+"6 735"
+],
+"explanation": "Langkah 1: 84 000 − 28 196 = 55 804\nLangkah 2: 55 804 − 49 069 = 6 735"
+},
+{
+"id": "m4-1.6.3-163",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.3",
+"question": "74 000 − 33 452 − 24 410 = ?",
+"answer": "16 138",
+"choices": [
+"16 138",
+"49 590",
+"26 138",
+"64 958"
+],
+"explanation": "Langkah 1: 74 000 − 33 452 = 40 548\nLangkah 2: 40 548 − 24 410 = 16 138"
+},
+{
+"id": "m4-1.6.3-164",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.3",
+"question": "66 772 − 22 020 − 39 060 = ?",
+"answer": "5 692",
+"choices": [
+"83 812",
+"27 712",
+"5 692",
+"5 592"
+],
+"explanation": "Langkah 1: 66 772 − 22 020 = 44 752\nLangkah 2: 44 752 − 39 060 = 5 692"
+},
+{
+"id": "m4-1.6.3-165",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.3",
+"question": "78 000 − 26 302 − 15 795 = ?",
+"answer": "35 903",
+"choices": [
+"25 903",
+"67 493",
+"62 205",
+"35 903"
+],
+"explanation": "Langkah 1: 78 000 − 26 302 = 51 698\nLangkah 2: 51 698 − 15 795 = 35 903"
+},
+{
+"id": "m4-1.6.3-166",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.3",
+"question": "97 809 − 44 893 − 11 368 = ?",
+"answer": "41 548",
+"choices": [
+"64 284",
+"86 441",
+"41 548",
+"41 648"
+],
+"explanation": "Langkah 1: 97 809 − 44 893 = 52 916\nLangkah 2: 52 916 − 11 368 = 41 548"
+},
+{
+"id": "m4-1.6.3-167",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.3",
+"question": "65 000 − 16 938 − 9 882 = ?",
+"answer": "38 180",
+"choices": [
+"38 180",
+"28 180",
+"55 118",
+"57 944"
+],
+"explanation": "Langkah 1: 65 000 − 16 938 = 48 062\nLangkah 2: 48 062 − 9 882 = 38 180"
+},
+{
+"id": "m4-1.6.3-168",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.3",
+"question": "76 606 − 27 386 − 16 127 = ?",
+"answer": "33 093",
+"choices": [
+"34 093",
+"60 479",
+"33 093",
+"65 347"
+],
+"explanation": "Langkah 1: 76 606 − 27 386 = 49 220\nLangkah 2: 49 220 − 16 127 = 33 093"
+},
+{
+"id": "m4-1.6.3-169",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.3",
+"question": "53 000 − 10 132 − 29 752 = ?",
+"answer": "13 116",
+"choices": [
+"23 248",
+"13 116",
+"3 116",
+"72 620"
+],
+"explanation": "Langkah 1: 53 000 − 10 132 = 42 868\nLangkah 2: 42 868 − 29 752 = 13 116"
+},
+{
+"id": "m4-1.6.3-170",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.3",
+"question": "67 480 − 6 502 − 19 502 = ?",
+"answer": "41 476",
+"choices": [
+"80 480",
+"41 376",
+"41 476",
+"47 978"
+],
+"explanation": "Langkah 1: 67 480 − 6 502 = 60 978\nLangkah 2: 60 978 − 19 502 = 41 476"
+},
+{
+"id": "m4-1.6.3-171",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.3",
+"question": "91 000 − 36 734 − 26 643 = ?",
+"answer": "27 623",
+"choices": [
+"37 623",
+"64 357",
+"27 623",
+"80 909"
+],
+"explanation": "Langkah 1: 91 000 − 36 734 = 54 266\nLangkah 2: 54 266 − 26 643 = 27 623"
+},
+{
+"id": "m4-1.6.3-172",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.3",
+"question": "79 286 − 11 269 − 29 832 = ?",
+"answer": "38 185",
+"choices": [
+"38 185",
+"49 454",
+"97 849",
+"38 285"
+],
+"explanation": "Langkah 1: 79 286 − 11 269 = 68 017\nLangkah 2: 68 017 − 29 832 = 38 185"
+},
+{
+"id": "m4-1.6.3-173",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.3",
+"question": "78 000 − 38 504 − 16 269 = ?",
+"answer": "23 227",
+"choices": [
+"61 731",
+"23 237",
+"23 227",
+"55 765"
+],
+"explanation": "Langkah 1: 78 000 − 38 504 = 39 496\nLangkah 2: 39 496 − 16 269 = 23 227"
+},
+{
+"id": "m4-1.6.3-174",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.3",
+"question": "95 000 − 29 827 − 3 334 = ?",
+"answer": "61 839",
+"choices": [
+"61 839",
+"61 939",
+"68 507",
+"91 666"
+],
+"explanation": "Langkah 1: 95 000 − 29 827 = 65 173\nLangkah 2: 65 173 − 3 334 = 61 839"
+},
+{
+"id": "m4-1.6.3-175",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.3",
+"question": "93 619 − 46 472 − 12 806 = ?",
+"answer": "34 341",
+"choices": [
+"59 953",
+"44 341",
+"80 813",
+"34 341"
+],
+"explanation": "Langkah 1: 93 619 − 46 472 = 47 147\nLangkah 2: 47 147 − 12 806 = 34 341"
+},
+{
+"id": "m4-1.6.3-176",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.3",
+"question": "57 898 − 11 916 − 6 954 = ?",
+"answer": "39 028",
+"choices": [
+"50 944",
+"39 128",
+"39 028",
+"52 936"
+],
+"explanation": "Langkah 1: 57 898 − 11 916 = 45 982\nLangkah 2: 45 982 − 6 954 = 39 028"
+},
+{
+"id": "m4-1.6.3-177",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.3",
+"question": "82 000 − 6 405 − 61 717 = ?",
+"answer": "13 878",
+"choices": [
+"20 283",
+"13 878",
+"13 888",
+"137 312"
+],
+"explanation": "Langkah 1: 82 000 − 6 405 = 75 595\nLangkah 2: 75 595 − 61 717 = 13 878"
+},
+{
+"id": "m4-1.6.3-178",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.3",
+"question": "72 000 − 28 786 − 28 615 = ?",
+"answer": "14 599",
+"choices": [
+"15 599",
+"43 385",
+"14 599",
+"71 829"
+],
+"explanation": "Langkah 1: 72 000 − 28 786 = 43 214\nLangkah 2: 43 214 − 28 615 = 14 599"
+},
+{
+"id": "m4-1.6.3-179",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.3",
+"question": "75 487 − 19 508 − 39 620 = ?",
+"answer": "16 359",
+"choices": [
+"95 599",
+"35 867",
+"16 359",
+"16 369"
+],
+"explanation": "Langkah 1: 75 487 − 19 508 = 55 979\nLangkah 2: 55 979 − 39 620 = 16 359"
+},
+{
+"id": "m4-1.6.3-180",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.3",
+"question": "78 132 − 38 560 − 18 781 = ?",
+"answer": "20 791",
+"choices": [
+"59 351",
+"10 791",
+"20 791",
+"58 353"
+],
+"explanation": "Langkah 1: 78 132 − 38 560 = 39 572\nLangkah 2: 39 572 − 18 781 = 20 791"
+},
+{
+"id": "m4-1.6.4-181",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.4",
+"question": "13 032 × 7 = ?",
+"answer": "91 224",
+"choices": [
+"104 256",
+"91 224",
+"78 192",
+"91 324"
+],
+"explanation": "Darab setiap digit dengan 7, ingat mengumpul semula.\n  13 032\n×      7\n--------\n  91 224"
+},
+{
+"id": "m4-1.6.4-182",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.4",
+"question": "1 339 × 63 = ?",
+"answer": "84 357",
+"choices": [
+"12 051",
+"94 357",
+"84 357",
+"83 018"
+],
+"explanation": "Pecahkan pendarab ikut nilai tempat.\n1 339 × 63 = (1 339 × 60) + (1 339 × 3)\n= 80 340 + 4 017\n= 84 357"
+},
+{
+"id": "m4-1.6.4-183",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.4",
+"question": "592 × 100 = ?",
+"answer": "59 200",
+"choices": [
+"59 201",
+"58 608",
+"5 920",
+"59 200"
+],
+"explanation": "Darab 100: tambah dua sifar di hujung nombor.\n592 × 100 = 59 200"
+},
+{
+"id": "m4-1.6.4-184",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.4",
+"question": "8 × 1 000 = ?",
+"answer": "8 000",
+"choices": [
+"800",
+"8 000",
+"80 000",
+"8 100"
+],
+"explanation": "Darab 1 000: tambah tiga sifar di hujung nombor.\n8 × 1 000 = 8 000"
+},
+{
+"id": "m4-1.6.4-185",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.4",
+"question": "3 759 × 8 = ?",
+"answer": "30 072",
+"choices": [
+"30 072",
+"33 831",
+"26 313",
+"29 972"
+],
+"explanation": "Darab setiap digit dengan 8, ingat mengumpul semula.\n   3 759\n×      8\n--------\n  30 072"
+},
+{
+"id": "m4-1.6.4-186",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.4",
+"question": "792 × 49 = ?",
+"answer": "38 808",
+"choices": [
+"39 808",
+"10 296",
+"38 016",
+"38 808"
+],
+"explanation": "Pecahkan pendarab ikut nilai tempat.\n792 × 49 = (792 × 40) + (792 × 9)\n= 31 680 + 7 128\n= 38 808"
+},
+{
+"id": "m4-1.6.4-187",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.4",
+"question": "247 × 100 = ?",
+"answer": "24 700",
+"choices": [
+"24 453",
+"24 800",
+"2 470",
+"24 700"
+],
+"explanation": "Darab 100: tambah dua sifar di hujung nombor.\n247 × 100 = 24 700"
+},
+{
+"id": "m4-1.6.4-188",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.4",
+"question": "12 × 1 000 = ?",
+"answer": "12 000",
+"choices": [
+"1 200",
+"12 000",
+"11 000",
+"11 988"
+],
+"explanation": "Darab 1 000: tambah tiga sifar di hujung nombor.\n12 × 1 000 = 12 000"
+},
+{
+"id": "m4-1.6.4-189",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.4",
+"question": "16 455 × 2 = ?",
+"answer": "32 910",
+"choices": [
+"32 910",
+"33 910",
+"16 455",
+"49 365"
+],
+"explanation": "Darab setiap digit dengan 2, ingat mengumpul semula.\n  16 455\n×      2\n--------\n  32 910"
+},
+{
+"id": "m4-1.6.4-190",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.4",
+"question": "937 × 91 = ?",
+"answer": "85 267",
+"choices": [
+"9 370",
+"85 277",
+"84 330",
+"85 267"
+],
+"explanation": "Pecahkan pendarab ikut nilai tempat.\n937 × 91 = (937 × 90) + (937 × 1)\n= 84 330 + 937\n= 85 267"
+},
+{
+"id": "m4-1.6.4-191",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.4",
+"question": "55 × 100 = ?",
+"answer": "5 500",
+"choices": [
+"5 500",
+"5 499",
+"550",
+"55 000"
+],
+"explanation": "Darab 100: tambah dua sifar di hujung nombor.\n55 × 100 = 5 500"
+},
+{
+"id": "m4-1.6.4-192",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.4",
+"question": "12 × 1 000 = ?",
+"answer": "12 000",
+"choices": [
+"1 200",
+"11 999",
+"12 000",
+"11 988"
+],
+"explanation": "Darab 1 000: tambah tiga sifar di hujung nombor.\n12 × 1 000 = 12 000"
+},
+{
+"id": "m4-1.6.4-193",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.4",
+"question": "14 142 × 3 = ?",
+"answer": "42 426",
+"choices": [
+"56 568",
+"28 284",
+"42 326",
+"42 426"
+],
+"explanation": "Darab setiap digit dengan 3, ingat mengumpul semula.\n  14 142\n×      3\n--------\n  42 426"
+},
+{
+"id": "m4-1.6.4-194",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.4",
+"question": "438 × 31 = ?",
+"answer": "13 578",
+"choices": [
+"1 752",
+"13 578",
+"12 578",
+"13 140"
+],
+"explanation": "Pecahkan pendarab ikut nilai tempat.\n438 × 31 = (438 × 30) + (438 × 1)\n= 13 140 + 438\n= 13 578"
+},
+{
+"id": "m4-1.6.4-195",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.4",
+"question": "732 × 100 = ?",
+"answer": "73 200",
+"choices": [
+"73 200",
+"74 200",
+"7 320",
+"72 468"
+],
+"explanation": "Darab 100: tambah dua sifar di hujung nombor.\n732 × 100 = 73 200"
+},
+{
+"id": "m4-1.6.4-196",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.4",
+"question": "10 × 1 000 = ?",
+"answer": "10 000",
+"choices": [
+"9 990",
+"100 000",
+"1 000",
+"10 000"
+],
+"explanation": "Darab 1 000: tambah tiga sifar di hujung nombor.\n10 × 1 000 = 10 000"
+},
+{
+"id": "m4-1.6.4-197",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.4",
+"question": "2 444 × 4 = ?",
+"answer": "9 776",
+"choices": [
+"9 775",
+"9 776",
+"97 760",
+"12 220"
+],
+"explanation": "Darab setiap digit dengan 4, ingat mengumpul semula.\n  2 444\n×     4\n-------\n  9 776"
+},
+{
+"id": "m4-1.6.4-198",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.4",
+"question": "772 × 79 = ?",
+"answer": "60 988",
+"choices": [
+"60 216",
+"60 978",
+"12 352",
+"60 988"
+],
+"explanation": "Pecahkan pendarab ikut nilai tempat.\n772 × 79 = (772 × 70) + (772 × 9)\n= 54 040 + 6 948\n= 60 988"
+},
+{
+"id": "m4-1.6.4-199",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.4",
+"question": "133 × 100 = ?",
+"answer": "13 300",
+"choices": [
+"13 300",
+"1 330",
+"13 167",
+"23 300"
+],
+"explanation": "Darab 100: tambah dua sifar di hujung nombor.\n133 × 100 = 13 300"
+},
+{
+"id": "m4-1.6.4-200",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.4",
+"question": "17 × 1 000 = ?",
+"answer": "17 000",
+"choices": [
+"17 000",
+"1 700",
+"16 983",
+"16 000"
+],
+"explanation": "Darab 1 000: tambah tiga sifar di hujung nombor.\n17 × 1 000 = 17 000"
+},
+{
+"id": "m4-1.6.4-201",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.4",
+"question": "19 076 × 4 = ?",
+"answer": "76 304",
+"choices": [
+"95 380",
+"57 228",
+"76 304",
+"75 304"
+],
+"explanation": "Darab setiap digit dengan 4, ingat mengumpul semula.\n  19 076\n×      4\n--------\n  76 304"
+},
+{
+"id": "m4-1.6.4-202",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.4",
+"question": "2 877 × 34 = ?",
+"answer": "97 818",
+"choices": [
+"97 817",
+"97 818",
+"20 139",
+"94 941"
+],
+"explanation": "Pecahkan pendarab ikut nilai tempat.\n2 877 × 34 = (2 877 × 30) + (2 877 × 4)\n= 86 310 + 11 508\n= 97 818"
+},
+{
+"id": "m4-1.6.4-203",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.4",
+"question": "543 × 100 = ?",
+"answer": "54 300",
+"choices": [
+"5 430",
+"54 299",
+"53 757",
+"54 300"
+],
+"explanation": "Darab 100: tambah dua sifar di hujung nombor.\n543 × 100 = 54 300"
+},
+{
+"id": "m4-1.6.4-204",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.4",
+"question": "77 × 1 000 = ?",
+"answer": "77 000",
+"choices": [
+"76 923",
+"76 900",
+"7 700",
+"77 000"
+],
+"explanation": "Darab 1 000: tambah tiga sifar di hujung nombor.\n77 × 1 000 = 77 000"
+},
+{
+"id": "m4-1.6.4-205",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.4",
+"question": "23 560 × 2 = ?",
+"answer": "47 120",
+"choices": [
+"70 680",
+"23 560",
+"47 130",
+"47 120"
+],
+"explanation": "Darab setiap digit dengan 2, ingat mengumpul semula.\n  23 560\n×      2\n--------\n  47 120"
+},
+{
+"id": "m4-1.6.4-206",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.4",
+"question": "401 × 93 = ?",
+"answer": "37 293",
+"choices": [
+"36 892",
+"37 292",
+"4 812",
+"37 293"
+],
+"explanation": "Pecahkan pendarab ikut nilai tempat.\n401 × 93 = (401 × 90) + (401 × 3)\n= 36 090 + 1 203\n= 37 293"
+},
+{
+"id": "m4-1.6.4-207",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.4",
+"question": "316 × 100 = ?",
+"answer": "31 600",
+"choices": [
+"3 160",
+"31 284",
+"31 700",
+"31 600"
+],
+"explanation": "Darab 100: tambah dua sifar di hujung nombor.\n316 × 100 = 31 600"
+},
+{
+"id": "m4-1.6.4-208",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.4",
+"question": "14 × 1 000 = ?",
+"answer": "14 000",
+"choices": [
+"1 400",
+"14 000",
+"24 000",
+"13 986"
+],
+"explanation": "Darab 1 000: tambah tiga sifar di hujung nombor.\n14 × 1 000 = 14 000"
+},
+{
+"id": "m4-1.6.4-209",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.4",
+"question": "10 910 × 9 = ?",
+"answer": "98 190",
+"choices": [
+"98 190",
+"109 100",
+"99 190",
+"87 280"
+],
+"explanation": "Darab setiap digit dengan 9, ingat mengumpul semula.\n  10 910\n×      9\n--------\n  98 190"
+},
+{
+"id": "m4-1.6.4-210",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.4",
+"question": "680 × 85 = ?",
+"answer": "57 800",
+"choices": [
+"58 800",
+"57 800",
+"57 120",
+"8 840"
+],
+"explanation": "Pecahkan pendarab ikut nilai tempat.\n680 × 85 = (680 × 80) + (680 × 5)\n= 54 400 + 3 400\n= 57 800"
+},
+{
+"id": "m4-1.6.4-211",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.4",
+"question": "15 × 100 = ?",
+"answer": "1 500",
+"choices": [
+"150",
+"1 500",
+"1 490",
+"15 000"
+],
+"explanation": "Darab 100: tambah dua sifar di hujung nombor.\n15 × 100 = 1 500"
+},
+{
+"id": "m4-1.6.4-212",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.4",
+"question": "52 × 1 000 = ?",
+"answer": "52 000",
+"choices": [
+"52 000",
+"5 200",
+"51 948",
+"42 000"
+],
+"explanation": "Darab 1 000: tambah tiga sifar di hujung nombor.\n52 × 1 000 = 52 000"
+},
+{
+"id": "m4-1.6.4-213",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.4",
+"question": "11 250 × 7 = ?",
+"answer": "78 750",
+"choices": [
+"67 500",
+"78 750",
+"90 000",
+"78 751"
+],
+"explanation": "Darab setiap digit dengan 7, ingat mengumpul semula.\n  11 250\n×      7\n--------\n  78 750"
+},
+{
+"id": "m4-1.6.4-214",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.4",
+"question": "1 779 × 51 = ?",
+"answer": "90 729",
+"choices": [
+"90 729",
+"90 719",
+"10 674",
+"88 950"
+],
+"explanation": "Pecahkan pendarab ikut nilai tempat.\n1 779 × 51 = (1 779 × 50) + (1 779 × 1)\n= 88 950 + 1 779\n= 90 729"
+},
+{
+"id": "m4-1.6.4-215",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.4",
+"question": "598 × 100 = ?",
+"answer": "59 800",
+"choices": [
+"59 799",
+"5 980",
+"59 800",
+"59 202"
+],
+"explanation": "Darab 100: tambah dua sifar di hujung nombor.\n598 × 100 = 59 800"
+},
+{
+"id": "m4-1.6.4-216",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.4",
+"question": "17 × 1 000 = ?",
+"answer": "17 000",
+"choices": [
+"1 700",
+"17 000",
+"16 999",
+"16 983"
+],
+"explanation": "Darab 1 000: tambah tiga sifar di hujung nombor.\n17 × 1 000 = 17 000"
+},
+{
+"id": "m4-1.6.4-217",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.4",
+"question": "6 488 × 9 = ?",
+"answer": "58 392",
+"choices": [
+"51 904",
+"58 392",
+"48 392",
+"64 880"
+],
+"explanation": "Darab setiap digit dengan 9, ingat mengumpul semula.\n   6 488\n×      9\n--------\n  58 392"
+},
+{
+"id": "m4-1.6.4-218",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.4",
+"question": "1 804 × 47 = ?",
+"answer": "84 788",
+"choices": [
+"82 984",
+"83 788",
+"19 844",
+"84 788"
+],
+"explanation": "Pecahkan pendarab ikut nilai tempat.\n1 804 × 47 = (1 804 × 40) + (1 804 × 7)\n= 72 160 + 12 628\n= 84 788"
+},
+{
+"id": "m4-1.6.4-219",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.4",
+"question": "448 × 100 = ?",
+"answer": "44 800",
+"choices": [
+"44 352",
+"44 800",
+"4 480",
+"34 800"
+],
+"explanation": "Darab 100: tambah dua sifar di hujung nombor.\n448 × 100 = 44 800"
+},
+{
+"id": "m4-1.6.4-220",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.4",
+"question": "97 × 1 000 = ?",
+"answer": "97 000",
+"choices": [
+"96 903",
+"97 000",
+"9 700",
+"97 010"
+],
+"explanation": "Darab 1 000: tambah tiga sifar di hujung nombor.\n97 × 1 000 = 97 000"
+},
+{
+"id": "m4-1.6.4-221",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.4",
+"question": "16 554 × 5 = ?",
+"answer": "82 770",
+"choices": [
+"99 324",
+"82 870",
+"66 216",
+"82 770"
+],
+"explanation": "Darab setiap digit dengan 5, ingat mengumpul semula.\n  16 554\n×      5\n--------\n  82 770"
+},
+{
+"id": "m4-1.6.4-222",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.4",
+"question": "1 803 × 43 = ?",
+"answer": "77 529",
+"choices": [
+"75 726",
+"78 529",
+"77 529",
+"12 621"
+],
+"explanation": "Pecahkan pendarab ikut nilai tempat.\n1 803 × 43 = (1 803 × 40) + (1 803 × 3)\n= 72 120 + 5 409\n= 77 529"
+},
+{
+"id": "m4-1.6.4-223",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.4",
+"question": "559 × 100 = ?",
+"answer": "55 900",
+"choices": [
+"55 900",
+"5 590",
+"55 341",
+"55 890"
+],
+"explanation": "Darab 100: tambah dua sifar di hujung nombor.\n559 × 100 = 55 900"
+},
+{
+"id": "m4-1.6.4-224",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.4",
+"question": "45 × 1 000 = ?",
+"answer": "45 000",
+"choices": [
+"44 955",
+"45 000",
+"44 990",
+"4 500"
+],
+"explanation": "Darab 1 000: tambah tiga sifar di hujung nombor.\n45 × 1 000 = 45 000"
+},
+{
+"id": "m4-1.6.4-225",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.4",
+"question": "2 718 × 3 = ?",
+"answer": "8 154",
+"choices": [
+"10 872",
+"18 154",
+"8 154",
+"81 540"
+],
+"explanation": "Darab setiap digit dengan 3, ingat mengumpul semula.\n  2 718\n×     3\n-------\n  8 154"
+},
+{
+"id": "m4-1.6.4-226",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.4",
+"question": "430 × 63 = ?",
+"answer": "27 090",
+"choices": [
+"27 090",
+"27 089",
+"3 870",
+"26 660"
+],
+"explanation": "Pecahkan pendarab ikut nilai tempat.\n430 × 63 = (430 × 60) + (430 × 3)\n= 25 800 + 1 290\n= 27 090"
+},
+{
+"id": "m4-1.6.4-227",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.4",
+"question": "165 × 100 = ?",
+"answer": "16 500",
+"choices": [
+"16 335",
+"6 500",
+"16 500",
+"1 650"
+],
+"explanation": "Darab 100: tambah dua sifar di hujung nombor.\n165 × 100 = 16 500"
+},
+{
+"id": "m4-1.6.4-228",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.4",
+"question": "14 × 1 000 = ?",
+"answer": "14 000",
+"choices": [
+"13 986",
+"1 400",
+"13 000",
+"14 000"
+],
+"explanation": "Darab 1 000: tambah tiga sifar di hujung nombor.\n14 × 1 000 = 14 000"
+},
+{
+"id": "m4-1.6.4-229",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.4",
+"question": "11 115 × 5 = ?",
+"answer": "55 575",
+"choices": [
+"55 585",
+"66 690",
+"55 575",
+"44 460"
+],
+"explanation": "Darab setiap digit dengan 5, ingat mengumpul semula.\n  11 115\n×      5\n--------\n  55 575"
+},
+{
+"id": "m4-1.6.4-230",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.4",
+"question": "1 541 × 41 = ?",
+"answer": "63 181",
+"choices": [
+"61 640",
+"73 181",
+"63 181",
+"7 705"
+],
+"explanation": "Pecahkan pendarab ikut nilai tempat.\n1 541 × 41 = (1 541 × 40) + (1 541 × 1)\n= 61 640 + 1 541\n= 63 181"
+},
+{
+"id": "m4-1.6.4-231",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.4",
+"question": "687 × 100 = ?",
+"answer": "68 700",
+"choices": [
+"6 870",
+"68 700",
+"68 710",
+"68 013"
+],
+"explanation": "Darab 100: tambah dua sifar di hujung nombor.\n687 × 100 = 68 700"
+},
+{
+"id": "m4-1.6.4-232",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.4",
+"question": "7 × 1 000 = ?",
+"answer": "7 000",
+"choices": [
+"700",
+"6 990",
+"7 000",
+"70 000"
+],
+"explanation": "Darab 1 000: tambah tiga sifar di hujung nombor.\n7 × 1 000 = 7 000"
+},
+{
+"id": "m4-1.6.4-233",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.4",
+"question": "21 302 × 2 = ?",
+"answer": "42 604",
+"choices": [
+"43 604",
+"63 906",
+"21 302",
+"42 604"
+],
+"explanation": "Darab setiap digit dengan 2, ingat mengumpul semula.\n  21 302\n×      2\n--------\n  42 604"
+},
+{
+"id": "m4-1.6.4-234",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.4",
+"question": "1 728 × 45 = ?",
+"answer": "77 760",
+"choices": [
+"76 032",
+"15 552",
+"77 759",
+"77 760"
+],
+"explanation": "Pecahkan pendarab ikut nilai tempat.\n1 728 × 45 = (1 728 × 40) + (1 728 × 5)\n= 69 120 + 8 640\n= 77 760"
+},
+{
+"id": "m4-1.6.4-235",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.4",
+"question": "320 × 100 = ?",
+"answer": "32 000",
+"choices": [
+"33 000",
+"32 000",
+"3 200",
+"31 680"
+],
+"explanation": "Darab 100: tambah dua sifar di hujung nombor.\n320 × 100 = 32 000"
+},
+{
+"id": "m4-1.6.4-236",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.4",
+"question": "3 × 1 000 = ?",
+"answer": "3 000",
+"choices": [
+"30 000",
+"3 000",
+"2 999",
+"300"
+],
+"explanation": "Darab 1 000: tambah tiga sifar di hujung nombor.\n3 × 1 000 = 3 000"
+},
+{
+"id": "m4-1.6.4-237",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.4",
+"question": "8 827 × 7 = ?",
+"answer": "61 789",
+"choices": [
+"51 789",
+"70 616",
+"52 962",
+"61 789"
+],
+"explanation": "Darab setiap digit dengan 7, ingat mengumpul semula.\n   8 827\n×      7\n--------\n  61 789"
+},
+{
+"id": "m4-1.6.4-238",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.4",
+"question": "630 × 81 = ?",
+"answer": "51 030",
+"choices": [
+"50 400",
+"51 030",
+"5 670",
+"41 030"
+],
+"explanation": "Pecahkan pendarab ikut nilai tempat.\n630 × 81 = (630 × 80) + (630 × 1)\n= 50 400 + 630\n= 51 030"
+},
+{
+"id": "m4-1.6.4-239",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.4",
+"question": "624 × 100 = ?",
+"answer": "62 400",
+"choices": [
+"62 400",
+"61 776",
+"6 240",
+"63 400"
+],
+"explanation": "Darab 100: tambah dua sifar di hujung nombor.\n624 × 100 = 62 400"
+},
+{
+"id": "m4-1.6.4-240",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.4",
+"question": "88 × 1 000 = ?",
+"answer": "88 000",
+"choices": [
+"88 000",
+"8 800",
+"87 912",
+"98 000"
+],
+"explanation": "Darab 1 000: tambah tiga sifar di hujung nombor.\n88 × 1 000 = 88 000"
+},
+{
+"id": "m4-1.6.5-241",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.5",
+"question": "46 115 ÷ 5 = ?",
+"answer": "9 223",
+"choices": [
+"92 230",
+"9 222",
+"9 224",
+"9 223"
+],
+"explanation": "Bahagi dari nilai tempat terbesar.\nSemak dengan darab: 9 223 × 5 = 46 115"
+},
+{
+"id": "m4-1.6.5-242",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.5",
+"question": "93 236 ÷ 44 = ?",
+"answer": "2 119",
+"choices": [
+"2 120",
+"2 118",
+"2 119",
+"21 190"
+],
+"explanation": "Bahagi dari nilai tempat terbesar.\nSemak dengan darab: 2 119 × 44 = 93 236"
+},
+{
+"id": "m4-1.6.5-243",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.5",
+"question": "5 800 ÷ 100 = ?",
+"answer": "58",
+"choices": [
+"580",
+"59",
+"58",
+"57"
+],
+"explanation": "Bahagi 100: buang dua sifar di hujung nombor.\nSemak dengan darab: 58 × 100 = 5 800"
+},
+{
+"id": "m4-1.6.5-244",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.5",
+"question": "62 000 ÷ 1 000 = ?",
+"answer": "62",
+"choices": [
+"620",
+"63",
+"62",
+"61"
+],
+"explanation": "Bahagi 1 000: buang tiga sifar di hujung nombor.\nSemak dengan darab: 62 × 1 000 = 62 000"
+},
+{
+"id": "m4-1.6.5-245",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.5",
+"question": "35 664 ÷ 8 = ?",
+"answer": "4 458",
+"choices": [
+"4 457",
+"44 580",
+"4 458",
+"4 459"
+],
+"explanation": "Bahagi dari nilai tempat terbesar.\nSemak dengan darab: 4 458 × 8 = 35 664"
+},
+{
+"id": "m4-1.6.5-246",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.5",
+"question": "29 600 ÷ 40 = ?",
+"answer": "740",
+"choices": [
+"740",
+"739",
+"7 400",
+"741"
+],
+"explanation": "Bahagi dari nilai tempat terbesar.\nSemak dengan darab: 740 × 40 = 29 600"
+},
+{
+"id": "m4-1.6.5-247",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.5",
+"question": "86 100 ÷ 100 = ?",
+"answer": "861",
+"choices": [
+"8 610",
+"860",
+"861",
+"862"
+],
+"explanation": "Bahagi 100: buang dua sifar di hujung nombor.\nSemak dengan darab: 861 × 100 = 86 100"
+},
+{
+"id": "m4-1.6.5-248",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.5",
+"question": "34 000 ÷ 1 000 = ?",
+"answer": "34",
+"choices": [
+"35",
+"34",
+"33",
+"340"
+],
+"explanation": "Bahagi 1 000: buang tiga sifar di hujung nombor.\nSemak dengan darab: 34 × 1 000 = 34 000"
+},
+{
+"id": "m4-1.6.5-249",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.5",
+"question": "42 426 ÷ 6 = ?",
+"answer": "7 071",
+"choices": [
+"70 710",
+"7 072",
+"7 071",
+"7 070"
+],
+"explanation": "Bahagi dari nilai tempat terbesar.\nSemak dengan darab: 7 071 × 6 = 42 426"
+},
+{
+"id": "m4-1.6.5-250",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.5",
+"question": "85 449 ÷ 21 = ?",
+"answer": "4 069",
+"choices": [
+"4 069",
+"4 070",
+"4 068",
+"40 690"
+],
+"explanation": "Bahagi dari nilai tempat terbesar.\nSemak dengan darab: 4 069 × 21 = 85 449"
+},
+{
+"id": "m4-1.6.5-251",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.5",
+"question": "64 100 ÷ 100 = ?",
+"answer": "641",
+"choices": [
+"640",
+"642",
+"6 410",
+"641"
+],
+"explanation": "Bahagi 100: buang dua sifar di hujung nombor.\nSemak dengan darab: 641 × 100 = 64 100"
+},
+{
+"id": "m4-1.6.5-252",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.5",
+"question": "35 000 ÷ 1 000 = ?",
+"answer": "35",
+"choices": [
+"34",
+"36",
+"35",
+"350"
+],
+"explanation": "Bahagi 1 000: buang tiga sifar di hujung nombor.\nSemak dengan darab: 35 × 1 000 = 35 000"
+},
+{
+"id": "m4-1.6.5-253",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.5",
+"question": "31 896 ÷ 6 = ?",
+"answer": "5 316",
+"choices": [
+"5 315",
+"5 317",
+"5 316",
+"53 160"
+],
+"explanation": "Bahagi dari nilai tempat terbesar.\nSemak dengan darab: 5 316 × 6 = 31 896"
+},
+{
+"id": "m4-1.6.5-254",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.5",
+"question": "21 615 ÷ 11 = ?",
+"answer": "1 965",
+"choices": [
+"1 966",
+"1 965",
+"19 650",
+"1 964"
+],
+"explanation": "Bahagi dari nilai tempat terbesar.\nSemak dengan darab: 1 965 × 11 = 21 615"
+},
+{
+"id": "m4-1.6.5-255",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.5",
+"question": "85 200 ÷ 100 = ?",
+"answer": "852",
+"choices": [
+"852",
+"8 520",
+"851",
+"853"
+],
+"explanation": "Bahagi 100: buang dua sifar di hujung nombor.\nSemak dengan darab: 852 × 100 = 85 200"
+},
+{
+"id": "m4-1.6.5-256",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.5",
+"question": "8 000 ÷ 1 000 = ?",
+"answer": "8",
+"choices": [
+"9",
+"7",
+"80",
+"8"
+],
+"explanation": "Bahagi 1 000: buang tiga sifar di hujung nombor.\nSemak dengan darab: 8 × 1 000 = 8 000"
+},
+{
+"id": "m4-1.6.5-257",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.5",
+"question": "9 344 ÷ 2 = ?",
+"answer": "4 672",
+"choices": [
+"4 672",
+"4 671",
+"46 720",
+"4 673"
+],
+"explanation": "Bahagi dari nilai tempat terbesar.\nSemak dengan darab: 4 672 × 2 = 9 344"
+},
+{
+"id": "m4-1.6.5-258",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.5",
+"question": "81 673 ÷ 67 = ?",
+"answer": "1 219",
+"choices": [
+"1 218",
+"12 190",
+"1 219",
+"1 220"
+],
+"explanation": "Bahagi dari nilai tempat terbesar.\nSemak dengan darab: 1 219 × 67 = 81 673"
+},
+{
+"id": "m4-1.6.5-259",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.5",
+"question": "32 100 ÷ 100 = ?",
+"answer": "321",
+"choices": [
+"321",
+"322",
+"3 210",
+"320"
+],
+"explanation": "Bahagi 100: buang dua sifar di hujung nombor.\nSemak dengan darab: 321 × 100 = 32 100"
+},
+{
+"id": "m4-1.6.5-260",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.5",
+"question": "8 000 ÷ 1 000 = ?",
+"answer": "8",
+"choices": [
+"7",
+"80",
+"9",
+"8"
+],
+"explanation": "Bahagi 1 000: buang tiga sifar di hujung nombor.\nSemak dengan darab: 8 × 1 000 = 8 000"
+},
+{
+"id": "m4-1.6.5-261",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.5",
+"question": "7 816 ÷ 8 = ?",
+"answer": "977",
+"choices": [
+"978",
+"976",
+"977",
+"9 770"
+],
+"explanation": "Bahagi dari nilai tempat terbesar.\nSemak dengan darab: 977 × 8 = 7 816"
+},
+{
+"id": "m4-1.6.5-262",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.5",
+"question": "84 042 ÷ 23 = ?",
+"answer": "3 654",
+"choices": [
+"3 653",
+"3 655",
+"3 654",
+"36 540"
+],
+"explanation": "Bahagi dari nilai tempat terbesar.\nSemak dengan darab: 3 654 × 23 = 84 042"
+},
+{
+"id": "m4-1.6.5-263",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.5",
+"question": "6 700 ÷ 100 = ?",
+"answer": "67",
+"choices": [
+"670",
+"66",
+"68",
+"67"
+],
+"explanation": "Bahagi 100: buang dua sifar di hujung nombor.\nSemak dengan darab: 67 × 100 = 6 700"
+},
+{
+"id": "m4-1.6.5-264",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.5",
+"question": "57 000 ÷ 1 000 = ?",
+"answer": "57",
+"choices": [
+"58",
+"56",
+"57",
+"570"
+],
+"explanation": "Bahagi 1 000: buang tiga sifar di hujung nombor.\nSemak dengan darab: 57 × 1 000 = 57 000"
+},
+{
+"id": "m4-1.6.5-265",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.5",
+"question": "25 956 ÷ 6 = ?",
+"answer": "4 326",
+"choices": [
+"43 260",
+"4 327",
+"4 325",
+"4 326"
+],
+"explanation": "Bahagi dari nilai tempat terbesar.\nSemak dengan darab: 4 326 × 6 = 25 956"
+},
+{
+"id": "m4-1.6.5-266",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.5",
+"question": "11 350 ÷ 50 = ?",
+"answer": "227",
+"choices": [
+"228",
+"227",
+"226",
+"2 270"
+],
+"explanation": "Bahagi dari nilai tempat terbesar.\nSemak dengan darab: 227 × 50 = 11 350"
+},
+{
+"id": "m4-1.6.5-267",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.5",
+"question": "98 500 ÷ 100 = ?",
+"answer": "985",
+"choices": [
+"986",
+"9 850",
+"984",
+"985"
+],
+"explanation": "Bahagi 100: buang dua sifar di hujung nombor.\nSemak dengan darab: 985 × 100 = 98 500"
+},
+{
+"id": "m4-1.6.5-268",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.5",
+"question": "22 000 ÷ 1 000 = ?",
+"answer": "22",
+"choices": [
+"22",
+"21",
+"220",
+"23"
+],
+"explanation": "Bahagi 1 000: buang tiga sifar di hujung nombor.\nSemak dengan darab: 22 × 1 000 = 22 000"
+},
+{
+"id": "m4-1.6.5-269",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.5",
+"question": "34 264 ÷ 4 = ?",
+"answer": "8 566",
+"choices": [
+"85 660",
+"8 566",
+"8 565",
+"8 567"
+],
+"explanation": "Bahagi dari nilai tempat terbesar.\nSemak dengan darab: 8 566 × 4 = 34 264"
+},
+{
+"id": "m4-1.6.5-270",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.5",
+"question": "20 482 ÷ 14 = ?",
+"answer": "1 463",
+"choices": [
+"1 463",
+"1 462",
+"14 630",
+"1 464"
+],
+"explanation": "Bahagi dari nilai tempat terbesar.\nSemak dengan darab: 1 463 × 14 = 20 482"
+},
+{
+"id": "m4-1.6.5-271",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.5",
+"question": "26 200 ÷ 100 = ?",
+"answer": "262",
+"choices": [
+"262",
+"2 620",
+"261",
+"263"
+],
+"explanation": "Bahagi 100: buang dua sifar di hujung nombor.\nSemak dengan darab: 262 × 100 = 26 200"
+},
+{
+"id": "m4-1.6.5-272",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.5",
+"question": "17 000 ÷ 1 000 = ?",
+"answer": "17",
+"choices": [
+"170",
+"18",
+"16",
+"17"
+],
+"explanation": "Bahagi 1 000: buang tiga sifar di hujung nombor.\nSemak dengan darab: 17 × 1 000 = 17 000"
+},
+{
+"id": "m4-1.6.5-273",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.5",
+"question": "23 360 ÷ 8 = ?",
+"answer": "2 920",
+"choices": [
+"2 919",
+"2 921",
+"29 200",
+"2 920"
+],
+"explanation": "Bahagi dari nilai tempat terbesar.\nSemak dengan darab: 2 920 × 8 = 23 360"
+},
+{
+"id": "m4-1.6.5-274",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.5",
+"question": "95 940 ÷ 36 = ?",
+"answer": "2 665",
+"choices": [
+"2 665",
+"2 664",
+"26 650",
+"2 666"
+],
+"explanation": "Bahagi dari nilai tempat terbesar.\nSemak dengan darab: 2 665 × 36 = 95 940"
+},
+{
+"id": "m4-1.6.5-275",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.5",
+"question": "97 200 ÷ 100 = ?",
+"answer": "972",
+"choices": [
+"9 720",
+"973",
+"971",
+"972"
+],
+"explanation": "Bahagi 100: buang dua sifar di hujung nombor.\nSemak dengan darab: 972 × 100 = 97 200"
+},
+{
+"id": "m4-1.6.5-276",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.5",
+"question": "18 000 ÷ 1 000 = ?",
+"answer": "18",
+"choices": [
+"17",
+"18",
+"19",
+"180"
+],
+"explanation": "Bahagi 1 000: buang tiga sifar di hujung nombor.\nSemak dengan darab: 18 × 1 000 = 18 000"
+},
+{
+"id": "m4-1.6.5-277",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.5",
+"question": "21 940 ÷ 4 = ?",
+"answer": "5 485",
+"choices": [
+"5 486",
+"5 485",
+"5 484",
+"54 850"
+],
+"explanation": "Bahagi dari nilai tempat terbesar.\nSemak dengan darab: 5 485 × 4 = 21 940"
+},
+{
+"id": "m4-1.6.5-278",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.5",
+"question": "34 980 ÷ 33 = ?",
+"answer": "1 060",
+"choices": [
+"1 061",
+"1 060",
+"1 059",
+"10 600"
+],
+"explanation": "Bahagi dari nilai tempat terbesar.\nSemak dengan darab: 1 060 × 33 = 34 980"
+},
+{
+"id": "m4-1.6.5-279",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.5",
+"question": "34 200 ÷ 100 = ?",
+"answer": "342",
+"choices": [
+"3 420",
+"343",
+"342",
+"341"
+],
+"explanation": "Bahagi 100: buang dua sifar di hujung nombor.\nSemak dengan darab: 342 × 100 = 34 200"
+},
+{
+"id": "m4-1.6.5-280",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.5",
+"question": "61 000 ÷ 1 000 = ?",
+"answer": "61",
+"choices": [
+"61",
+"60",
+"610",
+"62"
+],
+"explanation": "Bahagi 1 000: buang tiga sifar di hujung nombor.\nSemak dengan darab: 61 × 1 000 = 61 000"
+},
+{
+"id": "m4-1.6.5-281",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.5",
+"question": "25 136 ÷ 8 = ?",
+"answer": "3 142",
+"choices": [
+"3 141",
+"3 142",
+"3 143",
+"31 420"
+],
+"explanation": "Bahagi dari nilai tempat terbesar.\nSemak dengan darab: 3 142 × 8 = 25 136"
+},
+{
+"id": "m4-1.6.5-282",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.5",
+"question": "44 051 ÷ 31 = ?",
+"answer": "1 421",
+"choices": [
+"1 421",
+"1 422",
+"14 210",
+"1 420"
+],
+"explanation": "Bahagi dari nilai tempat terbesar.\nSemak dengan darab: 1 421 × 31 = 44 051"
+},
+{
+"id": "m4-1.6.5-283",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.5",
+"question": "31 800 ÷ 100 = ?",
+"answer": "318",
+"choices": [
+"319",
+"318",
+"3 180",
+"317"
+],
+"explanation": "Bahagi 100: buang dua sifar di hujung nombor.\nSemak dengan darab: 318 × 100 = 31 800"
+},
+{
+"id": "m4-1.6.5-284",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.5",
+"question": "85 000 ÷ 1 000 = ?",
+"answer": "85",
+"choices": [
+"850",
+"85",
+"86",
+"84"
+],
+"explanation": "Bahagi 1 000: buang tiga sifar di hujung nombor.\nSemak dengan darab: 85 × 1 000 = 85 000"
+},
+{
+"id": "m4-1.6.5-285",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.5",
+"question": "35 329 ÷ 7 = ?",
+"answer": "5 047",
+"choices": [
+"5 047",
+"50 470",
+"5 046",
+"5 048"
+],
+"explanation": "Bahagi dari nilai tempat terbesar.\nSemak dengan darab: 5 047 × 7 = 35 329"
+},
+{
+"id": "m4-1.6.5-286",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.5",
+"question": "25 662 ÷ 42 = ?",
+"answer": "611",
+"choices": [
+"6 110",
+"611",
+"612",
+"610"
+],
+"explanation": "Bahagi dari nilai tempat terbesar.\nSemak dengan darab: 611 × 42 = 25 662"
+},
+{
+"id": "m4-1.6.5-287",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.5",
+"question": "92 900 ÷ 100 = ?",
+"answer": "929",
+"choices": [
+"930",
+"929",
+"928",
+"9 290"
+],
+"explanation": "Bahagi 100: buang dua sifar di hujung nombor.\nSemak dengan darab: 929 × 100 = 92 900"
+},
+{
+"id": "m4-1.6.5-288",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.5",
+"question": "55 000 ÷ 1 000 = ?",
+"answer": "55",
+"choices": [
+"550",
+"54",
+"55",
+"56"
+],
+"explanation": "Bahagi 1 000: buang tiga sifar di hujung nombor.\nSemak dengan darab: 55 × 1 000 = 55 000"
+},
+{
+"id": "m4-1.6.5-289",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.5",
+"question": "12 950 ÷ 2 = ?",
+"answer": "6 475",
+"choices": [
+"6 476",
+"64 750",
+"6 475",
+"6 474"
+],
+"explanation": "Bahagi dari nilai tempat terbesar.\nSemak dengan darab: 6 475 × 2 = 12 950"
+},
+{
+"id": "m4-1.6.5-290",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.5",
+"question": "41 888 ÷ 88 = ?",
+"answer": "476",
+"choices": [
+"477",
+"475",
+"476",
+"4 760"
+],
+"explanation": "Bahagi dari nilai tempat terbesar.\nSemak dengan darab: 476 × 88 = 41 888"
+},
+{
+"id": "m4-1.6.5-291",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.5",
+"question": "37 800 ÷ 100 = ?",
+"answer": "378",
+"choices": [
+"3 780",
+"378",
+"377",
+"379"
+],
+"explanation": "Bahagi 100: buang dua sifar di hujung nombor.\nSemak dengan darab: 378 × 100 = 37 800"
+},
+{
+"id": "m4-1.6.5-292",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.5",
+"question": "28 000 ÷ 1 000 = ?",
+"answer": "28",
+"choices": [
+"27",
+"280",
+"28",
+"29"
+],
+"explanation": "Bahagi 1 000: buang tiga sifar di hujung nombor.\nSemak dengan darab: 28 × 1 000 = 28 000"
+},
+{
+"id": "m4-1.6.5-293",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.5",
+"question": "17 907 ÷ 3 = ?",
+"answer": "5 969",
+"choices": [
+"5 970",
+"5 968",
+"59 690",
+"5 969"
+],
+"explanation": "Bahagi dari nilai tempat terbesar.\nSemak dengan darab: 5 969 × 3 = 17 907"
+},
+{
+"id": "m4-1.6.5-294",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.5",
+"question": "29 145 ÷ 67 = ?",
+"answer": "435",
+"choices": [
+"434",
+"4 350",
+"436",
+"435"
+],
+"explanation": "Bahagi dari nilai tempat terbesar.\nSemak dengan darab: 435 × 67 = 29 145"
+},
+{
+"id": "m4-1.6.5-295",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.5",
+"question": "28 800 ÷ 100 = ?",
+"answer": "288",
+"choices": [
+"289",
+"2 880",
+"287",
+"288"
+],
+"explanation": "Bahagi 100: buang dua sifar di hujung nombor.\nSemak dengan darab: 288 × 100 = 28 800"
+},
+{
+"id": "m4-1.6.5-296",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.5",
+"question": "82 000 ÷ 1 000 = ?",
+"answer": "82",
+"choices": [
+"81",
+"83",
+"820",
+"82"
+],
+"explanation": "Bahagi 1 000: buang tiga sifar di hujung nombor.\nSemak dengan darab: 82 × 1 000 = 82 000"
+},
+{
+"id": "m4-1.6.5-297",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.5",
+"question": "17 142 ÷ 6 = ?",
+"answer": "2 857",
+"choices": [
+"28 570",
+"2 856",
+"2 858",
+"2 857"
+],
+"explanation": "Bahagi dari nilai tempat terbesar.\nSemak dengan darab: 2 857 × 6 = 17 142"
+},
+{
+"id": "m4-1.6.5-298",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.5",
+"question": "76 585 ÷ 85 = ?",
+"answer": "901",
+"choices": [
+"900",
+"901",
+"9 010",
+"902"
+],
+"explanation": "Bahagi dari nilai tempat terbesar.\nSemak dengan darab: 901 × 85 = 76 585"
+},
+{
+"id": "m4-1.6.5-299",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.5",
+"question": "79 200 ÷ 100 = ?",
+"answer": "792",
+"choices": [
+"792",
+"791",
+"7 920",
+"793"
+],
+"explanation": "Bahagi 100: buang dua sifar di hujung nombor.\nSemak dengan darab: 792 × 100 = 79 200"
+},
+{
+"id": "m4-1.6.5-300",
+"subject": "Matematik",
+"year": 4,
+"topic": "1.6 Operasi asas dalam lingkungan 100 000",
+"standard": "1.6.5",
+"question": "51 000 ÷ 1 000 = ?",
+"answer": "51",
+"choices": [
+"52",
+"50",
+"510",
+"51"
+],
+"explanation": "Bahagi 1 000: buang tiga sifar di hujung nombor.\nSemak dengan darab: 51 × 1 000 = 51 000"
+}
+]
