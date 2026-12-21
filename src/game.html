@@ -176,14 +176,12 @@ img{object-fit:contain}
 .ch.z{animation-name:enterR}
 .ch>div{position:absolute;inset:0;transform-origin:50% 100%}
 .ch img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;object-position:50% 100%}
-.ch::after{content:"";position:absolute;left:18%;right:18%;bottom:-3%;height:10%;border-radius:50%;background:#1d2a0e55;filter:blur(3px);z-index:-1}
-.ch.p>div{animation:breathe 2.6s ease-in-out infinite;animation-delay:var(--ph,0s)}
-.ch.z>div{animation:hop .55s ease-in-out infinite;animation-delay:var(--ph,0s)}
-.ch.z img+img{animation:frame .55s steps(1) infinite;animation-delay:var(--ph,0s)}
-.ch .fire{opacity:0}.ch.firing .fire{opacity:1}.ch.firing .idle{opacity:0}
+.ch::after{content:"";position:absolute;left:18%;right:18%;bottom:-3%;height:10%;border-radius:50%;background:#1d2a0e55;filter:blur(3px);z-index:-1;transform:scale(var(--sh,1))}
+.ch img[hidden]{display:none}
+.ch.z.ch>div{will-change:transform}
+.ch .fire{visibility:hidden}.ch.firing .fire{visibility:visible}.ch.firing .idle{visibility:hidden}
 @keyframes breathe{0%,100%{transform:scale(1,1)}50%{transform:scale(1.035,.965)}}
 @keyframes hop{0%,100%{transform:translateY(0)}50%{transform:translateY(-5%) rotate(-2deg)}}
-@keyframes frame{0%{opacity:0}50%{opacity:1}}
 @keyframes enterL{from{transform:translateX(-50%) translateX(-40vw)}}
 @keyframes enterR{from{transform:translateX(-50%) translateX(40vw)}}
 .seed{position:absolute;width:calc(var(--u)*.22);aspect-ratio:1;background:center/contain no-repeat;z-index:3;animation:shoot 1.6s linear forwards;pointer-events:none}
