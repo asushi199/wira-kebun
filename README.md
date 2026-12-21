@@ -2,8 +2,8 @@
 
 Permainan pembelajaran di pelayar (browser) untuk murid sekolah rendah. Pemain menjaga kebun sayur sekolah daripada serangga perosak. Jawab soalan ejaan dan kosa kata Bahasa Inggeris Tahun 4 (atau soalan Matematik) untuk dapat tenaga, kemudian tanam cili, durian, serai dan kelapa untuk menghalang siput, belalang, kumbang dan tikus.
 
-- **Mod cabaran:** seorang pemain, jawapan ditaip, papan markah dalam peranti.
-- **Mod lawan:** dua pemain pada satu peranti (skrin sentuh atau papan kekunci A S D F / J K L ;), soalan pilihan jawapan.
+- **Mod cabaran:** seorang pemain, jawapan ditaip. Tahan 3, 5 atau 8 gelombang (pendek, sederhana, panjang) untuk menang dan dapat 1 hingga 3 bintang. Gelombang makin kuat dan perkataan makin panjang. Papan markah dalam peranti.
+- **Mod lawan:** dua pemain pada satu peranti, 2, 3 atau 5 minit. Skrin sentuh: soalan eja ditaip pada papan kekunci setiap pemain, soalan maksud dipilih. Satu papan kekunci fizikal: pilih "Pilih sahaja" (A S D F / J K L ;). Minit terakhir tenaga x2. Kedua-dua pemain dapat skor untuk papan markah Mod Berdua.
 
 ## Main
 

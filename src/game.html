@@ -142,6 +142,37 @@ th{font-size:13px;color:#7a6a4a}
 @media (max-width:700px) and (orientation:portrait){#rot.need{display:grid;position:fixed;inset:0;z-index:9;background:var(--deep);color:#fff;place-items:center;text-align:center;font-size:22px;font-weight:800;padding:20px}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 img{object-fit:contain}
+.dans{display:none;flex-wrap:wrap;align-items:flex-end;gap:3px;min-height:30px;font-size:clamp(20px,2.4vw,26px);font-weight:800;color:var(--leaf);letter-spacing:1px;text-transform:uppercase;line-height:1}
+.mcq.typing .dans{display:flex}.mcq.typing .qtext{font-size:clamp(16px,1.8vw,22px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dans i{display:inline-block;width:.62em;height:3px;background:#c8bb9c;border-radius:2px;margin-bottom:3px}
+.dans.right b{color:var(--leaf);background:#c9f0b4;border-radius:6px}
+.dans.wrong b{color:#b3261e;text-decoration:line-through}
+.ansbox{display:grid;margin-top:4px}
+.ansbox>*{grid-area:1/1;margin:0!important}
+.kb{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:3px;visibility:hidden;align-content:end}
+#duo:not(.mix) .kb{display:none}
+.mcq.typing .kb{visibility:visible}.mcq.typing .opts{visibility:hidden}
+.kb button{background:#fff;border:2px solid #d9c9a3;border-radius:8px;font-size:clamp(15px,1.7vw,20px);font-weight:800;min-height:36px;text-transform:uppercase;padding:0}
+.kb button:active{background:#f3e8cc}
+.kb .del{background:#f6e2d6}
+.kb .ok{grid-column:span 3;background:var(--leaf);color:#fff;border-color:var(--leaf);text-transform:none;font-size:clamp(13px,1.4vw,17px)}
+#duo.mix .keys{display:none}
+.duoopt{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.lenopt{grid-template-columns:repeat(3,1fr)}
+.stars{font-size:34px;color:var(--sun);letter-spacing:4px;text-align:center;text-shadow:0 2px 0 #a45c06}
+.stars i{font-style:normal;color:#0000001f;text-shadow:none}
+.stars.sm{font-size:13px;letter-spacing:0;text-shadow:none}
+.lbtabs{display:flex;gap:6px;align-items:center;margin:4px 0}
+.lbtabs button{border:2px solid #d9c9a3;border-radius:10px;padding:2px 10px;font-weight:700;background:#fff}
+.lbtabs button.sel{border-color:var(--leaf);background:#e9f9de}
+.lbtabs span{margin-inline-start:auto;font-size:13px;color:#6a5a3a}
+.duoopt small{grid-column:1/-1;font-weight:700;color:#6a5a3a}
+.duoopt button{background:#fff;border:2px solid #d9c9a3;border-radius:12px;padding:6px 10px;text-align:start;display:grid;line-height:1.2}
+.duoopt button span{font-size:13px;color:#6a5a3a}
+.duoopt button.sel{border-color:var(--leaf);background:#e9f9de;box-shadow:0 0 0 3px #2f8a3b55}
+@media (max-height:560px){.kb button{min-height:28px;font-size:15px}.dans{min-height:24px;font-size:20px}#duo.mix .side .cards .card{width:46px}}
+@media (max-height:430px){#app.duoOn #hud{display:none}#duo .side{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:start;column-gap:4px}#duo .sideh{grid-column:1/-1;line-height:1.1}#duo .side .cards{display:grid;grid-template-columns:repeat(2,auto);gap:2px}#duo .side .card b{display:none}#duo{gap:4px;padding:4px!important}#duo .side{padding:3px;gap:3px}.sideh{font-size:13px}.sideh .en{font-size:16px}#duo .mcq{min-height:0;padding:2px 6px}.mcq .qtext{font-size:15px}.dans{min-height:20px;font-size:17px}.kb{gap:2px}.kb button{min-height:24px;font-size:13px;border-width:1px;border-radius:6px}.opts button{min-height:26px;font-size:14px}.opts kbd{display:none}#duo .side .card img{width:24px;height:24px}#duo .side .cards .card{width:42px;padding:1px}#duo .side .card b{font-size:10px}.mid .clock{font-size:20px}.duoopt button span{display:none}}
+
 .card span img{width:14px!important;height:14px!important}
 @media (max-height:430px){#hud{min-height:30px;padding:0 8px}#hud h1{font-size:15px}.stat,.hbtn{font-size:13px;padding:1px 8px}#solo{gap:4px;padding:4px!important}.qbox{min-height:0;padding:2px 8px}.qtag{display:none}.qtext{font-size:18px}.qans{font-size:18px;min-height:24px}.qhint{font-size:15px}.pad button,.pad.abc button{min-height:26px;font-size:14px}.pad{gap:3px}#solo .card img{width:24px;height:24px}#solo .card{width:50px;padding:1px}#solo .card b{font-size:11px}}
 </style>
@@ -183,12 +214,14 @@ img{object-fit:contain}
     <div class="menu-card">
       <div class="modes">
         <button class="mode" id="mSolo"><b>Mod Cabaran</b><span>1 pemain. Eja perkataan, tahan gelombang perosak, masuk papan markah.</span></button>
-        <button class="mode v" id="mDuo"><b>Mod Berdua</b><span>2 pemain, satu skrin. Kiri jaga kebun, kanan hantar perosak. Pilih jawapan A B C D.</span></button>
+        <button class="mode v" id="mDuo"><b>Mod Berdua</b><span id="mDuoTxt">2 pemain, satu skrin. Kiri jaga kebun, kanan hantar perosak. Pilih jawapan A B C D.</span></button>
       </div>
+      <div class="duoopt lenopt" id="lenOpt"><small>Panjang permainan</small><button data-l="pendek"><b>Pendek</b><span>3 gelombang · Berdua 2 minit</span></button><button data-l="sederhana"><b>Sederhana</b><span>5 gelombang · Berdua 3 minit</span></button><button data-l="panjang"><b>Panjang</b><span>8 gelombang · Berdua 5 minit</span></button></div>
+      <div class="duoopt" id="duoOpt"><small>Jawapan Mod Berdua</small><button data-m="1"><b>Taip + pilih</b><span>Skrin sentuh: setiap pemain ada papan kekunci sendiri</span></button><button data-m="0"><b>Pilih sahaja</b><span>Untuk satu papan kekunci (A S D F / J K L ;)</span></button></div>
       <button class="pickbtn" id="pickBtn"><small>Soalan</small><b id="pickMain">…</b><span id="pickSub"></span><em>Tukar</em></button>
       <details id="howto"><summary>Cara main</summary>
         <ul>
-          <li>Jawab soalan di bawah. Betul = dapat tenaga. Lebih cepat, lebih banyak tenaga.</li><li>Bahasa Inggeris: Mod Cabaran minta kamu mengeja perkataan. Mod Berdua tanya ejaan yang betul atau maksud perkataan.</li>
+          <li>Jawab soalan di bawah. Betul = dapat tenaga. Lebih cepat, lebih banyak tenaga.</li><li>Mod Cabaran: tahan semua gelombang (3, 5 atau 8) untuk menang dan dapat 1 hingga 3 bintang. Setiap gelombang lebih kuat, perkataan pun makin panjang. Perosak masuk 3 kali, permainan tamat.</li><li>Mod Berdua: Kebun menang jika bertahan sehingga masa tamat. Perosak menang jika masuk 3 kali. Minit terakhir: tenaga x2. Kedua-dua pemain dapat skor untuk papan markah.</li><li>Bahasa Inggeris: Mod Cabaran minta kamu mengeja perkataan. Mod Berdua (Taip + pilih) campur soalan eja dan soalan pilih maksud. Setiap pemain eja dengan papan kekunci di bawah bahagian sendiri. Jawapan bertaip dapat lebih tenaga.</li>
           <li>Salah tidak ditolak markah. Lihat cara kerja, kemudian cuba soalan seterusnya.</li>
           <li>Pilih tanaman, kemudian sentuh petak kebun untuk menanam.</li>
           <li><b>Cili</b> menembak biji cili. <b>Durian</b> menahan perosak dengan duri. <b>Serai</b> melambatkan perosak. <b>Kelapa</b> melontar buah yang kuat.</li>

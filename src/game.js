@@ -46,7 +46,15 @@ const PESTS = {
 };
 const PK = Object.keys(PLANTS), ZK = Object.keys(PESTS);
 const ROWS = 5, COLS = 9, CW = 100, OX = 90, OY = 92, W = 1060, H = 600, PCOLS = 6;
-const LB_KEY = 'wiraKebun.papan.v1';
+const LB_KEY = 'wiraKebun.papan.v1', LB2_KEY = 'wiraKebun.papanBerdua.v1', LEN_KEY = 'wiraKebun.panjang';
+// game length, chosen in the menu: solo = waves to clear, duo = minutes
+const LENS = {
+  pendek:    { name: 'Pendek',    waves: 3, secs: 120, step: 2 },
+  sederhana: { name: 'Sederhana', waves: 5, secs: 180, step: 1.25 },
+  panjang:   { name: 'Panjang',   waves: 8, secs: 300, step: 1 },
+};
+let len = 'sederhana';
+const LEN = () => LENS[len];
 
 // ---------- canvas ----------
 const cv = $('cv'), ctx = cv.getContext('2d');
@@ -123,6 +131,8 @@ const SFX = { ok: () => { beep(660, .1); setTimeout(() => beep(990, .12), 90); }
 
 // ---------- state ----------
 let S = null, topic = 'Semua', last = 0, raf = 0;
+const DUO_KEY = 'wiraKebun.duoJawab';
+let duoMix = true; // Mod Berdua: spelling items typed on each side's own keyboard, others multiple choice
 const MEM = {};
 const store = { get(k, d) { try { const v = localStorage.getItem(k); if (v) return JSON.parse(v); } catch (e) {} return k in MEM ? MEM[k] : d; },
   set(k, v) { MEM[k] = v; try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} } };
@@ -142,24 +152,35 @@ function newState(mode) {
     stats: { ok: 0, all: 0 },
     P: { e: mode === 'solo' ? 150 : 100, sel: 'cili', cd: 0, lane: 2, col: 0, deck: deck(mode === 'solo'), q: null, qt: 0, lock: 0, ok: 0, all: 0, input: '' },
     Z: { e: 40, sel: 'siput', cd: 0, lane: 2, deck: deck(), q: null, qt: 0, lock: 0, ok: 0, all: 0 },
-    timeLeft: 180 };
+    timeLeft: LEN().secs, total: LEN().secs, len, final: false, killed: 0, P2: { pts: 0 }, Z2: { pts: 0 } };
 }
 
 // ---------- questions ----------
 function nextQ(side, other) {
   const solo = S.mode === 'solo';
   if (!side.deck.length) side.deck = deck(solo);
-  let q = side.deck.pop();
+  // harder (longer) words as the game goes on; meaning and number questions are not filtered
+  const p = progress(), lo = 3 + Math.floor(p * 4), hi = p >= .85 ? 99 : lo + 2;
+  const fits = q => q.input !== 'text' || bank().input !== 'text' || (q.answer.length >= lo && q.answer.length <= hi);
+  let i = -1;
+  for (let j = side.deck.length - 1; j >= 0 && j >= side.deck.length - 60; j--) { const q = side.deck[j]; if (fits(q) && !(other && other.q && q.id === other.q.id)) { i = j; break; } }
+  let q = i >= 0 ? side.deck.splice(i, 1)[0] : side.deck.pop();
   if (other && other.q && q.id === other.q.id) { if (!side.deck.length) side.deck = deck(solo); q = side.deck.pop(); }
   side.q = q; side.qt = 0; side.input = '';
+}
+function progress() {
+  if (!S) return 0;
+  if (S.mode === 'duo') return Math.max(0, Math.min(1, 1 - S.timeLeft / S.total));
+  const N = LEN().waves; return N <= 1 ? 1 : Math.max(0, Math.min(1, (S.wave - 1) / (N - 1)));
 }
 const digits = s => String(s).replace(/\D/g, '');
 const fmt = s => { s = digits(s); return s.replace(/\B(?=(\d{3})+(?!\d))/g, ' '); };
 const same = (a, b) => /\d/.test(a) && !/[a-z]/i.test(a) ? digits(a) === digits(b) : String(a).trim().toLowerCase() === String(b).trim().toLowerCase();
 function gain(t, mode) {
   const [t0, span] = bank().speed;
-  return mode === 'solo' ? 25 + Math.round(25 * Math.max(0, Math.min(1, 1 - (t - t0) / span)))
-                         : 20 + Math.round(20 * Math.max(0, Math.min(1, 1 - (t - 4) / 12)));
+  if (mode === 'solo') return 25 + Math.round(25 * Math.max(0, Math.min(1, 1 - (t - t0) / span)));
+  if (mode === 'duoT') return 30 + Math.round(20 * Math.max(0, Math.min(1, 1 - (t - 6) / 14)));
+  return 20 + Math.round(20 * Math.max(0, Math.min(1, 1 - (t - 4) / 12)));
 }
 function esc(s) { return String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c])); }
 
@@ -211,27 +232,64 @@ function sideHTML(side) {
   const isP = side === 'P', defs = isP ? PLANTS : PESTS, keys = isP ? ['A', 'S', 'D', 'F'] : ['J', 'K', 'L', ';'];
   return `<div class="sideh"><span>${isP ? 'Pasukan Kebun' : 'Pasukan Perosak'}</span><span class="en"><img alt="" src="${IMG.tenaga.src}"><b id="en${side}">0</b></span></div>
   <div class="cards">${Object.keys(defs).map(k => cardHTML(k, defs[k], '')).join('')}</div>
-  <div class="mcq"><div class="qtext" id="q${side}"></div><div class="opts" id="o${side}">${keys.map((k, i) => `<button data-i="${i}"><kbd>${k}</kbd><span></span></button>`).join('')}</div><div class="fb" id="fb${side}"></div></div>
+  <div class="mcq" id="m${side}"><div class="qtext" id="q${side}"></div><div class="dans" id="a${side}"></div>
+  <div class="ansbox"><div class="opts" id="o${side}">${keys.map((k, i) => `<button data-i="${i}"><kbd>${k}</kbd><span></span></button>`).join('')}</div>
+  <div class="kb" id="k${side}">${KB.map(k => `<button data-k="${k}" class="${k === 'ok' ? 'ok' : k === 'del' ? 'del' : ''}">${k === 'ok' ? 'Hantar' : k === 'del' ? '⌫' : k}</button>`).join('')}</div></div>
+  <div class="fb" id="fb${side}"></div></div>
   <div class="keys">${isP ? 'Papan kekunci: jawab A S D F · lorong W/X · tukar Q · tanam E' : 'Papan kekunci: jawab J K L ; · lorong O/. · tukar P · hantar I'}</div>`;
 }
+const KB = [...'qwertyuiop', ...'asdfghjkl', 'del', ...'zxcvbnm', 'ok'];
 function buildDuo() {
+  $('duo').classList.toggle('mix', duoTyping());
   for (const s of ['P', 'Z']) {
     const el = $(s === 'P' ? 'sideP' : 'sideZ'); el.innerHTML = sideHTML(s);
     el.querySelectorAll('.card').forEach(b => b.addEventListener('pointerdown', e => { e.preventDefault(); S[s].sel = b.dataset.k; SFX.pop(); syncCards(); }));
     el.querySelectorAll('.opts button').forEach(b => b.addEventListener('pointerdown', e => { e.preventDefault(); answerDuo(s, +b.dataset.i); }));
+    el.querySelectorAll('.kb button').forEach(b => b.addEventListener('pointerdown', e => { e.preventDefault(); duoKey(s, b.dataset.k); }));
   }
 }
+const duoTyping = () => duoMix && bank().input === 'text';
 function showDuoQ(s) {
   const side = S[s], q = side.q;
-  $('q' + s).textContent = q.question_mcq || q.question; $('fb' + s).className = 'fb';
+  side.typed = duoTyping() && q.input === 'text'; side.input = '';
+  $('m' + s).classList.toggle('typing', side.typed);
+  $('q' + s).textContent = side.typed ? q.question : (q.question_mcq || q.question); $('fb' + s).className = 'fb';
+  showDuoAns(s);
   $('o' + s).querySelectorAll('button').forEach((b, i) => { b.className = ''; b.querySelector('span').textContent = q.choices[i]; });
 }
+// typed answer line: letters so far, then a blank for each letter still missing
+function showDuoAns(s) {
+  const side = S[s], el = $('a' + s); el.className = 'dans';
+  if (!side.typed) { el.textContent = ''; return; }
+  const n = Math.max(0, side.q.answer.length - side.input.length);
+  el.innerHTML = `<b>${esc(side.input)}</b>${'<i></i>'.repeat(n)}`;
+}
+function duoKey(s, k) {
+  const side = S[s]; if (!side || S.over || S.paused || !side.typed || !side.q) return;
+  if (side.lock > 0) return;
+  if (k === 'del') side.input = side.input.slice(0, -1);
+  else if (k === 'ok') { if (side.input) submitDuoTyped(s); return; }
+  else if (side.input.length < 14) side.input += k;
+  showDuoAns(s);
+}
+function submitDuoTyped(s) {
+  const side = S[s], q = side.q; side.all++;
+  if (same(q.answer, side.input)) {
+    const g = gain(side.qt, 'duoT') * (S.final ? 2 : 1); side.e += g; side.ok++; S[s + '2'].pts += 10 + Math.round(g / (S.final ? 2 : 1)) - 30 + 10; $('a' + s).classList.add('right'); SFX.ok(); side.lock = .7;
+    floatText(s === 'P' ? OX + 60 : W - 120, OY + 16, `+${g}`, '#ffe36a');
+  } else {
+    $('a' + s).classList.add('wrong'); SFX.bad(); side.lock = 3.2;
+    const fb = $('fb' + s); fb.className = 'fb on bad';
+    fb.innerHTML = `<h3>Jawapan betul: ${esc(q.answer)}</h3><div class="you">Jawapan kamu: ${esc(side.input)}</div><pre>${esc(q.explanation)}</pre>`;
+  }
+  side.after = 'next';
+}
 function answerDuo(s, i) {
-  const side = S[s]; if (S.over || S.paused || side.lock > 0 || !side.q) return;
+  const side = S[s]; if (S.over || S.paused || side.lock > 0 || !side.q || side.typed) return;
   const q = side.q, btns = $('o' + s).querySelectorAll('button'); side.all++;
   const right = q.choices.findIndex(c => same(q.answer, c));
   if (i === right) {
-    const g = gain(side.qt, 'duo'); side.e += g; side.ok++; btns[i].className = 'right'; SFX.ok(); side.lock = .7;
+    const g = gain(side.qt, 'duo') * (S.final ? 2 : 1); side.e += g; side.ok++; S[s + '2'].pts += 10 + Math.round(g / (S.final ? 2 : 1)) - 20; btns[i].className = 'right'; SFX.ok(); side.lock = .7;
     floatText(s === 'P' ? OX + 60 : W - 120, OY + 16, `+${g}`, '#ffe36a');
   } else {
     btns[i].className = 'wrong'; btns[right].className = 'right'; SFX.bad(); side.lock = 3.2;
@@ -252,7 +310,7 @@ function syncCards() {
 }
 function syncHud() {
   const L = Math.max(0, Math.min(3, S.lives)), lv = '<i></i>'.repeat(L) + '<i class="off"></i>'.repeat(3 - L);
-  if (S.mode === 'solo') { $('vWave').textContent = Math.max(1, S.wave); $('vScore').textContent = S.score; $('vLives').innerHTML = lv; }
+  if (S.mode === 'solo') { $('vWave').textContent = `${Math.max(1, S.wave)}/${LEN().waves}`; $('vScore').textContent = S.score; $('vLives').innerHTML = lv; }
   else { $('duoLives').innerHTML = lv; $('enP').textContent = S.P.e; $('enZ').textContent = S.Z.e;
     const t = Math.max(0, Math.ceil(S.timeLeft)); $('clock').textContent = `${t / 60 | 0}:${String(t % 60).padStart(2, '0')}`; }
 }
@@ -273,6 +331,7 @@ function plant(r, c) {
 function firstFree(r) { for (let c = 0; c < PCOLS; c++) if (!S.plants[r][c]) return c; return -1; }
 function spawnPest(k, r, mult = 1) {
   const d = PESTS[k];
+  if (S.mode === 'duo') mult *= 1 + .35 * progress();
   S.pests.push({ k, r, x: OX + COLS * CW + 40, hp: d.hp * mult, max: d.hp * mult, slow: 0, hit: 0, eat: false, ph: Math.random() * 6 });
 }
 function sendPest(r) {
@@ -289,11 +348,11 @@ function floatText(x, y, s, col) { if (S) S.fx.push({ t: 'txt', x, y, s, col, li
 
 // ---------- waves (solo) ----------
 function startWave() {
-  S.wave++; const n = S.wave, count = n === 1 ? 3 : 2 + n * 2, interval = Math.max(2.4, 11 - n * .9);
+  S.wave++; const N = LEN().waves, last = S.wave >= N, n = 1 + (S.wave - 1) * LEN().step, count = Math.round(n <= 1 ? 3 : 2 + n * 2) + (last ? 2 : 0), interval = Math.max(2.4, 11 - n * .9);
   const types = ['siput'].concat(n >= 2 ? ['belalang'] : [], n >= 3 ? ['tikus'] : [], n >= 4 ? ['kumbang'] : []);
   S.waveQ = []; S.waveT = 0; S.mult = 1 + .32 * (n - 1) + (n > 6 ? .2 * (n - 6) ** 1.5 : 0);
   for (let i = 0; i < count; i++) S.waveQ.push({ at: 2 + i * interval + Math.random() * 2, k: types[Math.random() * types.length | 0], r: Math.random() * ROWS | 0 });
-  banner(`Gelombang ${n}<small>${count} perosak datang!</small>`, 2.4); syncHud();
+  banner(last ? `Gelombang terakhir!<small>${count} perosak datang. Tahan dan kamu menang!</small>` : `Gelombang ${S.wave} / ${N}<small>${count} perosak datang!</small>`, 2.6); syncHud();
 }
 
 // ---------- update ----------
@@ -312,10 +371,12 @@ function update(dt) {
     } else {
       S.waveT += dt;
       while (S.waveQ.length && S.waveQ[0].at <= S.waveT) { const w = S.waveQ.shift(); spawnPest(w.k, w.r, S.mult); }
-      if (!S.waveQ.length && !S.pests.length && S.wave > 0) { S.score += 30 * S.wave; floatText(W / 2, H / 2, `Gelombang ${S.wave} selesai! +${30 * S.wave}`, '#fff'); S.nextWave = 8; }
+      if (!S.waveQ.length && !S.pests.length && S.wave > 0) { S.score += 30 * S.wave; floatText(W / 2, H / 2, `Gelombang ${S.wave} selesai! +${30 * S.wave}`, '#fff'); S.nextWave = 8;
+        if (S.wave >= LEN().waves) return endGame('win'); }
     }
   } else {
     S.timeLeft -= dt; if (S.timeLeft <= 0) return endGame('P');
+    if (!S.final && S.timeLeft <= 60) { S.final = true; banner('Minit terakhir!<small>Jawapan betul dapat tenaga x2. Perosak lebih kuat.</small>', 2.8); }
   }
   // slow trickle of energy so slower learners can still play
   S.trickle = (S.trickle || 0) + dt;
@@ -331,7 +392,7 @@ function update(dt) {
       const tg = ahead.reduce((a, b) => a.x < b.x ? a : b);
       S.shots.push({ k: 'nut', r, x0: px, y0: py - 20, tg, tx: tg.x, t: 0, T: .9, dmg: 70 }); p.cd = 3.2; p.fire = .2; }
     if (p.k === 'serai') for (const z of S.pests) if (z.r === r && z.x > px - 30 && z.x < px + 2.5 * CW) { z.slow = .3; z.hp -= 6 * dt; p.fire = .3; }
-    if (p.hp <= 0) { S.plants[r][c] = null; puff(px, py, '#6a4224', 10); }
+    if (p.hp <= 0) { S.plants[r][c] = null; puff(px, py, '#6a4224', 10); if (S.mode === 'duo') S.Z2.pts += 15; }
   }
   // pests
   for (const z of S.pests) {
@@ -344,8 +405,8 @@ function update(dt) {
   }
   for (const z of S.pests.slice()) {
     if (z.hp <= 0) { S.pests.splice(S.pests.indexOf(z), 1); const y = OY + z.r * CW + CW / 2; puff(z.x, y, '#fff6c8', 9);
-      if (S.mode === 'solo') { S.score += PESTS[z.k].pts; floatText(z.x, y - 40, `+${PESTS[z.k].pts}`, '#fff'); } SFX.pop(); }
-    else if (z.x < OX - 20) { S.pests.splice(S.pests.indexOf(z), 1); S.lives--; S.shake = .4; SFX.lose(); banner('<small>Perosak masuk ke kebun!</small>', 1.4);
+      S.killed++; if (S.mode === 'solo') { S.score += PESTS[z.k].pts; floatText(z.x, y - 40, `+${PESTS[z.k].pts}`, '#fff'); } else S.P2.pts += PESTS[z.k].pts; SFX.pop(); }
+    else if (z.x < OX - 20) { S.pests.splice(S.pests.indexOf(z), 1); S.lives--; if (S.mode === 'duo') S.Z2.pts += 100; S.shake = .4; SFX.lose(); banner('<small>Perosak masuk ke kebun!</small>', 1.4);
       if (S.lives <= 0) return endGame('Z'); }
   }
   // shots
@@ -521,47 +582,77 @@ function start(mode) {
   S = newState(mode);
   if (LOCS.length) { loc = LOCS[(LOCS.indexOf(loc) + 1) % LOCS.length]; drawBg(); }
   $('menu').classList.remove('on'); $('over').classList.remove('on'); $('pauseO').classList.remove('on');
-  $('solo').classList.toggle('on', mode === 'solo'); $('duo').classList.toggle('on', mode === 'duo');
+  $('solo').classList.toggle('on', mode === 'solo'); $('duo').classList.toggle('on', mode === 'duo'); $('app').classList.toggle('duoOn', mode === 'duo');
   for (const id of ['sWave', 'sScore', 'vLives']) $(id).style.display = mode === 'solo' ? '' : 'none';
   $('rot').classList.toggle('need', mode === 'duo');
-  if (mode === 'solo') { buildSolo(); nextQ(S.P); showSoloQ(); banner('Jawab soalan untuk dapat tenaga!<small>Kemudian tanam di kebun. Perosak datang dalam 20 saat.</small>', 4); }
-  else { S.P.sel = 'cili'; buildDuo(); nextQ(S.P); nextQ(S.Z, S.P); showDuoQ('P'); showDuoQ('Z'); banner('Mula!<small>Kebun bertahan 3 minit untuk menang.</small>', 2.5); }
+  if (mode === 'solo') { buildSolo(); nextQ(S.P); showSoloQ(); banner(`Tahan ${LEN().waves} gelombang untuk menang!<small>Jawab soalan untuk dapat tenaga, kemudian tanam. Perosak datang dalam 20 saat.</small>`, 4); }
+  else { S.P.sel = 'cili'; buildDuo(); nextQ(S.P); nextQ(S.Z, S.P); showDuoQ('P'); showDuoQ('Z'); banner(`Mula!<small>Kebun bertahan ${S.total / 60} minit untuk menang. Perosak perlu masuk 3 kali.</small>`, 2.8); }
   requestAnimationFrame(fit); syncHud(); syncCards(); beep(0, .01);
 }
 function togglePause() { if (!S || S.over) return; S.paused = !S.paused; $('pauseO').classList.toggle('on', S.paused); }
 function endGame(winner) {
-  S.over = true; const box = $('overBox');
+  S.over = true; const box = $('overBox'), lenName = LEN().name;
   if (S.mode === 'duo') {
     const P = S.P, Z = S.Z, pct = s => s.all ? Math.round(s.ok / s.all * 100) : 0;
+    if (winner === 'P') S.P2.pts += 200 + 50 * S.lives; else S.Z2.pts += 200;
+    const sp = S.P2.pts, sz = S.Z2.pts;
     box.innerHTML = `<h2>${winner === 'P' ? 'Pasukan Kebun menang!' : 'Pasukan Perosak menang!'}</h2>
-      <p>${winner === 'P' ? 'Kebun bertahan sehingga masa tamat.' : 'Perosak berjaya masuk ke kebun 3 kali.'}</p>
-      <div class="big"><div><small>Kebun betul</small><b>${P.ok}/${P.all}</b><small>${pct(P)}%</small></div><div><small>Perosak betul</small><b>${Z.ok}/${Z.all}</b><small>${pct(Z)}%</small></div></div>
-      <div class="row"><button class="btn" id="again">Main lagi</button><button class="btn alt" id="toMenu">Menu utama</button></div>`;
+      <p>${winner === 'P' ? `Kebun bertahan ${S.total / 60} minit.` : 'Perosak berjaya masuk ke kebun 3 kali.'} Permainan ${lenName.toLowerCase()}.</p>
+      <div class="big"><div><small>Skor Kebun</small><b>${sp}</b><small>Betul ${P.ok}/${P.all} (${pct(P)}%)</small></div><div><small>Skor Perosak</small><b>${sz}</b><small>Betul ${Z.ok}/${Z.all} (${pct(Z)}%)</small></div></div>
+      <form class="form" id="lbForm"><input id="fP" maxlength="24" placeholder="Nama pemain Kebun"><input id="fZ" maxlength="24" placeholder="Nama pemain Perosak"><input id="fSekolah" maxlength="40" placeholder="Sekolah" value="${esc(saved.sekolah)}"><button class="btn">Simpan skor</button></form>
+      <div id="lbHere"></div>
+      <div class="row"><button class="btn alt" id="again">Main lagi</button><button class="btn alt" id="toMenu">Menu utama</button></div>`;
+    $('lbForm').addEventListener('submit', ev => { ev.preventDefault();
+      const sek = $('fSekolah').value.trim(), d = new Date().toLocaleDateString('ms-MY'), lb = store.get(LB2_KEY, []);
+      saved.sekolah = sek;
+      const row = (nama, pasukan, skor, s, menang) => ({ nama: nama || pasukan, pasukan, skor, menang, betul: s.ok, soalan: s.all, sekolah: sek, panjang: len, subjek: bank().name, tarikh: d });
+      lb.push(row($('fP').value.trim(), 'Kebun', sp, P, winner === 'P'), row($('fZ').value.trim(), 'Perosak', sz, Z, winner !== 'P'));
+      lb.sort((a, b) => b.skor - a.skor); store.set(LB2_KEY, lb.slice(0, 50)); _set('wiraKebun.pemain', saved);
+      $('lbForm').remove(); $('lbHere').innerHTML = lbTable2(len); });
   } else {
-    const acc = S.stats.all ? Math.round(S.stats.ok / S.stats.all * 100) : 0;
-    box.innerHTML = `<h2>Kebun telah ditawan!</h2>
-      <div class="big"><div><small>Skor</small><b>${S.score}</b></div><div><small>Gelombang</small><b>${S.wave}</b></div><div><small>Jawapan betul</small><b>${S.stats.ok}/${S.stats.all}</b><small>${acc}%</small></div></div>
+    const won = winner === 'win', acc = S.stats.all ? Math.round(S.stats.ok / S.stats.all * 100) : 0;
+    let bonus = 0, stars = 0;
+    if (won) { stars = S.lives >= 3 ? 3 : S.lives === 2 ? 2 : 1; bonus = 100 * S.lives + 2 * acc; S.score += bonus; }
+    const star = n => '<span class="stars">' + '★'.repeat(n) + '<i>' + '★'.repeat(3 - n) + '</i></span>';
+    box.innerHTML = `<h2>${won ? 'Tahniah! Kebun selamat!' : 'Kebun telah ditawan!'}</h2>
+      ${won ? star(stars) + `<p>Kamu tahan ${S.wave} gelombang (permainan ${lenName.toLowerCase()}). Bonus nyawa dan ketepatan: +${bonus}</p>` : `<p>Perosak masuk 3 kali pada gelombang ${S.wave} / ${LEN().waves}. Cuba lagi!</p>`}
+      <div class="big"><div><small>Skor</small><b>${S.score}</b></div><div><small>Gelombang</small><b>${S.wave}/${LEN().waves}</b></div><div><small>Jawapan betul</small><b>${S.stats.ok}/${S.stats.all}</b><small>${acc}%</small></div></div>
       <form class="form" id="lbForm"><input id="fNama" maxlength="24" placeholder="Nama" required value="${esc(saved.nama)}"><input id="fKelas" maxlength="16" placeholder="Kelas (cth 4 Bestari)" value="${esc(saved.kelas)}"><input id="fSekolah" maxlength="40" placeholder="Sekolah" value="${esc(saved.sekolah)}"><button class="btn">Simpan skor</button></form>
       <div id="lbHere"></div>
       <div class="row"><button class="btn alt" id="again">Main lagi</button><button class="btn alt" id="toMenu">Menu utama</button></div>`;
     $('lbForm').addEventListener('submit', ev => { ev.preventDefault();
       saved = { nama: $('fNama').value.trim(), kelas: $('fKelas').value.trim(), sekolah: $('fSekolah').value.trim() };
-      const lb = store.get(LB_KEY, []); lb.push({ ...saved, skor: S.score, gelombang: S.wave, betul: S.stats.ok, soalan: S.stats.all, subjek: bank().name, topik: topic, tarikh: new Date().toLocaleDateString('ms-MY') });
-      lb.sort((a, b) => b.skor - a.skor); store.set(LB_KEY, lb.slice(0, 50)); $('lbForm').remove(); $('lbHere').innerHTML = lbTable(); });
+      const lb = store.get(LB_KEY, []); lb.push({ ...saved, skor: S.score, gelombang: S.wave, menang: won, bintang: stars, panjang: len, betul: S.stats.ok, soalan: S.stats.all, subjek: bank().name, topik: topic, tarikh: new Date().toLocaleDateString('ms-MY') });
+      lb.sort((a, b) => b.skor - a.skor); store.set(LB_KEY, lb.slice(0, 100)); $('lbForm').remove(); $('lbHere').innerHTML = lbTable(len); });
   }
   $('over').classList.add('on');
   $('again').addEventListener('click', () => start(S.mode));
   $('toMenu').addEventListener('click', toMenu);
 }
-function lbTable() {
-  const lb = store.get(LB_KEY, []);
-  if (!lb.length) return '<p class="note">Belum ada skor. Main Mod Cabaran untuk masuk papan markah.</p>';
+const lenOf = x => x.panjang || 'sederhana';
+function lbTable(l = len) {
+  const lb = store.get(LB_KEY, []).filter(x => lenOf(x) === l);
+  if (!lb.length) return `<p class="note">Belum ada skor untuk permainan ${LENS[l].name.toLowerCase()}. Main Mod Cabaran untuk masuk papan markah.</p>`;
   return `<table><thead><tr><th>#</th><th>Nama</th><th>Kelas</th><th>Skor</th><th>Gel.</th><th>Betul</th></tr></thead><tbody>${
-    lb.slice(0, 10).map((x, i) => `<tr><td>${i + 1}</td><td>${esc(x.nama)}<br><small>${esc([x.sekolah, x.subjek].filter(Boolean).join(' · '))}</small></td><td>${esc(x.kelas)}</td><td><b>${+x.skor || 0}</b></td><td>${+x.gelombang || 0}</td><td>${+x.betul || 0}/${+x.soalan || 0}</td></tr>`).join('')}</tbody></table>`;
+    lb.slice(0, 10).map((x, i) => `<tr><td>${i + 1}</td><td>${esc(x.nama)}${x.bintang ? ' <span class="stars sm">' + '★'.repeat(+x.bintang || 0) + '</span>' : ''}<br><small>${esc([x.sekolah, x.subjek].filter(Boolean).join(' · '))}</small></td><td>${esc(x.kelas)}</td><td><b>${+x.skor || 0}</b></td><td>${+x.gelombang || 0}</td><td>${+x.betul || 0}/${+x.soalan || 0}</td></tr>`).join('')}</tbody></table>`;
+}
+function lbTable2(l = len) {
+  const lb = store.get(LB2_KEY, []).filter(x => lenOf(x) === l);
+  if (!lb.length) return `<p class="note">Belum ada skor Mod Berdua untuk permainan ${LENS[l].name.toLowerCase()}.</p>`;
+  return `<table><thead><tr><th>#</th><th>Nama</th><th>Pasukan</th><th>Skor</th><th>Betul</th></tr></thead><tbody>${
+    lb.slice(0, 10).map((x, i) => `<tr><td>${i + 1}</td><td>${esc(x.nama)}${x.menang ? ' 🏆' : ''}<br><small>${esc([x.sekolah, x.subjek].filter(Boolean).join(' · '))}</small></td><td>${esc(x.pasukan)}</td><td><b>${+x.skor || 0}</b></td><td>${+x.betul || 0}/${+x.soalan || 0}</td></tr>`).join('')}</tbody></table>`;
+}
+let lbView = 'solo';
+function lbBoth() {
+  return `<div class="lbtabs"><button data-v="solo" class="${lbView === 'solo' ? 'sel' : ''}">Mod Cabaran</button><button data-v="duo" class="${lbView === 'duo' ? 'sel' : ''}">Mod Berdua</button><span>Permainan ${LEN().name.toLowerCase()}</span></div>${lbView === 'solo' ? lbTable() : lbTable2()}`;
+}
+function renderLb() {
+  $('lbTable').innerHTML = lbBoth();
+  $('lbTable').querySelectorAll('.lbtabs button').forEach(b => b.addEventListener('click', () => { lbView = b.dataset.v; renderLb(); }));
 }
 function toMenu() {
-  S = null; $('over').classList.remove('on'); $('pauseO').classList.remove('on'); $('menu').classList.add('on'); $('rot').classList.remove('need');
-  $('lbTable').innerHTML = lbTable();
+  S = null; $('app').classList.remove('duoOn'); $('over').classList.remove('on'); $('pauseO').classList.remove('on'); $('menu').classList.add('on'); $('rot').classList.remove('need');
+  renderLb();
 }
 const PICK_KEY = 'wiraKebun.pilihan';
 function countText(b, p) { return b.input === 'text' ? new Set(p.filter(q => q.input !== 'choice').map(q => q.answer)).size + ' perkataan' : p.length + ' soalan'; }
@@ -572,7 +663,13 @@ function buildMenu() {
     : `${b.title} · ${topic === 'Semua' ? 'semua topik' : topic} · ${countText(b, pool())}`;
   const pos = [['cili', 4, 30], ['durian', 14, 52], ['serai', 22, 22], ['kelapa', 2, 60], ['siput', 76, 54], ['belalang', 86, 26], ['kumbang', 70, 22], ['tikus', 88, 60]];
   if (!$('poster').querySelector('img')) $('poster').insertAdjacentHTML('beforeend', pos.map(([k, x, y]) => `<img alt="" src="${IMG[k].src}" style="left:${x}%;top:${y}%">`).join(''));
-  $('lbTable').innerHTML = lbTable();
+  renderLb();
+  $('lenOpt').querySelectorAll('button').forEach(el => el.classList.toggle('sel', el.dataset.l === len));
+  const txt = b.input === 'text';
+  $('duoOpt').style.display = txt ? '' : 'none';
+  $('duoOpt').querySelectorAll('button').forEach(el => el.classList.toggle('sel', (el.dataset.m === '1') === duoMix));
+  $('mDuoTxt').textContent = txt && duoMix ? '2 pemain, satu skrin. Kiri jaga kebun, kanan hantar perosak. Eja dengan papan kekunci sendiri atau pilih A B C D.'
+    : '2 pemain, satu skrin. Kiri jaga kebun, kanan hantar perosak. Pilih jawapan A B C D.';
 }
 function choose(id, t) {
   subj = id; topic = t || 'Semua'; store.set(PICK_KEY, { subj, topic }); buildMenu();
@@ -650,6 +747,8 @@ function startWhenReady(mode) {
 }
 $('mSolo').addEventListener('click', () => startWhenReady('solo'));
 $('mDuo').addEventListener('click', () => startWhenReady('duo'));
+$('lenOpt').querySelectorAll('button').forEach(el => el.addEventListener('click', () => { len = el.dataset.l; store.set(LEN_KEY, len); buildMenu(); }));
+$('duoOpt').querySelectorAll('button').forEach(el => el.addEventListener('click', () => { duoMix = el.dataset.m === '1'; store.set(DUO_KEY, duoMix); buildMenu(); }));
 $('bPause').addEventListener('click', togglePause); $('bPause2').addEventListener('click', togglePause);
 $('bResume').addEventListener('click', togglePause); $('bQuit').addEventListener('click', toMenu);
 $('bSound').addEventListener('click', () => { sound = !sound; $('bSound').textContent = 'Bunyi: ' + (sound ? 'ya' : 'tidak'); });
@@ -658,7 +757,7 @@ document.addEventListener('visibilitychange', () => { if (document.hidden && S &
 window.__wkDebug = () => ({ S, draw, update, drawBg });
 function boot(d) {
   d = d || {}; saved = Object.assign(saved, store.get('wiraKebun.pemain', {}), d.saved || {});
-  const pk = store.get(PICK_KEY, {});
+  const pk = store.get(PICK_KEY, {}); duoMix = store.get(DUO_KEY, true) !== false; const l0 = store.get(LEN_KEY, 'sederhana'); if (LENS[l0]) len = l0;
   if (pk.subj && BANKS[pk.subj]) { subj = pk.subj; if (pk.topic) topic = pk.topic; }
   if (d.subj && BANKS[d.subj]) subj = d.subj;
   if (d.topic) topic = d.topic;
@@ -669,5 +768,5 @@ function boot(d) {
 const _set = store.set; store.set = (k, v) => { _set(k, v); if (k === LB_KEY) _set('wiraKebun.pemain', saved); };
 window.claude?.hot?.ready ? window.claude.hot.ready(boot) : boot(window.claude?.hot?.data ?? {});
 if (document.fonts) document.fonts.ready.then(() => drawBg());
-window.__WK = { get S() { return S; }, start, update, draw, endGame };
+window.__WK = { get S() { return S; }, start, update, draw, endGame, showQ: s => showDuoQ(s) };
 }
