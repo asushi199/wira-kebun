@@ -238,7 +238,7 @@ img{object-fit:contain}
 .mcard .art{position:relative;height:clamp(100px,24vh,210px);background:radial-gradient(ellipse 70% 90% at 50% 100%,#fff6 0,#0000 70%),linear-gradient(#8ed65a,#3f9a33);border-bottom:5px solid #3b2410}
 .mcard.v .art{background:radial-gradient(ellipse 70% 90% at 50% 100%,#fff5 0,#0000 70%),linear-gradient(90deg,#4fb337 0 50%,#7b58c8 50%)}
 .mcard .art img{position:absolute;bottom:6%;height:78%;filter:drop-shadow(0 6px 4px #0005)}
-.mcard .a1{left:10%}.mcard .a2{left:36%;height:86%!important}.mcard .a3{right:8%;height:58%!important}
+.mcard .a1{left:8%}.mcard .a2{left:33%;height:86%!important}.mcard .a3{right:16%;height:58%!important}
 .mcard.v .a1{left:12%;height:86%!important}.mcard.v .a3{right:10%;height:66%!important}
 .mcard .vs{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%) rotate(-8deg);font:400 clamp(34px,6vh,56px)/1 "Lilita One",sans-serif;color:#ffd23a;text-shadow:0 4px 0 #3a1d08,3px 0 0 #3a1d08,-3px 0 0 #3a1d08,0 -3px 0 #3a1d08}
 .mcard .lbl{display:grid;padding:10px 110px 12px 16px;line-height:1.15}
@@ -297,6 +297,29 @@ img{object-fit:contain}
   .steps{grid-template-columns:1fr}
   .steps li{grid-template-columns:56px 1fr;justify-items:start;text-align:start;column-gap:8px}.steps img{grid-row:span 2;width:52px;height:52px}
   .steps li::before{display:none}
+}
+
+/* roomier mode cards (Dec 21) */
+.mcard .lbl{display:grid;gap:6px;padding:14px 16px 16px}
+.mcard .lbl b{letter-spacing:.3px}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tags i{font-style:normal;font-size:clamp(12px,1.8vh,14px);font-weight:700;line-height:1;color:#2c5a20;background:#e3f4d2;border:2px solid #b9dd9c;border-radius:999px;padding:5px 10px 4px}
+.mcard.v .tags i{color:#4a3290;background:#ece6fb;border-color:#c9bbef}
+.mcard .go{top:calc(clamp(100px,24vh,210px) - 26px);bottom:auto;right:16px;z-index:2}
+.seg button{gap:1px;padding:7px 6px}
+.seg button span{font-size:13px;line-height:1.25}
+.topic .tt{gap:2px}
+.topic .tt span{display:grid;line-height:1.3}
+@media (max-height:500px){.mcard .go{top:calc(24vh - 22px)}.mcard .lbl{padding:8px 12px 10px;gap:4px}.tags i{padding:3px 8px 2px;font-size:12px}.seg button span+span{display:none}}
+@media (orientation:portrait) and (max-width:820px){
+  #scrMode{gap:14px;padding:16px 14px 24px}
+  .mcard .art{height:min(17vh,150px)}
+  .mcard .go{top:calc(min(17vh,150px) - 24px);font-size:20px;padding:6px 16px 8px}
+  .mcard .lbl b{font-size:28px}
+  .mcard:not(.v) .a1{left:3%;height:70%}.mcard:not(.v) .a2{left:31%;height:80%!important}.mcard:not(.v) .a3{right:22%;height:52%!important}
+  .seg{gap:8px;padding:10px 10px 12px}
+  .seg button b{font-size:16px}
+  .seg button span{font-size:12px}
 }
 </style>
 </head>
@@ -372,10 +395,10 @@ img{object-fit:contain}
     <header class="shead"><button class="back" id="bBack" aria-label="Kembali">‹</button><h2 id="modeTitle">Pilih Mod</h2><span></span></header>
     <button class="topic" id="pickBtn"><i><svg viewBox="0 0 24 24"><path d="M12 6C9 4 6 4 3 5v14c3-1 6-1 9 1 3-2 6-2 9-1V5c-3-1-6-1-9 1zM12 6v14"/></svg></i><span class="tt"><b id="pickMain">…</b><span id="pickSub"></span></span><em>Tukar</em></button>
     <div class="modes">
-      <button class="mcard" id="mSolo"><span class="art"><img data-k="durian" class="a1" alt=""><img data-k="cili" class="a2" alt=""><img data-k="siput" class="a3" alt=""></span><span class="lbl"><b>Mod Cabaran</b><span>1 pemain · eja perkataan · kumpul bintang</span></span><i class="go">Mula</i></button>
-      <button class="mcard v" id="mDuo"><span class="art"><img data-k="cili" class="a1" alt=""><span class="vs">VS</span><img data-k="tikus" class="a3 flip" alt=""></span><span class="lbl"><b>Mod Berdua</b><span id="mDuoTxt">2 pemain · satu skrin · Kebun lawan Perosak</span></span><i class="go">Mula</i></button>
+      <button class="mcard" id="mSolo"><span class="art"><img data-k="durian" class="a1" alt=""><img data-k="cili" class="a2" alt=""><img data-k="siput" class="a3" alt=""></span><span class="lbl"><b>Mod Cabaran</b><span class="tags"><i>1 pemain</i><i>Eja perkataan</i><i>Kumpul bintang</i></span></span><i class="go">Mula</i></button>
+      <button class="mcard v" id="mDuo"><span class="art"><img data-k="cili" class="a1" alt=""><span class="vs">VS</span><img data-k="tikus" class="a3 flip" alt=""></span><span class="lbl"><b>Mod Berdua</b><span class="tags" id="mDuoTxt"><i>2 pemain</i><i>Satu skrin</i><i>Eja + pilih</i></span></span><i class="go">Mula</i></button>
     </div>
-    <div class="seg" id="lenOpt" role="group" aria-label="Panjang permainan"><small>Panjang permainan</small><button data-l="pendek"><b>Pendek</b><span>3 gelombang · 2 minit</span></button><button data-l="sederhana"><b>Sederhana</b><span>5 gelombang · 3 minit</span></button><button data-l="panjang"><b>Panjang</b><span>8 gelombang · 5 minit</span></button></div>
+    <div class="seg" id="lenOpt" role="group" aria-label="Panjang permainan"><small>Panjang permainan</small><button data-l="pendek"><b>Pendek</b><span>3 gelombang</span><span>2 minit (berdua)</span></button><button data-l="sederhana"><b>Sederhana</b><span>5 gelombang</span><span>3 minit (berdua)</span></button><button data-l="panjang"><b>Panjang</b><span>8 gelombang</span><span>5 minit (berdua)</span></button></div>
   </section>
 
   <div class="pnl" id="pnlHow" role="dialog" aria-modal="true" aria-labelledby="pnlHowT"><div class="board">

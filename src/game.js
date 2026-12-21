@@ -726,8 +726,8 @@ function countText(b, p) { return b.input === 'text' ? new Set(p.filter(q => q.i
 function buildMenu() {
   const b = bank();
   $('pickMain').textContent = `${b.subject} · Tahun ${b.year}`;
-  $('pickSub').textContent = !b.items ? b.title + ' · memuatkan…'
-    : `${b.title} · ${topic === 'Semua' ? 'semua topik' : topic} · ${countText(b, pool())}`;
+  $('pickSub').innerHTML = !b.items ? `<span>${esc(b.title)}</span><span>memuatkan…</span>`
+    : `<span>${esc(b.title)}</span><span>${esc(topic === 'Semua' ? 'Semua topik' : topic)} · ${esc(countText(b, pool()))}</span>`;
   buildScene();
   $('sndOpt').querySelectorAll('button').forEach(el => el.classList.toggle('sel', (el.dataset.v === '1') === sound));
   renderLb();
@@ -735,7 +735,7 @@ function buildMenu() {
   const txt = b.input === 'text';
   $('duoOpt').style.display = txt ? '' : 'none';
   $('duoOpt').querySelectorAll('button').forEach(el => el.classList.toggle('sel', (el.dataset.m === '1') === duoMix));
-  $('mDuoTxt').textContent = '2 pemain · satu skrin · ' + (txt && duoMix ? 'eja dan pilih jawapan' : 'pilih jawapan A B C D');
+  $('mDuoTxt').innerHTML = '<i>2 pemain</i><i>Satu skrin</i><i>' + (txt && duoMix ? 'Eja + pilih' : 'Pilih A B C D') + '</i>';
 }
 function choose(id, t) {
   subj = id; topic = t || 'Semua'; store.set(PICK_KEY, { subj, topic }); buildMenu();
