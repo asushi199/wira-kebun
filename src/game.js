@@ -56,6 +56,7 @@ const TIPS = {
   raja: 'Tikus Raja datang!<small>Sangat kuat dan memanggil tikus lain. Gabungkan semua tanaman!</small>',
 };
 const CAP = 200, WRONG = 20, STEP_COST = 25;
+const COUNTER = { siput: 'serai', belalang: 'cili', tikus: 'durian', kumbang: 'kelapa' }; // what each pest is weak to (bubble over its head)
 const ROWS = 5, COLS = 9, CW = 100, OX = 90, OY = 92, W = 1060, H = 600, PCOLS = 6;
 const LB_KEY = 'wiraKebun.papan.v2', LB2_KEY = 'wiraKebun.papanBerdua.v2', LEN_KEY = 'wiraKebun.panjang';
 // game length, chosen in the menu: correct answers needed (solo: then beat Tikus Raja; duo: first side there)
@@ -210,10 +211,13 @@ function esc(s) { return String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<'
 function cardHTML(k, def, key) {
   return `<button class="card" data-k="${k}"><kbd>${key || ''}</kbd><img alt="" src="${IMG[k].src}"><b>${def.name}</b><span><img alt="" src="${IMG.tenaga.src}">${def.cost}</span><i class="cd"></i></button>`;
 }
+function toolHTML(key) {
+  return `<button class="card tool" data-k="cabut" title="Cabut pokok: dapat balik tenaga (penuh jika baru ditanam)"><kbd>${key || ''}</kbd><img alt="" src="${artSrc('item_trowel') || IMG.tenaga.src}"><b>Cabut</b></button>`;
+}
 function buildSolo() {
   const txt = bank().input === 'text';
-  $('soloCards').innerHTML = PK.map((k, i) => cardHTML(k, PLANTS[k], txt ? String(i + 1) : PLANTS[k].key)).join('');
-  $('soloCards').querySelectorAll('.card').forEach(b => b.addEventListener('pointerdown', e => { e.preventDefault(); S.P.sel = b.dataset.k; SFX.pop(); syncCards(); }));
+  $('soloCards').innerHTML = PK.map((k, i) => cardHTML(k, PLANTS[k], txt ? String(i + 1) : PLANTS[k].key)).join('') + toolHTML(txt ? '5' : 'T');
+  $('soloCards').querySelectorAll('.card').forEach(b => b.addEventListener('pointerdown', e => { e.preventDefault(); pick(S.P, b.dataset.k); SFX.pop(); syncCards(); }));
   const keys = txt ? [...'qwertyuiopasdfghjkl', 'del', ...'zxcvbnm', 'ok'] : ['7', '8', '9', 'del', '4', '5', '6', 'ok', '1', '2', '3', '0'];
   $('pad').className = txt ? 'pad abc' : 'pad';
   $('pad').innerHTML = keys.map(k =>
@@ -255,19 +259,19 @@ function submitSolo() {
 function sideHTML(side) {
   const isP = side === 'P', defs = isP ? PLANTS : PESTS, keys = isP ? ['A', 'S', 'D', 'F'] : ['J', 'K', 'L', ';'];
   return `<div class="sideh"><span>${isP ? 'Pasukan Kebun' : 'Pasukan Perosak'} <em class="gl" id="g${side}"></em></span><span class="en"><img alt="" src="${IMG.tenaga.src}"><b id="en${side}">0</b></span></div>
-  <div class="cards">${(isP ? PK : ZK).map(k => cardHTML(k, defs[k], '')).join('')}</div>
+  <div class="cards">${(isP ? PK : ZK).map(k => cardHTML(k, defs[k], '')).join('')}${isP ? toolHTML('R') : ''}</div>
   <div class="mcq" id="m${side}"><div class="qtext" id="q${side}"></div><div class="dans" id="a${side}"></div>
   <div class="ansbox"><div class="opts" id="o${side}">${keys.map((k, i) => `<button data-i="${i}"><kbd>${k}</kbd><span></span></button>`).join('')}</div>
   <div class="kb" id="k${side}">${KB.map(k => `<button data-k="${k}" class="${k === 'ok' ? 'ok' : k === 'del' ? 'del' : ''}">${k === 'ok' ? 'Hantar' : k === 'del' ? '⌫' : k}</button>`).join('')}</div></div>
   <div class="fb" id="fb${side}"></div></div>
-  <div class="keys">${isP ? 'Papan kekunci: jawab A S D F · lorong W/X · tukar Q · tanam E' : 'Papan kekunci: jawab J K L ; · lorong O/. · tukar P · hantar I'}</div>`;
+  <div class="keys">${isP ? 'Papan kekunci: jawab A S D F · lorong W/X · tukar Q · cabut R · tanam E' : 'Papan kekunci: jawab J K L ; · lorong O/. · tukar P · hantar I'}</div>`;
 }
 const KB = [...'qwertyuiop', ...'asdfghjkl', 'del', ...'zxcvbnm', 'ok'];
 function buildDuo() {
   $('duo').classList.toggle('mix', duoTyping());
   for (const s of ['P', 'Z']) {
     const el = $(s === 'P' ? 'sideP' : 'sideZ'); el.innerHTML = sideHTML(s);
-    el.querySelectorAll('.card').forEach(b => b.addEventListener('pointerdown', e => { e.preventDefault(); S[s].sel = b.dataset.k; SFX.pop(); syncCards(); }));
+    el.querySelectorAll('.card').forEach(b => b.addEventListener('pointerdown', e => { e.preventDefault(); pick(S[s], b.dataset.k); SFX.pop(); syncCards(); }));
     el.querySelectorAll('.opts button').forEach(b => b.addEventListener('pointerdown', e => { e.preventDefault(); answerDuo(s, +b.dataset.i); }));
     el.querySelectorAll('.kb button').forEach(b => b.addEventListener('pointerdown', e => { e.preventDefault(); duoKey(s, b.dataset.k); }));
   }
@@ -334,6 +338,7 @@ function answerDuo(s, i) {
 function syncCards() {
   if (!S) return;
   const doSide = (root, side, defs) => root.querySelectorAll('.card').forEach(b => {
+    if (b.dataset.k === 'cabut') { b.classList.toggle('sel', side.sel === 'cabut'); return; }
     const k = b.dataset.k, cost = defs === PLANTS ? plantCost(k) : defs[k].cost, sp = b.querySelector('span');
     if (sp && sp.lastChild && sp.lastChild.nodeValue !== String(cost)) sp.lastChild.nodeValue = String(cost);
     b.classList.toggle('sel', side.sel === k); b.classList.toggle('no', side.e < cost);
@@ -353,20 +358,32 @@ function banner(html, secs = 2.2) { $('banner').innerHTML = html; $('banner').cl
 // ---------- actions ----------
 function plantCost(k) { let n = 0; if (S) for (const row of S.plants) for (const p of row) if (p && p.k === k) n++; return PLANTS[k].cost + STEP_COST * Math.max(0, n - 2); } // first 3 of a kind at base price
 function canPlant(r, c) { return r >= 0 && r < ROWS && c >= 0 && c < (S.mode === 'duo' ? PCOLS : COLS) && !S.plants[r][c]; }
+// selecting the trowel remembers the plant, so after one uproot the plant card comes back
+function pick(side, k) { if (k === 'cabut' && side.sel === 'cabut') k = side.lastSel || 'cili'; if (k !== 'cabut' && PLANTS[k]) side.lastSel = k; side.sel = k; }
+function lastPlant(r) { for (let c = PCOLS - 1; c >= 0; c--) if (S.plants[r][c]) return c; return -1; }
+function uproot(r, c) {
+  const P = S.P, p = r >= 0 && c >= 0 && S.plants[r] && S.plants[r][c];
+  if (!p) { flashMsg(S.mode === 'solo' ? 'Pilih pokok yang hendak dicabut.' : ''); return false; }
+  const paid = p.paid ?? PLANTS[p.k].cost, back = S.t - p.born < 5 ? paid : Math.round(paid / 2), got = addE(P, back);
+  S.plants[r][c] = null; const x = OX + c * CW + CW / 2, y = OY + r * CW + CW / 2;
+  puff(x, y + 20, '#8a5a32', 8); burst('item_fx_soil', x, y + 26, 60); floatText(x, y - 20, `+${got}`, '#ffe36a'); SFX.plant();
+  pick(P, P.lastSel || 'cili'); syncCards(); return true;
+}
 function plant(r, c) {
+  if (S.P.sel === 'cabut') return uproot(r, c);
   const P = S.P, d = PLANTS[P.sel], cost = plantCost(P.sel);
   if (!canPlant(r, c)) return false;
   if (P.e < cost) { flashMsg(P === S.P && S.mode === 'solo' ? 'Tenaga tidak cukup. Jawab soalan dulu!' : ''); return false; }
   if (P.cd > 0) return false;
   P.e -= cost; P.cd = 1.2;
-  S.plants[r][c] = { k: P.sel, r, c, hp: d.hp, max: d.hp, cd: .6, born: S.t, hit: 0, fire: 0 };
+  S.plants[r][c] = { k: P.sel, r, c, hp: d.hp, max: d.hp, cd: .6, born: S.t, hit: 0, fire: 0, paid: cost };
   puff(OX + c * CW + CW / 2, OY + r * CW + CW / 2, '#c9f27a', 8); SFX.plant(); syncCards(); return true;
 }
 function firstFree(r) { for (let c = 0; c < PCOLS; c++) if (!S.plants[r][c]) return c; return -1; }
 function spawnPest(k, r, mult = 1) {
   const d = PESTS[k];
   if (S.mode === 'duo') mult *= 1 + .35 * progress();
-  S.pests.push({ k, r, x: OX + COLS * CW + 40, hp: d.hp * mult, max: d.hp * mult, slow: 0, hit: 0, eat: false, ph: Math.random() * 6, kb: 0, ft: 0, sum: 5, mult });
+  S.pests.push({ k, r, x: OX + COLS * CW + 40, hp: d.hp * mult, max: d.hp * mult, slow: 0, hit: 0, eat: false, ph: Math.random() * 6, kb: 0, ft: 0, sum: 5, mult, bub: S.seen[k] ? 0 : 5 });
   if (!S.seen[k]) { S.seen[k] = 1; banner(TIPS[k], d.boss ? 3.4 : 3); }
   else if (d.boss) banner(TIPS[k], 3);
 }
@@ -381,7 +398,8 @@ function flashMsg(m) { if (m) banner(`<small>${m}</small>`, 1.4); }
 function dmg(z, src, amt) {
   const m = (HIT[z.k] || {})[src] ?? 1; z.hp -= amt * m; z.hit = .12;
   if (m < 1 && src === 'seed') burst('item_fx_shell', z.x - 20, OY + z.r * CW + 40, 44);
-  if (m !== 1 && S.t - z.ft > .9) { z.ft = S.t; floatText(z.x, OY + z.r * CW + 10, m < 1 ? 'Tak!' : `x${m}!`, m < 1 ? '#d8d8d8' : '#ffb347'); }
+  if (m < 1) z.bub = 2.5; // weak hit: the pest's bubble shows what it is weak to
+  else if (m > 1 && S.t - z.ft > .9) { z.ft = S.t; floatText(z.x, OY + z.r * CW + 10, `x${m}!`, '#ffb347'); }
 }
 function airborne(z) {
   if (z.leap) return true;
@@ -466,7 +484,7 @@ function update(dt) {
   }
   // pests
   for (const z of S.pests) {
-    const d = PESTS[z.k]; z.ph += dt * 8; if (z.hit > 0) z.hit -= dt; if (z.slow > 0) z.slow -= dt;
+    const d = PESTS[z.k]; z.ph += dt * 8; if (z.bub > 0) z.bub -= dt; if (z.hit > 0) z.hit -= dt; if (z.slow > 0) z.slow -= dt;
     if (z.kb > 0) z.kb -= dt;
     if (z.leap) { // grasshopper vaulting over its first plant
       const L = z.leap; L.t += dt; z.x = L.x0 + (L.x1 - L.x0) * Math.min(1, L.t / L.T); z.eat = false;
@@ -573,8 +591,14 @@ function draw() {
   // cursor
   const P = S.P;
   if (!S.over) {
-    let c = S.mode === 'solo' ? P.col : firstFree(P.lane);
-    if (c >= 0) {
+    const tool = P.sel === 'cabut';
+    let c = S.mode === 'solo' ? P.col : tool ? lastPlant(P.lane) : firstFree(P.lane);
+    if (c >= 0 && tool) {
+      const has = !!S.plants[P.lane][c];
+      ctx.strokeStyle = has ? '#ff6a4d' : 'rgba(255,255,255,.35)'; ctx.lineWidth = 4; ctx.setLineDash([12, 8]);
+      roundRect(ctx, OX + c * CW + 6, OY + P.lane * CW + 10, CW - 12, CW - 18, 14); ctx.stroke(); ctx.setLineDash([]);
+      const ti = AI.item_trowel; if (ok(ti)) { ctx.globalAlpha = has ? .95 : .5; ctx.drawImage(ti, OX + c * CW + 52, OY + P.lane * CW + 8, 44, 44 * ti.naturalHeight / ti.naturalWidth); ctx.globalAlpha = 1; }
+    } else if (c >= 0) {
       const ok = canPlant(P.lane, c) && P.e >= plantCost(P.sel);
       ctx.strokeStyle = ok ? '#fff' : 'rgba(255,255,255,.35)'; ctx.lineWidth = 4; ctx.setLineDash([12, 8]);
       roundRect(ctx, OX + c * CW + 6, OY + P.lane * CW + 10, CW - 12, CW - 18, 14); ctx.stroke(); ctx.setLineDash([]);
@@ -582,6 +606,7 @@ function draw() {
     }
   }
   // rows back-to-front
+  const bubbles = [];
   for (let r = 0; r < ROWS; r++) {
     const by = OY + r * CW + CW - 6;
     for (let c = 0; c < COLS; c++) {
@@ -606,6 +631,7 @@ function draw() {
       if (boss && ak === 'tikus') crown(z.x + 4, by - g.y - 118);
       if (z.slow > 0) { ctx.fillStyle = 'rgba(180,240,220,.8)'; ctx.font = '700 16px "Baloo 2"'; ctx.fillText('~', z.x, top + 2); }
       if (z.hp < z.max || boss) bar(z.x, top, z.hp / z.max, boss ? '#ff3b3b' : '#ff6a4d', boss ? 1.8 : 1);
+      if (z.bub > 0 && COUNTER[z.k]) bubbles.push([z.x, Math.min(z.hp < z.max ? top : 1e9, by - g.y - DRAWH[ak] * sc) - 4, COUNTER[z.k], Math.min(1, z.bub * 2)]);
     }
   }
   for (const s of S.shots) {
@@ -623,6 +649,7 @@ function draw() {
     else { ctx.font = '800 26px "Baloo 2",sans-serif'; ctx.textAlign = 'center'; ctx.lineWidth = 5; ctx.strokeStyle = 'rgba(0,0,0,.45)'; ctx.strokeText(f.s, f.x, f.y); ctx.fillStyle = f.col; ctx.fillText(f.s, f.x, f.y); }
     ctx.globalAlpha = 1;
   }
+  for (const b of bubbles) bubble(...b);
   // solo energy badge on field
   if (S.mode === 'solo') {
     const full = S.P.e >= CAP;
@@ -638,6 +665,20 @@ function draw() {
   ctx.restore();
 }
 function bar(x, y, f, col, k = 1) { const w = 52 * k, h = 7 * (k > 1 ? 1.4 : 1); ctx.fillStyle = 'rgba(0,0,0,.45)'; roundRect(ctx, x - w / 2, y, w, h, 3); ctx.fill(); ctx.fillStyle = col; roundRect(ctx, x - w / 2, y, w * Math.max(0, f), h, 3); ctx.fill(); }
+// speech bubble over a pest: picture and name of the plant it is weak to
+function bubble(x, y, k, a) {
+  const im = AI[k + '_idle'] || IMG[k], w = 104, h = 80, x0 = Math.max(4, Math.min(W - w - 4, x - w / 2)), y0 = Math.max(2, y - h - 10);
+  ctx.save(); ctx.globalAlpha = a;
+  ctx.fillStyle = '#fffdf4'; ctx.strokeStyle = '#6a4224'; ctx.lineWidth = 3;
+  roundRect(ctx, x0, y0, w, h, 14); ctx.fill(); ctx.stroke();
+  const tx = Math.max(x0 + 14, Math.min(x0 + w - 14, x));
+  ctx.beginPath(); ctx.moveTo(tx - 9, y0 + h - 1.5); ctx.lineTo(tx, y0 + h + 10); ctx.lineTo(tx + 9, y0 + h - 1.5); ctx.closePath(); ctx.fill();
+  ctx.beginPath(); ctx.moveTo(tx - 9, y0 + h); ctx.lineTo(tx, y0 + h + 10); ctx.lineTo(tx + 9, y0 + h); ctx.stroke();
+  if (ok(im)) { const ih = 46, iw = Math.min(56, ih * im.naturalWidth / im.naturalHeight); ctx.drawImage(im, x0 + (w - iw) / 2, y0 + 4, iw, ih); }
+  ctx.fillStyle = '#b3261e'; ctx.font = '800 16px "Baloo 2",sans-serif'; ctx.textAlign = 'center';
+  ctx.fillText('Takut ' + PLANTS[k].name + '!', x0 + w / 2, y0 + h - 8);
+  ctx.restore();
+}
 function crown(x, y) {
   ctx.save(); ctx.translate(x, y); ctx.fillStyle = '#ffcc33'; ctx.strokeStyle = '#8a5a00'; ctx.lineWidth = 3;
   ctx.beginPath(); ctx.moveTo(-22, 14); ctx.lineTo(-24, -6); ctx.lineTo(-12, 4); ctx.lineTo(0, -12); ctx.lineTo(12, 4); ctx.lineTo(24, -6); ctx.lineTo(22, 14); ctx.closePath(); ctx.fill(); ctx.stroke();
@@ -690,12 +731,12 @@ addEventListener('keydown', e => {
   if (k === 'Escape') { togglePause(); return; }
   if (S.paused) return;
   if (S.mode === 'solo') {
-    const P = S.P, txt = bank().input === 'text', map = txt ? { 1: 'cili', 2: 'durian', 3: 'serai', 4: 'kelapa' } : { q: 'cili', w: 'durian', e: 'serai', r: 'kelapa' };
+    const P = S.P, txt = bank().input === 'text', map = txt ? { 1: 'cili', 2: 'durian', 3: 'serai', 4: 'kelapa', 5: 'cabut' } : { q: 'cili', w: 'durian', e: 'serai', r: 'kelapa', t: 'cabut' };
     if (e.ctrlKey || e.metaKey || e.altKey) return;
     if (txt ? /^[a-z]$/i.test(k) : /^[0-9]$/.test(k)) padKey(k.toLowerCase());
     else if (k === 'Backspace') padKey('del');
     else if (k === 'Enter') padKey('ok');
-    else if (map[k.toLowerCase()]) { P.sel = map[k.toLowerCase()]; syncCards(); }
+    else if (map[k.toLowerCase()]) { pick(P, map[k.toLowerCase()]); syncCards(); }
     else if (k === 'ArrowUp') P.lane = Math.max(0, P.lane - 1);
     else if (k === 'ArrowDown') P.lane = Math.min(ROWS - 1, P.lane + 1);
     else if (k === 'ArrowLeft') P.col = Math.max(0, P.col - 1);
@@ -709,8 +750,9 @@ addEventListener('keydown', e => {
   else if (aZ >= 0) answerDuo('Z', aZ);
   else if (lk === 'w') S.P.lane = Math.max(0, S.P.lane - 1);
   else if (lk === 'x') S.P.lane = Math.min(ROWS - 1, S.P.lane + 1);
-  else if (lk === 'q') { S.P.sel = PK[(PK.indexOf(S.P.sel) + 1) % PK.length]; syncCards(); }
-  else if (lk === 'e') { const c = firstFree(S.P.lane); if (c >= 0) plant(S.P.lane, c); }
+  else if (lk === 'q') { pick(S.P, PK[(PK.indexOf(S.P.sel === 'cabut' ? S.P.lastSel || 'cili' : S.P.sel) + 1) % PK.length]); syncCards(); }
+  else if (lk === 'r') { pick(S.P, 'cabut'); syncCards(); }
+  else if (lk === 'e') { const c = S.P.sel === 'cabut' ? lastPlant(S.P.lane) : firstFree(S.P.lane); if (c >= 0) plant(S.P.lane, c); }
   else if (lk === 'o') S.Z.lane = Math.max(0, S.Z.lane - 1);
   else if (lk === '.') S.Z.lane = Math.min(ROWS - 1, S.Z.lane + 1);
   else if (lk === 'p') { S.Z.sel = ZK[(ZK.indexOf(S.Z.sel) + 1) % ZK.length]; syncCards(); }
