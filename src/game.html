@@ -98,10 +98,26 @@ button:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
 .mode b{display:block;font-size:24px;line-height:1.1}
 .mode span{font-size:15px;opacity:.95}
 .mode:active{transform:translateY(3px);box-shadow:0 2px 0 var(--deep)}
-.chips{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
-.chips button{border:2px solid #d9c9a3;background:#fff;border-radius:999px;padding:2px 14px;font-weight:700;min-height:38px}
-.chips button.sel{background:var(--sun);border-color:#a45c06}
-.unit{font-size:14px;color:#5a4a2a}
+.pickbtn{width:100%;display:grid;grid-template-columns:1fr auto;align-items:center;gap:2px 12px;text-align:start;background:#fff;border:2px solid #d9c9a3;border-radius:14px;padding:8px 12px}
+.pickbtn small{grid-column:1;font-size:12px;font-weight:700;color:#7a6a4a;text-transform:uppercase;letter-spacing:.04em}
+.pickbtn b{grid-column:1;font-size:19px;line-height:1.15}
+.pickbtn span{grid-column:1;font-size:14px;color:#5a4a2a;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pickbtn em{grid-column:2;grid-row:1/4;font-style:normal;font-weight:800;background:var(--sun);border:2px solid #a45c06;border-radius:999px;padding:4px 16px}
+.pickbtn:hover{border-color:#a45c06}
+#picker{z-index:7;background:#163a1fcc;display:none;place-items:center;padding:12px}
+#picker.on{display:grid}
+.sheet{width:min(720px,100%);max-height:min(86vh,640px);display:grid;grid-template-rows:auto auto 1fr;background:var(--cream);border:4px solid var(--soil);border-radius:20px;overflow:hidden}
+.sheet header{display:flex;align-items:center;gap:8px;padding:10px 12px 4px}
+.sheet header h2{margin:0;font-size:22px;flex:1;text-align:center}
+.sheet header button{font-weight:800;min-height:40px;padding:0 12px;border-radius:10px;background:#ffffff;border:2px solid #d9c9a3}
+.crumbs{padding:0 14px 8px;text-align:center;font-size:14px;color:#7a6a4a;min-height:20px}
+.plist{overflow:auto;padding:4px 12px 14px;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,200px),1fr));gap:8px;align-content:start}
+.plist button{text-align:start;background:#fff;border:2px solid #d9c9a3;border-radius:14px;padding:10px 12px;min-height:56px;display:grid;gap:2px}
+.plist button b{font-size:17px;line-height:1.2}
+.plist button span{font-size:13px;color:#7a6a4a}
+.plist button.sel{background:#fff3c4;border-color:#a45c06}
+.plist button:hover{border-color:#a45c06}
+.plist .note{grid-column:1/-1}
 details{background:#fff;border-radius:12px;padding:6px 12px}
 summary{font-weight:800;cursor:pointer;min-height:32px;display:flex;align-items:center}
 details ul{margin:4px 0;padding-inline-start:20px}
@@ -169,11 +185,7 @@ img{object-fit:contain}
         <button class="mode" id="mSolo"><b>Mod Cabaran</b><span>1 pemain. Eja perkataan, tahan gelombang perosak, masuk papan markah.</span></button>
         <button class="mode v" id="mDuo"><b>Mod Berdua</b><span>2 pemain, satu skrin. Kiri jaga kebun, kanan hantar perosak. Pilih jawapan A B C D.</span></button>
       </div>
-      <div>
-        <div class="chips" id="subjects"></div>
-        <div class="chips" id="topics" style="margin-top:6px"></div>
-        <div class="unit" id="unitLine"></div>
-      </div>
+      <button class="pickbtn" id="pickBtn"><small>Soalan</small><b id="pickMain">…</b><span id="pickSub"></span><em>Tukar</em></button>
       <details id="howto"><summary>Cara main</summary>
         <ul>
           <li>Jawab soalan di bawah. Betul = dapat tenaga. Lebih cepat, lebih banyak tenaga.</li><li>Bahasa Inggeris: Mod Cabaran minta kamu mengeja perkataan. Mod Berdua tanya ejaan yang betul atau maksud perkataan.</li>
@@ -191,6 +203,11 @@ img{object-fit:contain}
   </div>
 </div>
 
+<div class="overlay" id="picker" role="dialog" aria-modal="true" aria-labelledby="pkTitle"><div class="sheet">
+  <header><button id="pkBack">Tutup</button><h2 id="pkTitle">Pilih subjek</h2><button id="pkClose" aria-label="Tutup">✕</button></header>
+  <div class="crumbs" id="pkCrumbs"></div>
+  <div class="plist" id="pkList"></div>
+</div></div>
 <div class="overlay" id="pauseO"><div class="box"><h2>Rehat</h2><p>Permainan dihentikan sekejap.</p><div class="row"><button class="btn" id="bResume">Sambung</button><button class="btn alt" id="bQuit">Menu utama</button></div></div></div>
 <div class="overlay" id="over"><div class="box" id="overBox"></div></div>
 <div id="rot">Pusingkan peranti ke mod landskap untuk bermain berdua.</div>

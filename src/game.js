@@ -1,12 +1,22 @@
 {
 const $ = id => document.getElementById(id);
-const MATH_GROUP = { '1.6.1': 'Tambah', '1.6.2': 'Tolak', '1.6.3': 'Tolak', '1.6.4': 'Darab', '1.6.5': 'Bahagi' };
-const BANKS = {
-  en4: { name: 'Bahasa Inggeris', unit: 'Bahasa Inggeris Tahun 4 · Kosa kata: ejaan dan maksud', items: (window.BANKS || {}).en4 || [], input: 'text', speed: [5, 20], group: q => q.topic },
-  m4: { name: 'Matematik', unit: 'Matematik Tahun 4 · SK 1.6 Operasi asas dalam lingkungan 100 000', items: (window.BANKS || {}).m4 || [], input: 'number', speed: [10, 40], group: q => MATH_GROUP[q.standard] || q.standard },
-};
-let subj = 'en4';
+// question banks: listed in questions/catalog.json; items are embedded (single-file build) or fetched when first chosen
+const BANKS = {};
+for (const c of (window.CATALOG || [])) {
+  const names = c.groupNames || {};
+  BANKS[c.id] = Object.assign({}, c, { name: `${c.subject} T${c.year}`, unit: `${c.subject} Tahun ${c.year} · ${c.title}`,
+    items: (window.BANKS || {})[c.id] || null, group: q => { const v = q[c.groupBy || 'topic']; return names[v] || v; } });
+}
+let subj = Object.keys(BANKS)[0];
 const bank = () => BANKS[subj];
+const loading = {};
+function loadBank(id) {
+  const b = BANKS[id];
+  if (!b) return Promise.reject(new Error('no bank'));
+  if (b.items) return Promise.resolve(b);
+  return loading[id] || (loading[id] = fetch('questions/' + b.file).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(d => { b.items = d; return b; }).catch(e => { delete loading[id]; throw e; }));
+}
 const uri = s => 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(s);
 const IMG = {};
 for (const k in SPRITES) { const i = new Image(); i.src = uri(SPRITES[k]); IMG[k] = i; }
@@ -118,10 +128,10 @@ const store = { get(k, d) { try { const v = localStorage.getItem(k); if (v) retu
   set(k, v) { MEM[k] = v; try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} } };
 let saved = { nama: '', kelas: '', sekolah: '' };
 
-function groups() { return ['Semua', ...new Set(bank().items.map(bank().group))]; }
+function groups(b = bank()) { return ['Semua', ...new Set((b.items || []).map(b.group))]; }
 function pool(solo) {
-  const b = bank(); let p = b.items.filter(q => topic === 'Semua' || b.group(q) === topic);
-  if (!p.length) p = b.items;
+  const b = bank(), all = b.items || []; let p = all.filter(q => topic === 'Semua' || b.group(q) === topic);
+  if (!p.length) p = all;
   return solo ? p.filter(q => q.input !== 'choice') : p;
 }
 function deck(solo) { const d = pool(solo).slice(); for (let i = d.length - 1; i > 0; i--) { const j = Math.random() * (i + 1) | 0; [d[i], d[j]] = [d[j], d[i]]; } return d; }
@@ -553,20 +563,93 @@ function toMenu() {
   S = null; $('over').classList.remove('on'); $('pauseO').classList.remove('on'); $('menu').classList.add('on'); $('rot').classList.remove('need');
   $('lbTable').innerHTML = lbTable();
 }
+const PICK_KEY = 'wiraKebun.pilihan';
+function countText(b, p) { return b.input === 'text' ? new Set(p.filter(q => q.input !== 'choice').map(q => q.answer)).size + ' perkataan' : p.length + ' soalan'; }
 function buildMenu() {
-  $('subjects').innerHTML = Object.entries(BANKS).filter(([, b]) => b.items.length).map(([k, b]) => `<button data-s="${k}" class="${k === subj ? 'sel' : ''}">${b.name}</button>`).join('');
-  $('subjects').querySelectorAll('button').forEach(b => b.addEventListener('click', () => { subj = b.dataset.s; topic = 'Semua'; buildMenu(); }));
-  if (!groups().includes(topic)) topic = 'Semua';
-  $('topics').innerHTML = groups().map(t => `<button data-t="${esc(t)}" class="${t === topic ? 'sel' : ''}">${esc(t)}</button>`).join('');
-  $('topics').querySelectorAll('button').forEach(b => b.addEventListener('click', () => { topic = b.dataset.t; buildMenu(); }));
-  const words = new Set(pool(true).map(q => q.answer)).size;
-  $('unitLine').textContent = `${bank().unit} · ${bank().input === 'text' ? words + ' perkataan' : pool().length + ' soalan'}`;
+  const b = bank();
+  $('pickMain').textContent = `${b.subject} · Tahun ${b.year}`;
+  $('pickSub').textContent = !b.items ? b.title + ' · memuatkan…'
+    : `${b.title} · ${topic === 'Semua' ? 'semua topik' : topic} · ${countText(b, pool())}`;
   const pos = [['cili', 4, 30], ['durian', 14, 52], ['serai', 22, 22], ['kelapa', 2, 60], ['siput', 76, 54], ['belalang', 86, 26], ['kumbang', 70, 22], ['tikus', 88, 60]];
   if (!$('poster').querySelector('img')) $('poster').insertAdjacentHTML('beforeend', pos.map(([k, x, y]) => `<img alt="" src="${IMG[k].src}" style="left:${x}%;top:${y}%">`).join(''));
   $('lbTable').innerHTML = lbTable();
 }
-$('mSolo').addEventListener('click', () => start('solo'));
-$('mDuo').addEventListener('click', () => start('duo'));
+function choose(id, t) {
+  subj = id; topic = t || 'Semua'; store.set(PICK_KEY, { subj, topic }); buildMenu();
+  loadBank(id).then(buildMenu, () => { $('pickSub').textContent = 'Soalan tidak dapat dimuatkan. Semak internet dan cuba lagi.'; });
+}
+// picker: Subjek -> Tahun -> Unit (only if more than one) -> Topik
+const PICK = { step: 'subj', s: null, y: null, id: null };
+const uniq = a => [...new Set(a)];
+function openPicker() { const b = bank(); Object.assign(PICK, { step: 'subj', s: b.subject, y: b.year, id: subj }); $('picker').classList.add('on'); renderPicker(); }
+function closePicker() { $('picker').classList.remove('on'); $('pickBtn').focus(); }
+function pickBack() {
+  const units = Object.values(BANKS).filter(b => b.subject === PICK.s && b.year === PICK.y);
+  const years = uniq(Object.values(BANKS).filter(b => b.subject === PICK.s).map(b => b.year));
+  if (PICK.step === 'topic') PICK.step = units.length > 1 ? 'unit' : years.length > 1 ? 'year' : 'subj';
+  else if (PICK.step === 'unit') PICK.step = years.length > 1 ? 'year' : 'subj';
+  else if (PICK.step === 'year') PICK.step = 'subj';
+  else return closePicker();
+  renderPicker();
+}
+function goYear(s) {
+  PICK.s = s; const years = uniq(Object.values(BANKS).filter(b => b.subject === s).map(b => b.year)).sort((a, b) => a - b);
+  if (years.length === 1) return goUnit(years[0]);
+  PICK.step = 'year'; renderPicker();
+}
+function goUnit(y) {
+  PICK.y = y; const units = Object.values(BANKS).filter(b => b.subject === PICK.s && b.year === y);
+  if (units.length === 1) return goTopic(units[0].id);
+  PICK.step = 'unit'; renderPicker();
+}
+function goTopic(id) { PICK.id = id; PICK.step = 'topic'; renderPicker(); loadBank(id).then(() => PICK.step === 'topic' && PICK.id === id && renderPicker(), () => PICK.step === 'topic' && renderPicker(true)); }
+function renderPicker(failed) {
+  const all = Object.values(BANKS), cur = bank();
+  const item = (attr, label, sub, sel) => `<button ${attr} class="${sel ? 'sel' : ''}"><b>${esc(label)}</b>${sub ? `<span>${esc(sub)}</span>` : ''}</button>`;
+  let title = '', crumbs = [], html = '';
+  if (PICK.step === 'subj') {
+    title = 'Pilih subjek';
+    html = uniq(all.map(b => b.subject)).map(s => { const ys = uniq(all.filter(b => b.subject === s).map(b => b.year)).sort((a, b) => a - b);
+      return item(`data-s="${esc(s)}"`, s, 'Tahun ' + ys.join(', '), s === cur.subject); }).join('');
+  } else if (PICK.step === 'year') {
+    title = 'Pilih tahun'; crumbs = [PICK.s];
+    html = uniq(all.filter(b => b.subject === PICK.s).map(b => b.year)).sort((a, b) => a - b).map(y => {
+      const n = all.filter(b => b.subject === PICK.s && b.year === y).length;
+      return item(`data-y="${y}"`, 'Tahun ' + y, n + ' unit', PICK.s === cur.subject && y === cur.year); }).join('');
+  } else if (PICK.step === 'unit') {
+    title = 'Pilih unit'; crumbs = [PICK.s, 'Tahun ' + PICK.y];
+    html = all.filter(b => b.subject === PICK.s && b.year === PICK.y).map(b => item(`data-u="${b.id}"`, b.title, '', b.id === subj)).join('');
+  } else {
+    const b = BANKS[PICK.id]; title = 'Pilih topik'; crumbs = [b.subject, 'Tahun ' + b.year, b.title];
+    if (!b.items) html = `<p class="note">${failed ? 'Soalan tidak dapat dimuatkan. Semak internet dan cuba lagi.' : 'Memuatkan soalan…'}</p>`;
+    else html = groups(b).map(t => { const p = t === 'Semua' ? b.items : b.items.filter(q => b.group(q) === t);
+      return item(`data-t="${esc(t)}"`, t === 'Semua' ? 'Semua topik' : t, countText(b, p), b.id === subj && t === topic); }).join('');
+  }
+  $('pkTitle').textContent = title;
+  $('pkCrumbs').textContent = crumbs.join(' › ');
+  $('pkBack').textContent = PICK.step === 'subj' ? 'Tutup' : '‹ Kembali';
+  $('pkList').innerHTML = html;
+  $('pkList').scrollTop = 0;
+  $('pkList').querySelectorAll('button').forEach(el => el.addEventListener('click', () => {
+    const d = el.dataset;
+    if (d.s != null) goYear(d.s); else if (d.y != null) goUnit(+d.y); else if (d.u != null) goTopic(d.u);
+    else if (d.t != null) { choose(PICK.id, d.t); closePicker(); }
+  }));
+  ($('pkList').querySelector('button.sel') || $('pkList').querySelector('button') || $('pkBack')).focus({ preventScroll: true });
+}
+$('pickBtn').addEventListener('click', openPicker);
+$('pkBack').addEventListener('click', pickBack);
+$('pkClose').addEventListener('click', closePicker);
+$('picker').addEventListener('click', e => { if (e.target === $('picker')) closePicker(); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape' && $('picker').classList.contains('on')) { e.stopPropagation(); closePicker(); } }, true);
+function startWhenReady(mode) {
+  const b = bank();
+  if (b.items) return start(mode);
+  $('pickSub').textContent = b.title + ' · memuatkan…';
+  loadBank(subj).then(() => { buildMenu(); start(mode); }, () => { $('pickSub').textContent = 'Soalan tidak dapat dimuatkan. Semak internet dan cuba lagi.'; });
+}
+$('mSolo').addEventListener('click', () => startWhenReady('solo'));
+$('mDuo').addEventListener('click', () => startWhenReady('duo'));
 $('bPause').addEventListener('click', togglePause); $('bPause2').addEventListener('click', togglePause);
 $('bResume').addEventListener('click', togglePause); $('bQuit').addEventListener('click', toMenu);
 $('bSound').addEventListener('click', () => { sound = !sound; $('bSound').textContent = 'Bunyi: ' + (sound ? 'ya' : 'tidak'); });
@@ -575,10 +658,13 @@ document.addEventListener('visibilitychange', () => { if (document.hidden && S &
 window.__wkDebug = () => ({ S, draw, update, drawBg });
 function boot(d) {
   d = d || {}; saved = Object.assign(saved, store.get('wiraKebun.pemain', {}), d.saved || {});
+  const pk = store.get(PICK_KEY, {});
+  if (pk.subj && BANKS[pk.subj]) { subj = pk.subj; if (pk.topic) topic = pk.topic; }
   if (d.subj && BANKS[d.subj]) subj = d.subj;
   if (d.topic) topic = d.topic;
   window.claude?.hot?.snapshot?.(() => ({ subj, topic, saved }));
   drawBg(); buildMenu(); fit(); raf = requestAnimationFrame(loop);
+  loadBank(subj).then(() => { if (!groups().includes(topic)) topic = 'Semua'; buildMenu(); }, () => { $('pickSub').textContent = 'Soalan tidak dapat dimuatkan. Semak internet dan cuba lagi.'; });
 }
 const _set = store.set; store.set = (k, v) => { _set(k, v); if (k === LB_KEY) _set('wiraKebun.pemain', saved); };
 window.claude?.hot?.ready ? window.claude.hot.ready(boot) : boot(window.claude?.hot?.data ?? {});

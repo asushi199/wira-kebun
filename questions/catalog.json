@@ -1,0 +1,7 @@
+[
+  {"id": "en4", "subject": "Bahasa Inggeris", "year": 4, "title": "Kosa kata: ejaan dan maksud", "file": "en-y4-vocab.json",
+   "input": "text", "speed": [5, 20], "groupBy": "topic"},
+  {"id": "m4", "subject": "Matematik", "year": 4, "title": "SK 1.6 Operasi asas dalam lingkungan 100 000", "file": "math-y4-1.6.json",
+   "input": "number", "speed": [10, 40], "groupBy": "standard",
+   "groupNames": {"1.6.1": "Tambah", "1.6.2": "Tolak", "1.6.3": "Tolak", "1.6.4": "Darab", "1.6.5": "Bahagi"}}
+]

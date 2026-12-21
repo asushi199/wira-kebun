@@ -7,7 +7,7 @@ Permainan pembelajaran di pelayar (browser) untuk murid sekolah rendah. Pemain m
 
 ## Main
 
-Buka `index.html` dalam pelayar, atau laman GitHub Pages repositori ini. Satu fail sahaja, tiada pelayan diperlukan.
+Buka laman GitHub Pages repositori ini. Untuk main tanpa internet, buka `dist/wira-kebun-satu-fail.html`.
 
 ## Struktur
 
@@ -23,3 +23,13 @@ node tools/build.js
 ```
 
 Arahan ini menghasilkan `index.html` di akar repositori, dengan semua soalan dan gambar dimasukkan ke dalam satu fail.
+
+## Tambah soalan baharu
+
+1. Letak fail soalan (JSON) dalam `questions/`.
+2. Tambah satu baris dalam `questions/catalog.json` (subjek, tahun, tajuk unit, nama fail).
+3. Jalankan `node tools/build.js`.
+
+Menu akan menunjukkan subjek → tahun → unit → topik secara automatik. Soalan dimuatkan hanya apabila unit itu dipilih, jadi laman kekal ringan walaupun subjek bertambah.
+
+`dist/wira-kebun-satu-fail.html` ialah versi satu fail (semua gambar dan soalan di dalamnya) untuk dibuka tanpa internet.
