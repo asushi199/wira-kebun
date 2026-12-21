@@ -652,7 +652,43 @@ function renderLb() {
 }
 function toMenu() {
   S = null; $('app').classList.remove('duoOn'); $('over').classList.remove('on'); $('pauseO').classList.remove('on'); $('menu').classList.add('on'); $('rot').classList.remove('need');
-  renderLb();
+  renderLb(); showScr('title');
+}
+// ---------- title scene ----------
+const artSrc = k => (AI[k] && AI[k].src) || (IMG[k] && IMG[k].src) || '';
+const CAST = [ // key, x %, bottom %, size, z
+  ['kelapa', 5, 7, 1.25, 1], ['serai', 13, 3, 1.2, 2], ['durian', 22, 6, 1, 1], ['cili', 28, 1, 1.05, 3],
+  ['kumbang', 71, 5, .8, 2], ['siput', 79, 1, .72, 3], ['belalang', 87, 8, .8, 1], ['tikus', 94, 2, .78, 2]];
+let sceneBuilt = false;
+function buildScene() {
+  $('menu').querySelectorAll('img[data-k]').forEach(i => { i.src = artSrc(i.dataset.k + (AI[i.dataset.k + '_idle'] ? '_idle' : AI[i.dataset.k + '_walk1'] ? '_walk1' : '')) || artSrc(i.dataset.k); });
+  if (sceneBuilt) return; sceneBuilt = true;
+  const bg = ART.title_bg || ART.bg_kampung; if (bg) document.querySelector('#scene .bgimg').style.backgroundImage = `url("${bg}")`;
+  $('cast').innerHTML = CAST.map(([k, x, y, s, z], i) => {
+    const pl = !!PLANTS[k], a = pl ? [k + '_idle', k + '_fire'] : [k + '_walk1', k + '_walk2'];
+    const imgs = AI[a[0]] ? (pl ? `<img class="idle" alt="" src="${artSrc(a[0])}"><img class="fire" alt="" src="${artSrc(a[1])}">` : `<img alt="" src="${artSrc(a[0])}"><img alt="" src="${artSrc(a[1])}">`) : `<img alt="" src="${artSrc(k)}">`;
+    return `<div class="ch ${pl ? 'p' : 'z'}" data-k="${k}" style="--x:${x}%;--y:${y}%;--s:${s};--z:${z};--ph:${(-i * .37).toFixed(2)}s;--dl:${(.15 + (pl ? 3 - i % 4 : i % 4) * .08).toFixed(2)}s"><div>${imgs}</div></div>`;
+  }).join('');
+  $('motes').innerHTML = Array.from({ length: 14 }, (_, i) => `<i style="left:${(i * 37 + 11) % 100}%;--d:${9 + i % 5 * 2}s;--dl:${-i * 1.3}s;--dx:${(i % 2 ? 1 : -1) * (20 + i * 5)}px"></i>`).join('');
+  setInterval(() => { // chili fires a seed now and then
+    if (!$('menu').classList.contains('on') || !$('scrTitle').classList.contains('on') || matchMedia('(prefers-reduced-motion:reduce)').matches) return;
+    const c = $('cast').querySelector('.ch[data-k="cili"]'); if (!c || !AI.item_seed) return;
+    c.classList.add('firing'); setTimeout(() => c.classList.remove('firing'), 260);
+    const r = c.getBoundingClientRect(), sd = document.createElement('i'); sd.className = 'seed';
+    sd.style.cssText = `left:${r.right - r.width * .25}px;top:${r.top + r.height * .38}px;background-image:url("${AI.item_seed.src}")`;
+    $('cast').appendChild(sd); setTimeout(() => sd.remove(), 1700);
+  }, 3400);
+}
+function showScr(n) {
+  $('scrTitle').classList.toggle('on', n === 'title'); $('scrMode').classList.toggle('on', n === 'mode');
+  $('menu').classList.toggle('dim', n === 'mode');
+  (n === 'mode' ? $('mSolo') : $('bPlay')).focus({ preventScroll: true });
+}
+let pnlFrom = null;
+function openPnl(id) { if (id === 'pnlLb') renderLb(); pnlFrom = document.activeElement; $(id).classList.add('on'); $('menu').classList.add('dim'); $(id).querySelector('.x').focus(); }
+function closePnl() {
+  const o = document.querySelector('.pnl.on'); if (!o) return false;
+  o.classList.remove('on'); $('menu').classList.toggle('dim', $('scrMode').classList.contains('on')); pnlFrom?.focus?.(); return true;
 }
 const PICK_KEY = 'wiraKebun.pilihan';
 function countText(b, p) { return b.input === 'text' ? new Set(p.filter(q => q.input !== 'choice').map(q => q.answer)).size + ' perkataan' : p.length + ' soalan'; }
@@ -661,15 +697,14 @@ function buildMenu() {
   $('pickMain').textContent = `${b.subject} · Tahun ${b.year}`;
   $('pickSub').textContent = !b.items ? b.title + ' · memuatkan…'
     : `${b.title} · ${topic === 'Semua' ? 'semua topik' : topic} · ${countText(b, pool())}`;
-  const pos = [['cili', 4, 30], ['durian', 14, 52], ['serai', 22, 22], ['kelapa', 2, 60], ['siput', 76, 54], ['belalang', 86, 26], ['kumbang', 70, 22], ['tikus', 88, 60]];
-  if (!$('poster').querySelector('img')) $('poster').insertAdjacentHTML('beforeend', pos.map(([k, x, y]) => `<img alt="" src="${IMG[k].src}" style="left:${x}%;top:${y}%">`).join(''));
+  buildScene();
+  $('sndOpt').querySelectorAll('button').forEach(el => el.classList.toggle('sel', (el.dataset.v === '1') === sound));
   renderLb();
   $('lenOpt').querySelectorAll('button').forEach(el => el.classList.toggle('sel', el.dataset.l === len));
   const txt = b.input === 'text';
   $('duoOpt').style.display = txt ? '' : 'none';
   $('duoOpt').querySelectorAll('button').forEach(el => el.classList.toggle('sel', (el.dataset.m === '1') === duoMix));
-  $('mDuoTxt').textContent = txt && duoMix ? '2 pemain, satu skrin. Kiri jaga kebun, kanan hantar perosak. Eja dengan papan kekunci sendiri atau pilih A B C D.'
-    : '2 pemain, satu skrin. Kiri jaga kebun, kanan hantar perosak. Pilih jawapan A B C D.';
+  $('mDuoTxt').textContent = '2 pemain · satu skrin · ' + (txt && duoMix ? 'eja dan pilih jawapan' : 'pilih jawapan A B C D');
 }
 function choose(id, t) {
   subj = id; topic = t || 'Semua'; store.set(PICK_KEY, { subj, topic }); buildMenu();
@@ -746,6 +781,23 @@ function startWhenReady(mode) {
   loadBank(subj).then(() => { buildMenu(); start(mode); }, () => { $('pickSub').textContent = 'Soalan tidak dapat dimuatkan. Semak internet dan cuba lagi.'; });
 }
 $('mSolo').addEventListener('click', () => startWhenReady('solo'));
+$('bPlay').addEventListener('click', () => { beep(0, .01); showScr('mode'); });
+$('bBack').addEventListener('click', () => showScr('title'));
+$('bLb').addEventListener('click', () => openPnl('pnlLb'));
+$('bHow').addEventListener('click', () => openPnl('pnlHow'));
+$('bSet').addEventListener('click', () => openPnl('pnlSet'));
+document.querySelectorAll('.pnl').forEach(p => { p.querySelector('.x').addEventListener('click', closePnl); p.addEventListener('click', e => { if (e.target === p) closePnl(); }); });
+$('sndOpt').querySelectorAll('button').forEach(el => el.addEventListener('click', () => { sound = el.dataset.v === '1'; $('bSound').textContent = 'Bunyi: ' + (sound ? 'ya' : 'tidak'); buildMenu(); }));
+const fsOn = () => !!(document.fullscreenElement || document.webkitFullscreenElement);
+$('bFull').addEventListener('click', () => { const d = document.documentElement;
+  if (fsOn()) (document.exitFullscreen || document.webkitExitFullscreen)?.call(document); else (d.requestFullscreen || d.webkitRequestFullscreen)?.call(d)?.catch?.(() => {}); });
+document.addEventListener('fullscreenchange', () => { $('bFull').textContent = fsOn() ? 'Keluar skrin penuh' : 'Skrin penuh'; });
+document.addEventListener('keydown', e => {
+  if (!$('menu').classList.contains('on') || $('picker').classList.contains('on')) return;
+  if (e.key === 'Escape') { if (!closePnl() && $('scrMode').classList.contains('on')) showScr('title'); return; }
+  if (document.querySelector('.pnl.on')) return;
+  if ($('scrTitle').classList.contains('on') && (e.key === 'Enter' || e.key === ' ') && document.activeElement === document.body) { e.preventDefault(); showScr('mode'); }
+});
 $('mDuo').addEventListener('click', () => startWhenReady('duo'));
 $('lenOpt').querySelectorAll('button').forEach(el => el.addEventListener('click', () => { len = el.dataset.l; store.set(LEN_KEY, len); buildMenu(); }));
 $('duoOpt').querySelectorAll('button').forEach(el => el.addEventListener('click', () => { duoMix = el.dataset.m === '1'; store.set(DUO_KEY, duoMix); buildMenu(); }));

@@ -15,3 +15,6 @@ for k in ['sekolah', 'kampung']:
     x = (w - 1060) // 2; im = im.crop((x, 0, x + 1060, 600))
     im.save(os.path.join(out, f'bg_{k}.webp'), 'WEBP', quality=78, method=6)
 tot = sum(os.path.getsize(f) for f in glob.glob(out + '/*.webp')); print(len(os.listdir(out)), 'files', tot // 1024, 'KB')
+# title screen background (full picture, not cropped to the game field)
+im = Image.open(os.path.join(root, 'art/raw/bg_kampung_alt.png')).convert('RGB')
+im.save(os.path.join(out, 'title_bg.webp'), 'WEBP', quality=82, method=6)
