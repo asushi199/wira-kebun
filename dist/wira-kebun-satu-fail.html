@@ -963,7 +963,7 @@ function update(dt) {
     for (let c = 0; c < COLS; c++) { const p = S.plants[z.r][c]; if (!p) continue; const px = OX + c * CW + CW / 2; if (z.x - px > -10 && z.x - px < 55) target = p; }
     z.eat = !!target;
     if (target) { target.hp -= d.bite * dt * (z.slow > 0 ? .5 : 1); target.hit = .1; if (target.k === 'durian') { z.hp -= 10 * dt; } }
-    else z.x -= d.spd * CW * dt * (z.slow > 0 ? .5 : 1);
+    else z.x -= d.spd * CW * dt * (z.slow > 0 ? .5 : 1) * pace(z.k, z.ph);
   }
   for (const z of S.pests.slice()) {
     if (z.hp <= 0) { S.pests.splice(S.pests.indexOf(z), 1); const y = OY + z.r * CW + CW / 2; puff(z.x, y, '#fff6c8', 9);
@@ -999,11 +999,17 @@ function gait(k, p) {
     const c = (p * .32 / TAU) % 1;
     if (c < .55) { const b = Math.sin(c / .55 * TAU * 2) * .012; return { f: 0, y: 0, rot: 0, sx: 1 - b, sy: 1 + b }; }
     if (c < .66) { const u = ease((c - .55) / .11); return { f: 0, y: 0, rot: .04 * u, sx: 1 + .07 * u, sy: 1 - .1 * u }; }
-    if (c < .9) { const u = (c - .66) / .24; return { f: 1, y: Math.sin(Math.PI * u) * 24, rot: .1 - .18 * u, sx: .96, sy: 1.06 }; }
+    if (c < .9) { const u = (c - .66) / .24; return { f: 1, y: Math.sin(Math.PI * u) * 30, rot: .1 - .18 * u, sx: .96, sy: 1.06 }; }
     const u = (c - .9) / .1, q = Math.sin(Math.PI * u); return { f: 0, y: 0, rot: -.03 * (1 - u), sx: 1 + .06 * q, sy: 1 - .08 * q };
   }
   const fast = k === 'tikus', c = p * (fast ? 1.35 : .72), s = Math.sin(c), a = Math.abs(s);
   return { f: s >= 0 ? 0 : 1, y: a * (fast ? 3.5 : 2.5), rot: (fast ? -.03 : 0) + s * (fast ? .02 : .028), sx: 1 + (1 - a) * .025, sy: 1 - (1 - a) * .035 + a * .01 };
+}
+// forward speed multiplier along the gait (average 1): the grasshopper only moves while it is in the air
+function pace(k, p) {
+  if (k !== 'belalang') return 1;
+  const c = (p * .32 / TAU) % 1;
+  return c >= .66 && c < .9 ? Math.PI / 2 / .24 * Math.sin(Math.PI * (c - .66) / .24) : 0;
 }
 function art(k, st, x, y, opts = {}) {
   const img = AI[k + '_' + st];
