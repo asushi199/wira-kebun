@@ -561,7 +561,7 @@ ${LEAF("M60 62 C48 46 52 28 66 20 C74 36 72 52 60 62Z")}
 };
 if (typeof module !== "undefined") module.exports = SPRITES;
 
-window.ART={"belalang_eat":"art/game/belalang_eat.webp","belalang_walk1":"art/game/belalang_walk1.webp","belalang_walk2":"art/game/belalang_walk2.webp","bg_kampung":"art/game/bg_kampung.webp","bg_sekolah":"art/game/bg_sekolah.webp","cili_fire":"art/game/cili_fire.webp","cili_hurt":"art/game/cili_hurt.webp","cili_idle":"art/game/cili_idle.webp","durian_fire":"art/game/durian_fire.webp","durian_hurt":"art/game/durian_hurt.webp","durian_idle":"art/game/durian_idle.webp","item_coconut":"art/game/item_coconut.webp","item_scent":"art/game/item_scent.webp","item_seed":"art/game/item_seed.webp","item_tenaga":"art/game/item_tenaga.webp","kelapa_fire":"art/game/kelapa_fire.webp","kelapa_hurt":"art/game/kelapa_hurt.webp","kelapa_idle":"art/game/kelapa_idle.webp","kumbang_eat":"art/game/kumbang_eat.webp","kumbang_walk1":"art/game/kumbang_walk1.webp","kumbang_walk2":"art/game/kumbang_walk2.webp","serai_fire":"art/game/serai_fire.webp","serai_hurt":"art/game/serai_hurt.webp","serai_idle":"art/game/serai_idle.webp","siput_eat":"art/game/siput_eat.webp","siput_walk1":"art/game/siput_walk1.webp","siput_walk2":"art/game/siput_walk2.webp","tikus_eat":"art/game/tikus_eat.webp","tikus_walk1":"art/game/tikus_walk1.webp","tikus_walk2":"art/game/tikus_walk2.webp","tile_a":"art/game/tile_a.webp","tile_b":"art/game/tile_b.webp","tile_c":"art/game/tile_c.webp","tile_d":"art/game/tile_d.webp","title_bg":"art/game/title_bg.webp"};</script>
+window.ART={"belalang_eat":"art/game/belalang_eat.webp","belalang_walk1":"art/game/belalang_walk1.webp","belalang_walk2":"art/game/belalang_walk2.webp","bg_kampung":"art/game/bg_kampung.webp","bg_sekolah":"art/game/bg_sekolah.webp","cili_fire":"art/game/cili_fire.webp","cili_hurt":"art/game/cili_hurt.webp","cili_idle":"art/game/cili_idle.webp","durian_fire":"art/game/durian_fire.webp","durian_hurt":"art/game/durian_hurt.webp","durian_idle":"art/game/durian_idle.webp","item_coconut":"art/game/item_coconut.webp","item_fx_dust":"art/game/item_fx_dust.webp","item_fx_shell":"art/game/item_fx_shell.webp","item_fx_thorn":"art/game/item_fx_thorn.webp","item_scent":"art/game/item_scent.webp","item_seed":"art/game/item_seed.webp","item_tenaga":"art/game/item_tenaga.webp","kelapa_fire":"art/game/kelapa_fire.webp","kelapa_hurt":"art/game/kelapa_hurt.webp","kelapa_idle":"art/game/kelapa_idle.webp","kumbang_eat":"art/game/kumbang_eat.webp","kumbang_walk1":"art/game/kumbang_walk1.webp","kumbang_walk2":"art/game/kumbang_walk2.webp","raja_eat":"art/game/raja_eat.webp","raja_walk1":"art/game/raja_walk1.webp","raja_walk2":"art/game/raja_walk2.webp","serai_fire":"art/game/serai_fire.webp","serai_hurt":"art/game/serai_hurt.webp","serai_idle":"art/game/serai_idle.webp","siput_eat":"art/game/siput_eat.webp","siput_walk1":"art/game/siput_walk1.webp","siput_walk2":"art/game/siput_walk2.webp","tikus_eat":"art/game/tikus_eat.webp","tikus_walk1":"art/game/tikus_walk1.webp","tikus_walk2":"art/game/tikus_walk2.webp","tile_a":"art/game/tile_a.webp","tile_b":"art/game/tile_b.webp","tile_c":"art/game/tile_c.webp","tile_d":"art/game/tile_d.webp","title_bg":"art/game/title_bg.webp"};</script>
 <script>window.CATALOG=[{"id":"en4","subject":"Bahasa Inggeris","year":4,"title":"Kosa kata: ejaan dan maksud","file":"en-y4-vocab.json","input":"text","speed":[5,20],"groupBy":"topic"},{"id":"m4","subject":"Matematik","year":4,"title":"SK 1.6 Operasi asas dalam lingkungan 100 000","file":"math-y4-1.6.json","input":"number","speed":[10,40],"groupBy":"standard","groupNames":{"1.6.1":"Tambah","1.6.2":"Tolak","1.6.3":"Tolak","1.6.4":"Darab","1.6.5":"Bahagi"}}];window.BANKS={};</script>
 <script>{
 const $ = id => document.getElementById(id);
@@ -592,7 +592,7 @@ const ok = i => i && i.complete && i.naturalWidth > 0;
 for (const k of ['cili', 'durian', 'serai', 'kelapa']) if (AI[k + '_idle']) IMG[k] = AI[k + '_idle'];
 for (const k of ['siput', 'belalang', 'kumbang', 'tikus']) if (AI[k + '_walk1']) IMG[k] = AI[k + '_walk1'];
 if (AI.item_tenaga) IMG.tenaga = AI.item_tenaga;
-const DRAWH = { cili: 96, durian: 86, serai: 106, kelapa: 104, siput: 62, belalang: 74, kumbang: 72, tikus: 64, raja: 118 };
+const DRAWH = { cili: 96, durian: 86, serai: 106, kelapa: 104, siput: 62, belalang: 74, kumbang: 72, tikus: 64, raja: 128 };
 const LOCS = ['sekolah', 'kampung'].filter(k => AI['bg_' + k]);
 let loc = LOCS[0] || '';
 
@@ -945,6 +945,7 @@ function flashMsg(m) { if (m) banner(`<small>${m}</small>`, 1.4); }
 // damage with counters; floating text shows when a hit is weak ("Tak!") or strong ("x3!")
 function dmg(z, src, amt) {
   const m = (HIT[z.k] || {})[src] ?? 1; z.hp -= amt * m; z.hit = .12;
+  if (m < 1 && src === 'seed') burst('item_fx_shell', z.x - 20, OY + z.r * CW + 40, 44);
   if (m !== 1 && S.t - z.ft > .9) { z.ft = S.t; floatText(z.x, OY + z.r * CW + 10, m < 1 ? 'Tak!' : `x${m}!`, m < 1 ? '#d8d8d8' : '#ffb347'); }
 }
 function airborne(z) {
@@ -955,6 +956,8 @@ function airborne(z) {
 
 // ---------- fx ----------
 function puff(x, y, col, n = 6) { for (let i = 0; i < n; i++) { const a = Math.random() * 6.28, s = 40 + Math.random() * 80; S.fx.push({ t: 'p', x, y, vx: Math.cos(a) * s, vy: Math.sin(a) * s - 30, life: .5 + Math.random() * .3, col, r: 4 + Math.random() * 5 }); } }
+// painted hit effect (Flow art): grows and fades
+function burst(k, x, y, size = 56) { if (S && ok(AI[k])) S.fx.push({ t: 'img', k, x, y, size, life: .45, max: .45, vy: 0 }); }
 function floatText(x, y, s, col) { if (S) S.fx.push({ t: 'txt', x, y, s, col, life: 1.1, vy: -40 }); }
 
 // ---------- waves (solo) ----------
@@ -1041,7 +1044,7 @@ function update(dt) {
     if (target) {
       target.hp -= d.bite * dt * (z.slow > 0 ? .5 : 1); target.hit = .1;
       if (target.k === 'durian') { dmg(z, 'thorn', 10 * dt); z.hit = 0;
-        if ((z.k === 'tikus' || z.k === 'raja') && z.kb <= 0) { z.kb = 1.2; dmg(z, 'thorn', 15); z.x += z.k === 'raja' ? 15 : 70; puff(z.x - 30, OY + z.r * CW + CW / 2, '#c8e06a', 5); } }
+        if ((z.k === 'tikus' || z.k === 'raja') && z.kb <= 0) { z.kb = 1.2; dmg(z, 'thorn', 15); burst('item_fx_thorn', z.x - 24, OY + z.r * CW + 45, 70); z.x += z.k === 'raja' ? 15 : 70; puff(z.x - 30, OY + z.r * CW + CW / 2, '#c8e06a', 5); } }
     }
     else z.x -= d.spd * CW * dt * (z.slow > 0 ? .5 : 1) * pace(z.k, z.ph);
     if (d.boss && (z.calls || 0) < 3 && (z.sum -= dt) <= 0) { z.sum = 9; z.calls = (z.calls || 0) + 1; z.side = -(z.side || 1); // Tikus Raja calls a rat into a lane beside it
@@ -1065,7 +1068,7 @@ function update(dt) {
       s.t += dt;
       if (s.t >= s.T) { done = true; let hit = 0, near = 0;
         for (const z of S.pests) if (z.r === s.r && Math.abs(z.x - s.tx) < 42) { if (airborne(z)) near++; else { dmg(z, 'nut', s.dmg); hit++; } }
-        if (!hit && (near || S.pests.some(z => z.r === s.r && Math.abs(z.x - s.tx) < 120))) floatText(s.tx, OY + s.r * CW + 30, 'Terlepas!', '#d8d8d8');
+        if (!hit && (near || S.pests.some(z => z.r === s.r && Math.abs(z.x - s.tx) < 120))) { floatText(s.tx, OY + s.r * CW + 30, 'Terlepas!', '#d8d8d8'); burst('item_fx_dust', s.tx, OY + s.r * CW + 62, 64); }
         puff(s.tx, OY + s.r * CW + CW / 2, '#d9f2a0', 8); }
     }
     if (done) S.shots.splice(S.shots.indexOf(s), 1);
@@ -1180,6 +1183,8 @@ function draw() {
   for (const f of S.fx) {
     ctx.globalAlpha = Math.max(0, Math.min(1, f.life * 2));
     if (f.t === 'p') { ctx.fillStyle = f.col; ctx.beginPath(); ctx.arc(f.x, f.y, f.r, 0, 7); ctx.fill(); }
+    else if (f.t === 'img') { const k = 1 - f.life / f.max, im = AI[f.k], sz = f.size * (.6 + .6 * k), w = sz * im.naturalWidth / Math.max(im.naturalWidth, im.naturalHeight), h = sz * im.naturalHeight / Math.max(im.naturalWidth, im.naturalHeight);
+      ctx.globalAlpha = Math.min(1, f.life / f.max * 2.2); ctx.drawImage(im, f.x - w / 2, f.y - h / 2, w, h); }
     else { ctx.font = '800 26px "Baloo 2",sans-serif'; ctx.textAlign = 'center'; ctx.lineWidth = 5; ctx.strokeStyle = 'rgba(0,0,0,.45)'; ctx.strokeText(f.s, f.x, f.y); ctx.fillStyle = f.col; ctx.fillText(f.s, f.x, f.y); }
     ctx.globalAlpha = 1;
   }

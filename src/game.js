@@ -27,7 +27,7 @@ const ok = i => i && i.complete && i.naturalWidth > 0;
 for (const k of ['cili', 'durian', 'serai', 'kelapa']) if (AI[k + '_idle']) IMG[k] = AI[k + '_idle'];
 for (const k of ['siput', 'belalang', 'kumbang', 'tikus']) if (AI[k + '_walk1']) IMG[k] = AI[k + '_walk1'];
 if (AI.item_tenaga) IMG.tenaga = AI.item_tenaga;
-const DRAWH = { cili: 96, durian: 86, serai: 106, kelapa: 104, siput: 62, belalang: 74, kumbang: 72, tikus: 64, raja: 118 };
+const DRAWH = { cili: 96, durian: 86, serai: 106, kelapa: 104, siput: 62, belalang: 74, kumbang: 72, tikus: 64, raja: 128 };
 const LOCS = ['sekolah', 'kampung'].filter(k => AI['bg_' + k]);
 let loc = LOCS[0] || '';
 
@@ -380,6 +380,7 @@ function flashMsg(m) { if (m) banner(`<small>${m}</small>`, 1.4); }
 // damage with counters; floating text shows when a hit is weak ("Tak!") or strong ("x3!")
 function dmg(z, src, amt) {
   const m = (HIT[z.k] || {})[src] ?? 1; z.hp -= amt * m; z.hit = .12;
+  if (m < 1 && src === 'seed') burst('item_fx_shell', z.x - 20, OY + z.r * CW + 40, 44);
   if (m !== 1 && S.t - z.ft > .9) { z.ft = S.t; floatText(z.x, OY + z.r * CW + 10, m < 1 ? 'Tak!' : `x${m}!`, m < 1 ? '#d8d8d8' : '#ffb347'); }
 }
 function airborne(z) {
@@ -390,6 +391,8 @@ function airborne(z) {
 
 // ---------- fx ----------
 function puff(x, y, col, n = 6) { for (let i = 0; i < n; i++) { const a = Math.random() * 6.28, s = 40 + Math.random() * 80; S.fx.push({ t: 'p', x, y, vx: Math.cos(a) * s, vy: Math.sin(a) * s - 30, life: .5 + Math.random() * .3, col, r: 4 + Math.random() * 5 }); } }
+// painted hit effect (Flow art): grows and fades
+function burst(k, x, y, size = 56) { if (S && ok(AI[k])) S.fx.push({ t: 'img', k, x, y, size, life: .45, max: .45, vy: 0 }); }
 function floatText(x, y, s, col) { if (S) S.fx.push({ t: 'txt', x, y, s, col, life: 1.1, vy: -40 }); }
 
 // ---------- waves (solo) ----------
@@ -476,7 +479,7 @@ function update(dt) {
     if (target) {
       target.hp -= d.bite * dt * (z.slow > 0 ? .5 : 1); target.hit = .1;
       if (target.k === 'durian') { dmg(z, 'thorn', 10 * dt); z.hit = 0;
-        if ((z.k === 'tikus' || z.k === 'raja') && z.kb <= 0) { z.kb = 1.2; dmg(z, 'thorn', 15); z.x += z.k === 'raja' ? 15 : 70; puff(z.x - 30, OY + z.r * CW + CW / 2, '#c8e06a', 5); } }
+        if ((z.k === 'tikus' || z.k === 'raja') && z.kb <= 0) { z.kb = 1.2; dmg(z, 'thorn', 15); burst('item_fx_thorn', z.x - 24, OY + z.r * CW + 45, 70); z.x += z.k === 'raja' ? 15 : 70; puff(z.x - 30, OY + z.r * CW + CW / 2, '#c8e06a', 5); } }
     }
     else z.x -= d.spd * CW * dt * (z.slow > 0 ? .5 : 1) * pace(z.k, z.ph);
     if (d.boss && (z.calls || 0) < 3 && (z.sum -= dt) <= 0) { z.sum = 9; z.calls = (z.calls || 0) + 1; z.side = -(z.side || 1); // Tikus Raja calls a rat into a lane beside it
@@ -500,7 +503,7 @@ function update(dt) {
       s.t += dt;
       if (s.t >= s.T) { done = true; let hit = 0, near = 0;
         for (const z of S.pests) if (z.r === s.r && Math.abs(z.x - s.tx) < 42) { if (airborne(z)) near++; else { dmg(z, 'nut', s.dmg); hit++; } }
-        if (!hit && (near || S.pests.some(z => z.r === s.r && Math.abs(z.x - s.tx) < 120))) floatText(s.tx, OY + s.r * CW + 30, 'Terlepas!', '#d8d8d8');
+        if (!hit && (near || S.pests.some(z => z.r === s.r && Math.abs(z.x - s.tx) < 120))) { floatText(s.tx, OY + s.r * CW + 30, 'Terlepas!', '#d8d8d8'); burst('item_fx_dust', s.tx, OY + s.r * CW + 62, 64); }
         puff(s.tx, OY + s.r * CW + CW / 2, '#d9f2a0', 8); }
     }
     if (done) S.shots.splice(S.shots.indexOf(s), 1);
@@ -615,6 +618,8 @@ function draw() {
   for (const f of S.fx) {
     ctx.globalAlpha = Math.max(0, Math.min(1, f.life * 2));
     if (f.t === 'p') { ctx.fillStyle = f.col; ctx.beginPath(); ctx.arc(f.x, f.y, f.r, 0, 7); ctx.fill(); }
+    else if (f.t === 'img') { const k = 1 - f.life / f.max, im = AI[f.k], sz = f.size * (.6 + .6 * k), w = sz * im.naturalWidth / Math.max(im.naturalWidth, im.naturalHeight), h = sz * im.naturalHeight / Math.max(im.naturalWidth, im.naturalHeight);
+      ctx.globalAlpha = Math.min(1, f.life / f.max * 2.2); ctx.drawImage(im, f.x - w / 2, f.y - h / 2, w, h); }
     else { ctx.font = '800 26px "Baloo 2",sans-serif'; ctx.textAlign = 'center'; ctx.lineWidth = 5; ctx.strokeStyle = 'rgba(0,0,0,.45)'; ctx.strokeText(f.s, f.x, f.y); ctx.fillStyle = f.col; ctx.fillText(f.s, f.x, f.y); }
     ctx.globalAlpha = 1;
   }
