@@ -83,6 +83,7 @@ button:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
 @media (min-width:900px){.side{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:start;column-gap:8px}.sideh,.keys{grid-column:1/-1}.side .cards{display:grid;grid-template-columns:repeat(2,auto)}}
 .mid{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;font-weight:800;color:var(--soil)}
 .mid .clock{font-size:28px;line-height:1}
+.sideh .gl{font-style:normal;font-weight:800;background:#0000001f;border-radius:8px;padding:0 6px;margin-left:4px}
 .overlay{position:fixed;inset:0;display:none;z-index:5;overflow:auto;background:#163a1fe6}
 .overlay.on{display:block}
 #picker{z-index:7;background:#163a1fcc;display:none;place-items:center;padding:12px}
@@ -327,7 +328,8 @@ img{object-fit:contain}
 <div id="app">
   <header id="hud">
     <h1>Wira Kebun</h1>
-    <div class="stat" id="sWave"><small>Gelombang</small><span id="vWave">1</span></div>
+    <div class="stat" id="sWave"><small>Soalan betul</small><span id="vWave">0</span></div>
+    <div class="stat" id="sTime"><small>Masa</small><span id="vTime">0:00</span></div>
     <div class="stat" id="sScore"><small>Skor</small><span id="vScore">0</span></div>
     <div class="stat lives" id="vLives"></div>
     <button class="hbtn" id="bSound" aria-label="Bunyi">Bunyi: ya</button>
@@ -349,7 +351,7 @@ img{object-fit:contain}
 
   <section id="duo" class="panel">
     <div class="side" id="sideP"></div>
-    <div class="mid"><div class="clock" id="clock">3:00</div><div class="lives" id="duoLives"></div><button class="hbtn" style="color:var(--ink);background:#0000000f" id="bPause2">Rehat</button></div>
+    <div class="mid"><div class="clock" id="clock">0:00</div><div class="lives" id="duoLives"></div><button class="hbtn" style="color:var(--ink);background:#0000000f" id="bPause2">Rehat</button></div>
     <div class="side pest" id="sideZ"></div>
   </section>
 </div>
@@ -398,7 +400,7 @@ img{object-fit:contain}
       <button class="mcard" id="mSolo"><span class="art"><img data-k="durian" class="a1" alt=""><img data-k="cili" class="a2" alt=""><img data-k="siput" class="a3" alt=""></span><span class="lbl"><b>Mod Cabaran</b><span class="tags"><i>1 pemain</i><i>Eja perkataan</i><i>Kumpul bintang</i></span></span><i class="go">Mula</i></button>
       <button class="mcard v" id="mDuo"><span class="art"><img data-k="cili" class="a1" alt=""><span class="vs">VS</span><img data-k="tikus" class="a3 flip" alt=""></span><span class="lbl"><b>Mod Berdua</b><span class="tags" id="mDuoTxt"><i>2 pemain</i><i>Satu skrin</i><i>Eja + pilih</i></span></span><i class="go">Mula</i></button>
     </div>
-    <div class="seg" id="lenOpt" role="group" aria-label="Panjang permainan"><small>Panjang permainan</small><button data-l="pendek"><b>Pendek</b><span>3 gelombang</span><span>2 minit (berdua)</span></button><button data-l="sederhana"><b>Sederhana</b><span>5 gelombang</span><span>3 minit (berdua)</span></button><button data-l="panjang"><b>Panjang</b><span>8 gelombang</span><span>5 minit (berdua)</span></button></div>
+    <div class="seg" id="lenOpt" role="group" aria-label="Panjang permainan"><small>Panjang permainan</small><button data-l="pendek"><b>Pendek</b><span>10 soalan</span><span>betul</span></button><button data-l="sederhana"><b>Sederhana</b><span>20 soalan</span><span>betul</span></button><button data-l="panjang"><b>Panjang</b><span>30 soalan</span><span>betul</span></button></div>
   </section>
 
   <div class="pnl" id="pnlHow" role="dialog" aria-modal="true" aria-labelledby="pnlHowT"><div class="board">
@@ -410,11 +412,12 @@ img{object-fit:contain}
         <li><img data-k="siput" alt=""><b>Halang perosak</b><span>Perosak masuk 3 kali, permainan tamat.</span></li>
       </ol>
       <ul>
-        <li><b>Mod Cabaran:</b> tahan semua gelombang (3, 5 atau 8) untuk menang dan dapat 1 hingga 3 bintang. Setiap gelombang lebih kuat, perkataan pun makin panjang.</li>
-        <li><b>Mod Berdua:</b> Kebun menang jika bertahan sehingga masa tamat. Perosak menang jika masuk 3 kali. Minit terakhir: tenaga x2. Kedua-dua pemain dapat skor.</li>
+        <li><b>Mod Cabaran:</b> jawab 10, 20 atau 30 soalan betul, kemudian kalahkan Tikus Raja. Lebih cepat, lebih banyak markah. Makin banyak jawapan betul, perosak makin kuat dan perkataan makin panjang.</li>
+        <li><b>Mod Berdua:</b> Kebun menang jika capai sasaran soalan dahulu. Perosak menang jika masuk 3 kali; jika Perosak capai sasaran dahulu, Tikus Raja dilepaskan. 3 soalan terakhir: tenaga x2.</li>
         <li><b>Bahasa Inggeris:</b> Mod Cabaran minta kamu mengeja perkataan. Mod Berdua (Taip + pilih) campur soalan eja dan soalan pilih maksud. Jawapan bertaip dapat lebih tenaga.</li>
-        <li>Salah tidak ditolak markah. Lihat cara kerja, kemudian cuba soalan seterusnya.</li>
-        <li><b>Cili</b> menembak biji cili. <b>Durian</b> menahan perosak dengan duri. <b>Serai</b> melambatkan perosak. <b>Kelapa</b> melontar buah yang kuat.</li>
+        <li><b>Tenaga:</b> paling banyak 200. Salah: tenaga −20 dan kombo hilang. Betul 3 kali berturut-turut: tenaga x1.5. Pokok yang sama: 3 pertama harga biasa, selepas itu +25 setiap satu.</li>
+        <li><b>Cili</b> menembak biji cili. <b>Durian</b> menahan perosak dengan duri. <b>Serai</b> melambatkan dan melukakan perosak. <b>Kelapa</b> melontar buah yang kuat.</li>
+        <li><b>Kenali perosak:</b> <b>Siput</b> bercangkerang, kalah pada serai. <b>Belalang</b> melompat pokok pertama dan elak kelapa, kalah pada cili. <b>Tikus</b> laju, kalah pada durian. <b>Kumbang</b> berkulit keras, kalah pada kelapa.</li>
         <li><b>Papan kekunci (Cabaran):</b> taip jawapan, Enter untuk hantar. Pilih tanaman 1 2 3 4 (Bahasa Inggeris) atau Q W E R (Matematik). Anak panah gerak petak, Space tanam.</li>
         <li><b>Papan kekunci (Berdua):</b> Kebun jawab A S D F, lorong W/X, tukar tanaman Q, tanam E. Perosak jawab J K L ;, lorong O/., tukar perosak P, hantar I.</li>
         <li><b>Smartboard atau tablet:</b> setiap pemain sentuh separuh skrin sendiri. Kebun menanam di 6 lajur kiri, Perosak sentuh lorong di sebelah kanan.</li>
@@ -589,7 +592,7 @@ const ok = i => i && i.complete && i.naturalWidth > 0;
 for (const k of ['cili', 'durian', 'serai', 'kelapa']) if (AI[k + '_idle']) IMG[k] = AI[k + '_idle'];
 for (const k of ['siput', 'belalang', 'kumbang', 'tikus']) if (AI[k + '_walk1']) IMG[k] = AI[k + '_walk1'];
 if (AI.item_tenaga) IMG.tenaga = AI.item_tenaga;
-const DRAWH = { cili: 96, durian: 86, serai: 106, kelapa: 104, siput: 62, belalang: 74, kumbang: 72, tikus: 64 };
+const DRAWH = { cili: 96, durian: 86, serai: 106, kelapa: 104, siput: 62, belalang: 74, kumbang: 72, tikus: 64, raja: 118 };
 const LOCS = ['sekolah', 'kampung'].filter(k => AI['bg_' + k]);
 let loc = LOCS[0] || '';
 
@@ -598,22 +601,33 @@ const PLANTS = {
   cili:   { name: 'Cili',   cost: 50,  hp: 100, key: 'Q' },
   durian: { name: 'Durian', cost: 50,  hp: 450, key: 'W' },
   serai:  { name: 'Serai',  cost: 75,  hp: 120, key: 'E' },
-  kelapa: { name: 'Kelapa', cost: 100, hp: 120, key: 'R' },
+  kelapa: { name: 'Kelapa', cost: 125, hp: 120, key: 'R' },
 };
 const PESTS = {
   siput:    { name: 'Siput',    cost: 20,  hp: 90,  spd: .20, bite: 20, pts: 10 },
   belalang: { name: 'Belalang', cost: 30,  hp: 70,  spd: .42, bite: 15, pts: 15 },
-  tikus:    { name: 'Tikus',    cost: 45,  hp: 140, spd: .28, bite: 45, pts: 20 },
-  kumbang:  { name: 'Kumbang',  cost: 60,  hp: 260, spd: .16, bite: 25, pts: 30 },
+  tikus:    { name: 'Tikus',    cost: 45,  hp: 140, spd: .46, bite: 60, pts: 20 },
+  kumbang:  { name: 'Kumbang',  cost: 60,  hp: 320, spd: .16, bite: 25, pts: 30 },
+  raja:     { name: 'Tikus Raja', cost: 0, hp: 900, spd: .20, bite: 50, pts: 250, boss: true },
 };
-const PK = Object.keys(PLANTS), ZK = Object.keys(PESTS);
+const PK = Object.keys(PLANTS), ZK = Object.keys(PESTS).filter(k => !PESTS[k].boss);
+// counters: damage multiplier by pest and source (seed = cili, nut = kelapa, scent = serai, thorn = durian)
+const HIT = { siput: { seed: .25, scent: 3 }, kumbang: { seed: .3, scent: .3, nut: 2 }, tikus: { thorn: 3 }, raja: { thorn: .5 } };
+const TIPS = {
+  siput: 'Siput datang!<small>Cangkerangnya tahan biji cili. Serai paling berkesan (x3).</small>',
+  belalang: 'Belalang datang!<small>Ia melompat melepasi pokok pertama dan buah kelapa terlepas. Guna cili!</small>',
+  tikus: 'Tikus datang!<small>Laju, kelapa selalu terlepas, gigitannya kuat. Durian berduri melantunkannya (x3)!</small>',
+  kumbang: 'Kumbang datang!<small>Kulitnya keras: cili dan serai hampir tak berkesan. Kelapa x2!</small>',
+  raja: 'Tikus Raja datang!<small>Sangat kuat dan memanggil tikus lain. Gabungkan semua tanaman!</small>',
+};
+const CAP = 200, WRONG = 20, STEP_COST = 25;
 const ROWS = 5, COLS = 9, CW = 100, OX = 90, OY = 92, W = 1060, H = 600, PCOLS = 6;
-const LB_KEY = 'wiraKebun.papan.v1', LB2_KEY = 'wiraKebun.papanBerdua.v1', LEN_KEY = 'wiraKebun.panjang';
-// game length, chosen in the menu: solo = waves to clear, duo = minutes
+const LB_KEY = 'wiraKebun.papan.v2', LB2_KEY = 'wiraKebun.papanBerdua.v2', LEN_KEY = 'wiraKebun.panjang';
+// game length, chosen in the menu: correct answers needed (solo: then beat Tikus Raja; duo: first side there)
 const LENS = {
-  pendek:    { name: 'Pendek',    waves: 3, secs: 120, step: 2 },
-  sederhana: { name: 'Sederhana', waves: 5, secs: 180, step: 1.25 },
-  panjang:   { name: 'Panjang',   waves: 8, secs: 300, step: 1 },
+  pendek:    { name: 'Pendek',    q: 10 },
+  sederhana: { name: 'Sederhana', q: 20 },
+  panjang:   { name: 'Panjang',   q: 30 },
 };
 let len = 'sederhana';
 const LEN = () => LENS[len];
@@ -711,10 +725,11 @@ function deck(solo) { const d = pool(solo).slice(); for (let i = d.length - 1; i
 function newState(mode) {
   return { mode, t: 0, plants: Array.from({ length: ROWS }, () => Array(COLS).fill(null)), pests: [], shots: [], fx: [],
     lives: 3, score: 0, wave: 0, waveQ: [], waveT: 0, nextWave: mode === 'solo' ? 20 : 0, paused: false, over: false, shake: 0,
+    goal: LEN().q, plan: null, bossDue: false, bossWave: false, bossSent: false, seen: {},
     stats: { ok: 0, all: 0 },
-    P: { e: mode === 'solo' ? 150 : 100, sel: 'cili', cd: 0, lane: 2, col: 0, deck: deck(mode === 'solo'), q: null, qt: 0, lock: 0, ok: 0, all: 0, input: '' },
-    Z: { e: 40, sel: 'siput', cd: 0, lane: 2, deck: deck(), q: null, qt: 0, lock: 0, ok: 0, all: 0 },
-    timeLeft: LEN().secs, total: LEN().secs, len, final: false, killed: 0, P2: { pts: 0 }, Z2: { pts: 0 } };
+    P: { e: mode === 'solo' ? 150 : 100, sel: 'cili', cd: 0, lane: 2, col: 0, deck: deck(mode === 'solo'), q: null, qt: 0, lock: 0, ok: 0, all: 0, input: '', streak: 0 },
+    Z: { e: 40, sel: 'siput', cd: 0, lane: 2, deck: deck(), q: null, qt: 0, lock: 0, ok: 0, all: 0, streak: 0 },
+    len, final: false, killed: 0, P2: { pts: 0 }, Z2: { pts: 0 } };
 }
 
 // ---------- questions ----------
@@ -722,7 +737,7 @@ function nextQ(side, other) {
   const solo = S.mode === 'solo';
   if (!side.deck.length) side.deck = deck(solo);
   // harder (longer) words as the game goes on; meaning and number questions are not filtered
-  const p = progress(), lo = 3 + Math.floor(p * 4), hi = p >= .85 ? 99 : lo + 2;
+  const p = progress(side), lo = 3 + Math.floor(p * 4), hi = p >= .85 ? 99 : lo + 2;
   const fits = q => q.input !== 'text' || bank().input !== 'text' || (q.answer.length >= lo && q.answer.length <= hi);
   let i = -1;
   for (let j = side.deck.length - 1; j >= 0 && j >= side.deck.length - 60; j--) { const q = side.deck[j]; if (fits(q) && !(other && other.q && q.id === other.q.id)) { i = j; break; } }
@@ -730,17 +745,27 @@ function nextQ(side, other) {
   if (other && other.q && q.id === other.q.id) { if (!side.deck.length) side.deck = deck(solo); q = side.deck.pop(); }
   side.q = q; side.qt = 0; side.input = '';
 }
-function progress() {
+// how far through the game: correct answers / goal (one side, or the side furthest along)
+function progress(side) {
   if (!S) return 0;
-  if (S.mode === 'duo') return Math.max(0, Math.min(1, 1 - S.timeLeft / S.total));
-  const N = LEN().waves; return N <= 1 ? 1 : Math.max(0, Math.min(1, (S.wave - 1) / (N - 1)));
+  const ok = side ? side.ok : S.mode === 'duo' ? Math.max(S.P.ok, S.Z.ok) : S.P.ok;
+  return Math.max(0, Math.min(1, ok / S.goal));
 }
+// energy: capped, so it can't be hoarded; a correct answer streak of 3+ gives x1.5
+function addE(side, g) { const b = side.e; side.e = Math.min(CAP, side.e + g); return side.e - b; }
+function rightAns(side, base) {
+  side.streak = (side.streak || 0) + 1;
+  const g = Math.round(base * (side.streak >= 3 ? 1.5 : 1) * (S.final ? 2 : 1));
+  return { g, got: addE(side, g), combo: side.streak >= 3 ? side.streak : 0 };
+}
+function wrongAns(side, x, y) { side.streak = 0; const lost = Math.min(side.e, WRONG); side.e -= lost; if (lost) floatText(x, y, `-${lost}`, '#ff8a7a'); return lost; }
+const mmss = t => { t = Math.max(0, Math.round(t)); return `${t / 60 | 0}:${String(t % 60).padStart(2, '0')}`; };
 const digits = s => String(s).replace(/\D/g, '');
 const fmt = s => { s = digits(s); return s.replace(/\B(?=(\d{3})+(?!\d))/g, ' '); };
 const same = (a, b) => /\d/.test(a) && !/[a-z]/i.test(a) ? digits(a) === digits(b) : String(a).trim().toLowerCase() === String(b).trim().toLowerCase();
 function gain(t, mode) {
   const [t0, span] = bank().speed;
-  if (mode === 'solo') return 25 + Math.round(25 * Math.max(0, Math.min(1, 1 - (t - t0) / span)));
+  if (mode === 'solo') return 30 + Math.round(30 * Math.max(0, Math.min(1, 1 - (t - t0) / span)));
   if (mode === 'duoT') return 30 + Math.round(20 * Math.max(0, Math.min(1, 1 - (t - 6) / 14)));
   return 20 + Math.round(20 * Math.max(0, Math.min(1, 1 - (t - 4) / 12)));
 }
@@ -778,12 +803,14 @@ function showSoloQ() {
 function submitSolo() {
   const P = S.P, q = P.q; P.all++; S.stats.all++;
   if (same(q.answer, P.input)) {
-    const g = gain(P.qt, 'solo'); P.e += g; P.ok++; S.stats.ok++; S.score += 10 + (g - 25);
-    $('soloFb').className = 'fb on ok'; $('soloFb').textContent = `Betul! +${g} tenaga`;
-    floatText(OX + 40, OY + 16, `+${g}`, '#ffe36a'); SFX.ok(); P.lock = .9; P.after = 'next';
+    const base = gain(P.qt, 'solo'), { g, got, combo } = rightAns(P, base); P.ok++; S.stats.ok++; S.score += 10 + (base - 30) + (combo ? 5 : 0);
+    $('soloFb').className = 'fb on ok'; $('soloFb').textContent = `Betul! +${got} tenaga` + (combo ? ` · Kombo x${combo}!` : '') + (got < g ? ' (tenaga penuh)' : '');
+    floatText(OX + 40, OY + 16, combo ? `Kombo x${combo}! +${got}` : `+${got}`, '#ffe36a'); SFX.ok(); P.lock = .9; P.after = 'next';
+    if (P.ok === S.goal) goalReached();
   } else {
     $('soloFb').className = 'fb on bad';
-    $('soloFb').innerHTML = `<h3>Jawapan betul: ${esc(q.answer)}</h3><div class="you">Jawapan kamu: ${esc(bank().input === 'text' ? P.input : fmt(P.input))}</div><pre>${esc(q.explanation)}</pre><button id="fbGo">Faham, teruskan (Enter)</button>`;
+    const lost = wrongAns(P, OX + 60, OY + 16);
+    $('soloFb').innerHTML = `<h3>Jawapan betul: ${esc(q.answer)}</h3><div class="you">Jawapan kamu: ${esc(bank().input === 'text' ? P.input : fmt(P.input))}${lost ? ` · tenaga −${lost}` : ''}${'\u00a0'}</div><pre>${esc(q.explanation)}</pre><button id="fbGo">Faham, teruskan (Enter)</button>`;
     $('fbGo').addEventListener('pointerdown', e => { e.preventDefault(); P.lock = .001; });
     SFX.bad(); P.lock = 12; P.after = 'next';
   }
@@ -792,8 +819,8 @@ function submitSolo() {
 // ---------- duo UI ----------
 function sideHTML(side) {
   const isP = side === 'P', defs = isP ? PLANTS : PESTS, keys = isP ? ['A', 'S', 'D', 'F'] : ['J', 'K', 'L', ';'];
-  return `<div class="sideh"><span>${isP ? 'Pasukan Kebun' : 'Pasukan Perosak'}</span><span class="en"><img alt="" src="${IMG.tenaga.src}"><b id="en${side}">0</b></span></div>
-  <div class="cards">${Object.keys(defs).map(k => cardHTML(k, defs[k], '')).join('')}</div>
+  return `<div class="sideh"><span>${isP ? 'Pasukan Kebun' : 'Pasukan Perosak'} <em class="gl" id="g${side}"></em></span><span class="en"><img alt="" src="${IMG.tenaga.src}"><b id="en${side}">0</b></span></div>
+  <div class="cards">${(isP ? PK : ZK).map(k => cardHTML(k, defs[k], '')).join('')}</div>
   <div class="mcq" id="m${side}"><div class="qtext" id="q${side}"></div><div class="dans" id="a${side}"></div>
   <div class="ansbox"><div class="opts" id="o${side}">${keys.map((k, i) => `<button data-i="${i}"><kbd>${k}</kbd><span></span></button>`).join('')}</div>
   <div class="kb" id="k${side}">${KB.map(k => `<button data-k="${k}" class="${k === 'ok' ? 'ok' : k === 'del' ? 'del' : ''}">${k === 'ok' ? 'Hantar' : k === 'del' ? '⌫' : k}</button>`).join('')}</div></div>
@@ -837,24 +864,31 @@ function duoKey(s, k) {
 function submitDuoTyped(s) {
   const side = S[s], q = side.q; side.all++;
   if (same(q.answer, side.input)) {
-    const g = gain(side.qt, 'duoT') * (S.final ? 2 : 1); side.e += g; side.ok++; S[s + '2'].pts += 10 + Math.round(g / (S.final ? 2 : 1)) - 30 + 10; $('a' + s).classList.add('right'); SFX.ok(); side.lock = .7;
-    floatText(s === 'P' ? OX + 60 : W - 120, OY + 16, `+${g}`, '#ffe36a');
+    const base = gain(side.qt, 'duoT'), { got, combo } = rightAns(side, base); side.ok++; S[s + '2'].pts += base - 10 + (combo ? 5 : 0); $('a' + s).classList.add('right'); SFX.ok(); side.lock = .7;
+    floatText(s === 'P' ? OX + 60 : W - 140, OY + 16, combo ? `Kombo x${combo}! +${got}` : `+${got}`, '#ffe36a'); duoGoal(s);
   } else {
-    $('a' + s).classList.add('wrong'); SFX.bad(); side.lock = 3.2;
+    $('a' + s).classList.add('wrong'); SFX.bad(); side.lock = 3.2; wrongAns(side, s === 'P' ? OX + 60 : W - 140, OY + 16);
     const fb = $('fb' + s); fb.className = 'fb on bad';
     fb.innerHTML = `<h3>Jawapan betul: ${esc(q.answer)}</h3><div class="you">Jawapan kamu: ${esc(side.input)}</div><pre>${esc(q.explanation)}</pre>`;
   }
   side.after = 'next';
+}
+// duo race: Kebun reaching the goal wins; Perosak reaching it first sets Tikus Raja loose
+function duoGoal(s) {
+  const side = S[s];
+  if (!S.final && side.ok >= S.goal - 3) { S.final = true; banner('Hampir tamat!<small>Jawapan betul dapat tenaga x2.</small>', 2.4); }
+  if (s === 'P' && side.ok >= S.goal) return endGame('P');
+  if (s === 'Z' && side.ok >= S.goal && !S.bossSent) { S.bossSent = true; spawnPest('raja', S.Z.lane); S.shake = .5; }
 }
 function answerDuo(s, i) {
   const side = S[s]; if (S.over || S.paused || side.lock > 0 || !side.q || side.typed) return;
   const q = side.q, btns = $('o' + s).querySelectorAll('button'); side.all++;
   const right = q.choices.findIndex(c => same(q.answer, c));
   if (i === right) {
-    const g = gain(side.qt, 'duo') * (S.final ? 2 : 1); side.e += g; side.ok++; S[s + '2'].pts += 10 + Math.round(g / (S.final ? 2 : 1)) - 20; btns[i].className = 'right'; SFX.ok(); side.lock = .7;
-    floatText(s === 'P' ? OX + 60 : W - 120, OY + 16, `+${g}`, '#ffe36a');
+    const base = gain(side.qt, 'duo'), { got, combo } = rightAns(side, base); side.ok++; S[s + '2'].pts += base - 10 + (combo ? 5 : 0); btns[i].className = 'right'; SFX.ok(); side.lock = .7;
+    floatText(s === 'P' ? OX + 60 : W - 140, OY + 16, combo ? `Kombo x${combo}! +${got}` : `+${got}`, '#ffe36a'); duoGoal(s);
   } else {
-    btns[i].className = 'wrong'; btns[right].className = 'right'; SFX.bad(); side.lock = 3.2;
+    btns[i].className = 'wrong'; btns[right].className = 'right'; SFX.bad(); side.lock = 3.2; wrongAns(side, s === 'P' ? OX + 60 : W - 140, OY + 16);
     const fb = $('fb' + s); fb.className = 'fb on bad';
     fb.innerHTML = `<h3>Jawapan betul: ${esc(q.answer)}</h3><pre>${esc(q.explanation)}</pre>`;
   }
@@ -865,28 +899,31 @@ function answerDuo(s, i) {
 function syncCards() {
   if (!S) return;
   const doSide = (root, side, defs) => root.querySelectorAll('.card').forEach(b => {
-    const k = b.dataset.k; b.classList.toggle('sel', side.sel === k); b.classList.toggle('no', side.e < defs[k].cost);
+    const k = b.dataset.k, cost = defs === PLANTS ? plantCost(k) : defs[k].cost, sp = b.querySelector('span');
+    if (sp && sp.lastChild && sp.lastChild.nodeValue !== String(cost)) sp.lastChild.nodeValue = String(cost);
+    b.classList.toggle('sel', side.sel === k); b.classList.toggle('no', side.e < cost);
     b.querySelector('.cd').style.transform = `scaleY(${Math.max(0, side.cd) / 1.2})`; });
   if (S.mode === 'solo') doSide($('soloCards'), S.P, PLANTS);
   else { doSide($('sideP'), S.P, PLANTS); doSide($('sideZ'), S.Z, PESTS); }
 }
 function syncHud() {
   const L = Math.max(0, Math.min(3, S.lives)), lv = '<i></i>'.repeat(L) + '<i class="off"></i>'.repeat(3 - L);
-  if (S.mode === 'solo') { $('vWave').textContent = `${Math.max(1, S.wave)}/${LEN().waves}`; $('vScore').textContent = S.score; $('vLives').innerHTML = lv; }
-  else { $('duoLives').innerHTML = lv; $('enP').textContent = S.P.e; $('enZ').textContent = S.Z.e;
-    const t = Math.max(0, Math.ceil(S.timeLeft)); $('clock').textContent = `${t / 60 | 0}:${String(t % 60).padStart(2, '0')}`; }
+  if (S.mode === 'solo') { $('vWave').textContent = `${Math.min(S.P.ok, S.goal)}/${S.goal}`; $('vScore').textContent = S.score; $('vLives').innerHTML = lv; $('vTime').textContent = mmss(S.t); }
+  else { $('duoLives').innerHTML = lv; $('enP').textContent = S.P.e; $('enZ').textContent = S.Z.e; $('clock').textContent = mmss(S.t);
+    $('gP').textContent = `${Math.min(S.P.ok, S.goal)}/${S.goal}`; $('gZ').textContent = `${Math.min(S.Z.ok, S.goal)}/${S.goal}`; }
 }
 let bannerT = 0;
 function banner(html, secs = 2.2) { $('banner').innerHTML = html; $('banner').classList.add('on'); bannerT = secs; }
 
 // ---------- actions ----------
+function plantCost(k) { let n = 0; if (S) for (const row of S.plants) for (const p of row) if (p && p.k === k) n++; return PLANTS[k].cost + STEP_COST * Math.max(0, n - 2); } // first 3 of a kind at base price
 function canPlant(r, c) { return r >= 0 && r < ROWS && c >= 0 && c < (S.mode === 'duo' ? PCOLS : COLS) && !S.plants[r][c]; }
 function plant(r, c) {
-  const P = S.P, d = PLANTS[P.sel];
+  const P = S.P, d = PLANTS[P.sel], cost = plantCost(P.sel);
   if (!canPlant(r, c)) return false;
-  if (P.e < d.cost) { flashMsg(P === S.P && S.mode === 'solo' ? 'Tenaga tidak cukup. Jawab soalan dulu!' : ''); return false; }
+  if (P.e < cost) { flashMsg(P === S.P && S.mode === 'solo' ? 'Tenaga tidak cukup. Jawab soalan dulu!' : ''); return false; }
   if (P.cd > 0) return false;
-  P.e -= d.cost; P.cd = 1.2;
+  P.e -= cost; P.cd = 1.2;
   S.plants[r][c] = { k: P.sel, r, c, hp: d.hp, max: d.hp, cd: .6, born: S.t, hit: 0, fire: 0 };
   puff(OX + c * CW + CW / 2, OY + r * CW + CW / 2, '#c9f27a', 8); SFX.plant(); syncCards(); return true;
 }
@@ -894,7 +931,9 @@ function firstFree(r) { for (let c = 0; c < PCOLS; c++) if (!S.plants[r][c]) ret
 function spawnPest(k, r, mult = 1) {
   const d = PESTS[k];
   if (S.mode === 'duo') mult *= 1 + .35 * progress();
-  S.pests.push({ k, r, x: OX + COLS * CW + 40, hp: d.hp * mult, max: d.hp * mult, slow: 0, hit: 0, eat: false, ph: Math.random() * 6 });
+  S.pests.push({ k, r, x: OX + COLS * CW + 40, hp: d.hp * mult, max: d.hp * mult, slow: 0, hit: 0, eat: false, ph: Math.random() * 6, kb: 0, ft: 0, sum: 5, mult });
+  if (!S.seen[k]) { S.seen[k] = 1; banner(TIPS[k], d.boss ? 3.4 : 3); }
+  else if (d.boss) banner(TIPS[k], 3);
 }
 function sendPest(r) {
   const Z = S.Z, d = PESTS[Z.sel];
@@ -903,18 +942,50 @@ function sendPest(r) {
 }
 let msgT = 0;
 function flashMsg(m) { if (m) banner(`<small>${m}</small>`, 1.4); }
+// damage with counters; floating text shows when a hit is weak ("Tak!") or strong ("x3!")
+function dmg(z, src, amt) {
+  const m = (HIT[z.k] || {})[src] ?? 1; z.hp -= amt * m; z.hit = .12;
+  if (m !== 1 && S.t - z.ft > .9) { z.ft = S.t; floatText(z.x, OY + z.r * CW + 10, m < 1 ? 'Tak!' : `x${m}!`, m < 1 ? '#d8d8d8' : '#ffb347'); }
+}
+function airborne(z) {
+  if (z.leap) return true;
+  if (z.k !== 'belalang' || z.eat) return false;
+  const c = (z.ph * .32 / TAU) % 1; return c >= .66 && c < .9;
+}
 
 // ---------- fx ----------
 function puff(x, y, col, n = 6) { for (let i = 0; i < n; i++) { const a = Math.random() * 6.28, s = 40 + Math.random() * 80; S.fx.push({ t: 'p', x, y, vx: Math.cos(a) * s, vy: Math.sin(a) * s - 30, life: .5 + Math.random() * .3, col, r: 4 + Math.random() * 5 }); } }
 function floatText(x, y, s, col) { if (S) S.fx.push({ t: 'txt', x, y, s, col, life: 1.1, vy: -40 }); }
 
 // ---------- waves (solo) ----------
+// the next wave is planned during the break so it can be shown at the right edge (preview)
+// level rises with correct answers, and slowly with waves too, so slow play also gets harder
+function planWave() {
+  const w = S.wave + 1, lv = Math.min(8, Math.max(1 + progress() * 4.5, 1 + (w - 1) * .45));
+  const unlocked = ['siput'].concat(lv >= 1.9 ? ['belalang'] : [], lv >= 2.8 ? ['tikus'] : [], lv >= 3.7 ? ['kumbang'] : []);
+  const newest = unlocked[unlocked.length - 1];
+  // 2 or 3 types per wave, always including one that has not been seen yet
+  const mix = unlocked.slice().sort(() => Math.random() - .5).slice(0, unlocked.length > 2 && Math.random() < .5 ? 3 : 2);
+  if (!S.seen[newest] && !mix.includes(newest)) mix[0] = newest;
+  const count = S.bossDue ? 4 + Math.round(S.goal / 10) : Math.round(2 + lv * 1.4), gap = S.bossDue ? 5 : Math.max(2.5, 9 - lv * .7);
+  // pests come in 2 or 3 lanes per wave, so the preview tells the player where to plant
+  const lanes = [0, 1, 2, 3, 4].sort(() => Math.random() - .5).slice(0, lv < 3 ? 2 : 3);
+  const list = [];
+  if (S.bossDue) list.push({ at: 1.5, k: 'raja', r: lanes[0] });
+  for (let i = 0; i < count; i++) list.push({ at: (S.bossDue ? 5 : 2) + i * gap + Math.random() * 1.5, k: mix[i % mix.length], r: lanes[i % lanes.length] });
+  S.plan = { lv, list, boss: S.bossDue };
+}
 function startWave() {
-  S.wave++; const N = LEN().waves, last = S.wave >= N, n = 1 + (S.wave - 1) * LEN().step, count = Math.round(n <= 1 ? 3 : 2 + n * 2) + (last ? 2 : 0), interval = Math.max(2.4, 11 - n * .9);
-  const types = ['siput'].concat(n >= 2 ? ['belalang'] : [], n >= 3 ? ['tikus'] : [], n >= 4 ? ['kumbang'] : []);
-  S.waveQ = []; S.waveT = 0; S.mult = 1 + .32 * (n - 1) + (n > 6 ? .2 * (n - 6) ** 1.5 : 0);
-  for (let i = 0; i < count; i++) S.waveQ.push({ at: 2 + i * interval + Math.random() * 2, k: types[Math.random() * types.length | 0], r: Math.random() * ROWS | 0 });
-  banner(last ? `Gelombang terakhir!<small>${count} perosak datang. Tahan dan kamu menang!</small>` : `Gelombang ${S.wave} / ${N}<small>${count} perosak datang!</small>`, 2.6); syncHud();
+  if (!S.plan || (S.bossDue && !S.plan.boss)) planWave();
+  const pl = S.plan; S.plan = null; S.wave++; S.bossWave = pl.boss;
+  S.waveQ = pl.list.sort((a, b) => a.at - b.at); S.waveT = 0; S.mult = 1 + .2 * (pl.lv - 1) + (pl.lv > 6 ? .2 * (pl.lv - 6) ** 1.5 : 0);
+  if (!pl.list.some(x => !S.seen[x.k])) banner(pl.boss ? `Serangan terakhir!<small>Kalahkan Tikus Raja untuk menang!</small>` : `Gelombang ${S.wave}<small>${pl.list.length} perosak datang!</small>`, 2.4);
+  syncHud();
+}
+function goalReached() {
+  S.bossDue = true;
+  banner(`${S.goal} soalan betul!<small>Tikus Raja sedang datang. Bersedia!</small>`, 3);
+  if (!S.waveQ.length && !S.pests.length) { planWave(); S.nextWave = Math.min(S.nextWave, 6); }
 }
 
 // ---------- update ----------
@@ -927,22 +998,21 @@ function update(dt) {
   }
   if (S.mode === 'solo') {
     if (S.wave === 0 || (!S.waveQ.length && !S.pests.length && S.nextWave > 0)) {
+      if (!S.plan) planWave();
       S.nextWave -= dt;
       if (S.wave === 0 && Math.ceil(S.nextWave) !== S._cnt) { S._cnt = Math.ceil(S.nextWave); if (S._cnt <= 5 && S._cnt > 0) banner(`${S._cnt}<small>Perosak hampir sampai!</small>`, 1); }
       if (S.nextWave <= 0) startWave();
     } else {
       S.waveT += dt;
-      while (S.waveQ.length && S.waveQ[0].at <= S.waveT) { const w = S.waveQ.shift(); spawnPest(w.k, w.r, S.mult); }
-      if (!S.waveQ.length && !S.pests.length && S.wave > 0) { S.score += 30 * S.wave; floatText(W / 2, H / 2, `Gelombang ${S.wave} selesai! +${30 * S.wave}`, '#fff'); S.nextWave = 8;
-        if (S.wave >= LEN().waves) return endGame('win'); }
+      while (S.waveQ.length && S.waveQ[0].at <= S.waveT) { const w = S.waveQ.shift(); spawnPest(w.k, w.r, w.k === 'raja' ? 1 + .1 * S.goal / 10 : S.mult); }
+      if (!S.waveQ.length && !S.pests.length && S.wave > 0) {
+        if (S.bossWave) return endGame('win');
+        S.score += 30; floatText(W / 2, H / 2, `Gelombang ${S.wave} selesai! +30`, '#fff'); S.nextWave = 7; planWave(); }
     }
-  } else {
-    S.timeLeft -= dt; if (S.timeLeft <= 0) return endGame('P');
-    if (!S.final && S.timeLeft <= 60) { S.final = true; banner('Minit terakhir!<small>Jawapan betul dapat tenaga x2. Perosak lebih kuat.</small>', 2.8); }
   }
   // slow trickle of energy so slower learners can still play
   S.trickle = (S.trickle || 0) + dt;
-  if (S.trickle >= 10) { S.trickle = 0; S.P.e += 5; if (S.mode === 'duo') S.Z.e += 5; }
+  if (S.trickle >= 10) { S.trickle = 0; addE(S.P, 10); if (S.mode === 'duo') addE(S.Z, 5); }
   // plants
   for (let r = 0; r < ROWS; r++) for (let c = 0; c < COLS; c++) {
     const p = S.plants[r][c]; if (!p) continue;
@@ -950,25 +1020,37 @@ function update(dt) {
     if (p.hit > 0) p.hit -= dt; if (p.fire > 0) p.fire -= dt; p.cd -= dt;
     const ahead = S.pests.filter(z => z.r === r && z.x > px - 20 && z.x < OX + COLS * CW + 10);
     if (p.k === 'cili' && ahead.length && p.cd <= 0) { S.shots.push({ k: 'seed', r, x: px + 30, y: py - 14, dmg: 20 }); p.cd = 1.5; p.fire = .15; }
-    if (p.k === 'kelapa' && ahead.length && p.cd <= 0) {
+    if (p.k === 'kelapa' && ahead.length && p.cd <= 0) { // aimed where the pest is now: fast or jumping pests can dodge
       const tg = ahead.reduce((a, b) => a.x < b.x ? a : b);
-      S.shots.push({ k: 'nut', r, x0: px, y0: py - 20, tg, tx: tg.x, t: 0, T: .9, dmg: 70 }); p.cd = 3.2; p.fire = .2; }
-    if (p.k === 'serai') for (const z of S.pests) if (z.r === r && z.x > px - 30 && z.x < px + 2.5 * CW) { z.slow = .3; z.hp -= 6 * dt; p.fire = .3; }
+      S.shots.push({ k: 'nut', r, x0: px, y0: py - 20, tx: tg.x, t: 0, T: .9, dmg: 70 }); p.cd = 4; p.fire = .2; }
+    if (p.k === 'serai') for (const z of S.pests) if (z.r === r && z.x > px - 30 && z.x < px + 2.5 * CW) { z.slow = .3; dmg(z, 'scent', 6 * dt); z.hit = 0; p.fire = .3; }
     if (p.hp <= 0) { S.plants[r][c] = null; puff(px, py, '#6a4224', 10); if (S.mode === 'duo') S.Z2.pts += 15; }
   }
   // pests
   for (const z of S.pests) {
     const d = PESTS[z.k]; z.ph += dt * 8; if (z.hit > 0) z.hit -= dt; if (z.slow > 0) z.slow -= dt;
+    if (z.kb > 0) z.kb -= dt;
+    if (z.leap) { // grasshopper vaulting over its first plant
+      const L = z.leap; L.t += dt; z.x = L.x0 + (L.x1 - L.x0) * Math.min(1, L.t / L.T); z.eat = false;
+      if (L.t >= L.T) z.leap = null; continue;
+    }
     let target = null;
     for (let c = 0; c < COLS; c++) { const p = S.plants[z.r][c]; if (!p) continue; const px = OX + c * CW + CW / 2; if (z.x - px > -10 && z.x - px < 55) target = p; }
+    if (target && z.k === 'belalang' && !z.jumped) { z.jumped = true; const px = OX + target.c * CW + CW / 2; z.leap = { t: 0, T: .75, x0: z.x, x1: px - 64 }; SFX.pop(); continue; }
     z.eat = !!target;
-    if (target) { target.hp -= d.bite * dt * (z.slow > 0 ? .5 : 1); target.hit = .1; if (target.k === 'durian') { z.hp -= 10 * dt; } }
+    if (target) {
+      target.hp -= d.bite * dt * (z.slow > 0 ? .5 : 1); target.hit = .1;
+      if (target.k === 'durian') { dmg(z, 'thorn', 10 * dt); z.hit = 0;
+        if ((z.k === 'tikus' || z.k === 'raja') && z.kb <= 0) { z.kb = 1.2; dmg(z, 'thorn', 15); z.x += z.k === 'raja' ? 15 : 70; puff(z.x - 30, OY + z.r * CW + CW / 2, '#c8e06a', 5); } }
+    }
     else z.x -= d.spd * CW * dt * (z.slow > 0 ? .5 : 1) * pace(z.k, z.ph);
+    if (d.boss && (z.calls || 0) < 3 && (z.sum -= dt) <= 0) { z.sum = 9; z.calls = (z.calls || 0) + 1; z.side = -(z.side || 1); // Tikus Raja calls a rat into a lane beside it
+      for (const rr of [z.r + z.side < 0 || z.r + z.side >= ROWS ? z.r - z.side : z.r + z.side]) { spawnPest('tikus', rr, Math.max(1, (S.mult || 1) * .7)); S.pests[S.pests.length - 1].x = Math.min(z.x + 40, OX + COLS * CW + 40); } }
   }
   for (const z of S.pests.slice()) {
     if (z.hp <= 0) { S.pests.splice(S.pests.indexOf(z), 1); const y = OY + z.r * CW + CW / 2; puff(z.x, y, '#fff6c8', 9);
       S.killed++; if (S.mode === 'solo') { S.score += PESTS[z.k].pts; floatText(z.x, y - 40, `+${PESTS[z.k].pts}`, '#fff'); } else S.P2.pts += PESTS[z.k].pts; SFX.pop(); }
-    else if (z.x < OX - 20) { S.pests.splice(S.pests.indexOf(z), 1); S.lives--; if (S.mode === 'duo') S.Z2.pts += 100; S.shake = .4; SFX.lose(); banner('<small>Perosak masuk ke kebun!</small>', 1.4);
+    else if (z.x < OX - 20) { S.pests.splice(S.pests.indexOf(z), 1); S.lives -= PESTS[z.k].boss ? 2 : 1; if (S.mode === 'duo') S.Z2.pts += 100; S.shake = .4; SFX.lose(); banner('<small>Perosak masuk ke kebun!</small>', 1.4);
       if (S.lives <= 0) return endGame('Z'); }
   }
   // shots
@@ -977,11 +1059,14 @@ function update(dt) {
     if (s.k === 'seed') {
       s.x += 420 * dt;
       const z = S.pests.find(z => z.r === s.r && Math.abs(z.x - s.x) < 30);
-      if (z) { z.hp -= s.dmg; z.hit = .12; done = true; puff(s.x, s.y, '#ff6a4d', 3); }
+      if (z) { dmg(z, 'seed', s.dmg); done = true; puff(s.x, s.y, (HIT[z.k] || {}).seed < 1 ? '#cfcfcf' : '#ff6a4d', 3); }
       if (s.x > W) done = true;
     } else {
-      s.t += dt; if (S.pests.includes(s.tg)) s.tx = s.tg.x;
-      if (s.t >= s.T) { done = true; for (const z of S.pests) if (z.r === s.r && Math.abs(z.x - s.tx) < 45) { z.hp -= s.dmg; z.hit = .15; } puff(s.tx, OY + s.r * CW + CW / 2, '#d9f2a0', 8); }
+      s.t += dt;
+      if (s.t >= s.T) { done = true; let hit = 0, near = 0;
+        for (const z of S.pests) if (z.r === s.r && Math.abs(z.x - s.tx) < 42) { if (airborne(z)) near++; else { dmg(z, 'nut', s.dmg); hit++; } }
+        if (!hit && (near || S.pests.some(z => z.r === s.r && Math.abs(z.x - s.tx) < 120))) floatText(s.tx, OY + s.r * CW + 30, 'Terlepas!', '#d8d8d8');
+        puff(s.tx, OY + s.r * CW + CW / 2, '#d9f2a0', 8); }
     }
     if (done) S.shots.splice(S.shots.indexOf(s), 1);
   }
@@ -1052,7 +1137,7 @@ function draw() {
   if (!S.over) {
     let c = S.mode === 'solo' ? P.col : firstFree(P.lane);
     if (c >= 0) {
-      const ok = canPlant(P.lane, c) && P.e >= PLANTS[P.sel].cost;
+      const ok = canPlant(P.lane, c) && P.e >= plantCost(P.sel);
       ctx.strokeStyle = ok ? '#fff' : 'rgba(255,255,255,.35)'; ctx.lineWidth = 4; ctx.setLineDash([12, 8]);
       roundRect(ctx, OX + c * CW + 6, OY + P.lane * CW + 10, CW - 12, CW - 18, 14); ctx.stroke(); ctx.setLineDash([]);
       if (ok) { ctx.globalAlpha = .45; art(P.sel, 'idle', OX + c * CW + CW / 2, OY + P.lane * CW + CW - 6); ctx.globalAlpha = 1; }
@@ -1074,11 +1159,15 @@ function draw() {
     }
     for (const z of S.pests) {
       if (z.r !== r) continue;
-      const g = z.eat ? { f: 2, y: 0, rot: Math.sin(z.ph * 1.6) * .06, sx: 1 + Math.max(0, Math.sin(z.ph * 1.6)) * .04, sy: 1 - Math.max(0, Math.sin(z.ph * 1.6)) * .05 } : gait(z.k, z.ph);
-      shadow(z.x, by - 4, 30 * (1 - Math.min(.4, g.y / 60)));
-      art(z.k, ['walk1', 'walk2', 'eat'][g.f], z.x, by - g.y, { rot: g.rot, sx: g.sx, sy: g.sy, flash: z.hit > 0 });
-      if (z.slow > 0) { ctx.fillStyle = 'rgba(180,240,220,.8)'; ctx.font = '700 16px "Baloo 2"'; ctx.fillText('~', z.x, by - 90); }
-      if (z.hp < z.max) bar(z.x, by - 92, z.hp / z.max, '#ff6a4d');
+      const L = z.leap, u = L ? Math.min(1, L.t / L.T) : 0;
+      const g = L ? { f: 1, y: Math.sin(Math.PI * u) * 62, rot: .12 - .26 * u, sx: .95, sy: 1.07 }
+        : z.eat ? { f: 2, y: 0, rot: Math.sin(z.ph * 1.6) * .06, sx: 1 + Math.max(0, Math.sin(z.ph * 1.6)) * .04, sy: 1 - Math.max(0, Math.sin(z.ph * 1.6)) * .05 } : gait(z.k, z.ph);
+      const boss = PESTS[z.k].boss, ak = boss && !AI.raja_walk1 ? 'tikus' : z.k, sc = boss && ak === 'tikus' ? 1.85 : 1, top = by - (boss ? 150 : 92);
+      shadow(z.x, by - 4, 30 * sc * (1 - Math.min(.4, g.y / 60)));
+      art(ak, ['walk1', 'walk2', 'eat'][g.f], z.x, by - g.y, { rot: g.rot, sx: g.sx, sy: g.sy, flash: z.hit > 0, s: sc });
+      if (boss && ak === 'tikus') crown(z.x + 4, by - g.y - 118);
+      if (z.slow > 0) { ctx.fillStyle = 'rgba(180,240,220,.8)'; ctx.font = '700 16px "Baloo 2"'; ctx.fillText('~', z.x, top + 2); }
+      if (z.hp < z.max || boss) bar(z.x, top, z.hp / z.max, boss ? '#ff3b3b' : '#ff6a4d', boss ? 1.8 : 1);
     }
   }
   for (const s of S.shots) {
@@ -1096,13 +1185,45 @@ function draw() {
   }
   // solo energy badge on field
   if (S.mode === 'solo') {
-    ctx.fillStyle = 'rgba(22,58,31,.85)'; roundRect(ctx, OX + 4, 2, 150, 26, 13); ctx.fill();
+    const full = S.P.e >= CAP;
+    const et = full ? `${S.P.e} PENUH, tanam!` : `${S.P.e}/${CAP} tenaga`;
+    ctx.font = '800 20px "Baloo 2",sans-serif'; ctx.textAlign = 'left'; const ew = ctx.measureText(et).width + 46;
+    ctx.fillStyle = full ? 'rgba(150,40,20,.9)' : 'rgba(22,58,31,.85)'; roundRect(ctx, OX + 4, 2, ew, 26, 13); ctx.fill();
     if (IMG.tenaga.complete) ctx.drawImage(IMG.tenaga, OX + 12, 4, 16, 22);
-    ctx.fillStyle = '#ffe36a'; ctx.font = '800 20px "Baloo 2",sans-serif'; ctx.textAlign = 'left'; ctx.fillText(`${S.P.e} tenaga`, OX + 36, 22);
+    ctx.fillStyle = '#ffe36a'; ctx.fillText(et, OX + 36, 22);
+    if (S.P.streak >= 3) { const kt = `Kombo x${S.P.streak}`, kw = ctx.measureText(kt).width + 20;
+      ctx.fillStyle = 'rgba(120,60,0,.85)'; roundRect(ctx, OX + ew + 10, 2, kw, 26, 13); ctx.fill(); ctx.fillStyle = '#ffd27a'; ctx.fillText(kt, OX + ew + 20, 22); }
+    preview();
   }
   ctx.restore();
 }
-function bar(x, y, f, col) { ctx.fillStyle = 'rgba(0,0,0,.45)'; roundRect(ctx, x - 26, y, 52, 7, 3); ctx.fill(); ctx.fillStyle = col; roundRect(ctx, x - 26, y, 52 * Math.max(0, f), 7, 3); ctx.fill(); }
+function bar(x, y, f, col, k = 1) { const w = 52 * k, h = 7 * (k > 1 ? 1.4 : 1); ctx.fillStyle = 'rgba(0,0,0,.45)'; roundRect(ctx, x - w / 2, y, w, h, 3); ctx.fill(); ctx.fillStyle = col; roundRect(ctx, x - w / 2, y, w * Math.max(0, f), h, 3); ctx.fill(); }
+function crown(x, y) {
+  ctx.save(); ctx.translate(x, y); ctx.fillStyle = '#ffcc33'; ctx.strokeStyle = '#8a5a00'; ctx.lineWidth = 3;
+  ctx.beginPath(); ctx.moveTo(-22, 14); ctx.lineTo(-24, -6); ctx.lineTo(-12, 4); ctx.lineTo(0, -12); ctx.lineTo(12, 4); ctx.lineTo(24, -6); ctx.lineTo(22, 14); ctx.closePath(); ctx.fill(); ctx.stroke();
+  ctx.fillStyle = '#e0303a'; ctx.beginPath(); ctx.arc(0, 4, 4, 0, 7); ctx.fill(); ctx.restore();
+}
+// right-edge preview: which pests are still to come in each lane
+function preview() {
+  const list = S.waveQ.length ? S.waveQ : S.plan ? S.plan.list : [];
+  if (!list.length) return;
+  const by = {};
+  for (const w of list) ((by[w.r] = by[w.r] || {})[w.k] = (by[w.r][w.k] || 0) + 1);
+  const x0 = OX + COLS * CW + 4;
+  ctx.fillStyle = 'rgba(40,20,10,.55)'; roundRect(ctx, x0, OY - 30, W - x0 - 2, 24, 8); ctx.fill();
+  ctx.fillStyle = '#fff'; ctx.font = '800 13px "Baloo 2",sans-serif'; ctx.textAlign = 'center';
+  ctx.fillText(S.waveQ.length ? 'Datang' : 'Seterusnya', (x0 + W) / 2, OY - 13);
+  for (const r in by) {
+    const ks = Object.keys(by[r]), y0 = OY + r * CW + CW / 2 - (ks.length - 1) * 19;
+    ks.forEach((k, j) => {
+      const y = y0 + j * 38, img = AI[(PESTS[k].boss && !AI.raja_walk1 ? 'tikus' : k) + '_walk1'];
+      ctx.fillStyle = PESTS[k].boss ? 'rgba(200,30,30,.75)' : 'rgba(40,20,10,.55)'; roundRect(ctx, x0 + 2, y - 18, W - x0 - 6, 36, 10); ctx.fill();
+      if (ok(img)) { const h = 30, w = img.naturalWidth / img.naturalHeight * h; ctx.drawImage(img, x0 + 6, y - h / 2, Math.min(w, 40), h); }
+      ctx.fillStyle = '#fff'; ctx.font = '800 15px "Baloo 2",sans-serif'; ctx.textAlign = 'right'; ctx.fillText('×' + by[r][k], W - 8, y + 6);
+    });
+  }
+  ctx.textAlign = 'left';
+}
 
 // ---------- loop ----------
 function loop(ts) {
@@ -1164,10 +1285,10 @@ function start(mode) {
   if (LOCS.length) { loc = LOCS[(LOCS.indexOf(loc) + 1) % LOCS.length]; drawBg(); }
   $('menu').classList.remove('on'); $('over').classList.remove('on'); $('pauseO').classList.remove('on');
   $('solo').classList.toggle('on', mode === 'solo'); $('duo').classList.toggle('on', mode === 'duo'); $('app').classList.toggle('duoOn', mode === 'duo');
-  for (const id of ['sWave', 'sScore', 'vLives']) $(id).style.display = mode === 'solo' ? '' : 'none';
+  for (const id of ['sWave', 'sScore', 'vLives', 'sTime']) $(id).style.display = mode === 'solo' ? '' : 'none';
   $('rot').classList.toggle('need', mode === 'duo');
-  if (mode === 'solo') { buildSolo(); nextQ(S.P); showSoloQ(); banner(`Tahan ${LEN().waves} gelombang untuk menang!<small>Jawab soalan untuk dapat tenaga, kemudian tanam. Perosak datang dalam 20 saat.</small>`, 4); }
-  else { S.P.sel = 'cili'; buildDuo(); nextQ(S.P); nextQ(S.Z, S.P); showDuoQ('P'); showDuoQ('Z'); banner(`Mula!<small>Kebun bertahan ${S.total / 60} minit untuk menang. Perosak perlu masuk 3 kali.</small>`, 2.8); }
+  if (mode === 'solo') { buildSolo(); nextQ(S.P); showSoloQ(); banner(`Jawab ${S.goal} soalan betul, kemudian kalahkan Tikus Raja!<small>Lihat perosak yang akan datang di tepi kanan, pilih tanaman yang sesuai. Perosak datang dalam 20 saat.</small>`, 4.5); }
+  else { S.P.sel = 'cili'; buildDuo(); nextQ(S.P); nextQ(S.Z, S.P); showDuoQ('P'); showDuoQ('Z'); banner(`Mula!<small>Kebun menang jika jawab ${S.goal} soalan betul dahulu. Perosak menang jika masuk 3 kali, dan dapat Tikus Raja jika capai ${S.goal} dahulu.</small>`, 3.4); }
   requestAnimationFrame(fit); syncHud(); syncCards(); beep(0, .01);
 }
 function togglePause() { if (!S || S.over) return; S.paused = !S.paused; $('pauseO').classList.toggle('on', S.paused); }
@@ -1178,7 +1299,7 @@ function endGame(winner) {
     if (winner === 'P') S.P2.pts += 200 + 50 * S.lives; else S.Z2.pts += 200;
     const sp = S.P2.pts, sz = S.Z2.pts;
     box.innerHTML = `<h2>${winner === 'P' ? 'Pasukan Kebun menang!' : 'Pasukan Perosak menang!'}</h2>
-      <p>${winner === 'P' ? `Kebun bertahan ${S.total / 60} minit.` : 'Perosak berjaya masuk ke kebun 3 kali.'} Permainan ${lenName.toLowerCase()}.</p>
+      <p>${winner === 'P' ? `Kebun jawab ${S.goal} soalan betul dahulu dalam ${mmss(S.t)}.` : 'Perosak berjaya masuk ke kebun 3 kali.'} Permainan ${lenName.toLowerCase()}.</p>
       <div class="big"><div><small>Skor Kebun</small><b>${sp}</b><small>Betul ${P.ok}/${P.all} (${pct(P)}%)</small></div><div><small>Skor Perosak</small><b>${sz}</b><small>Betul ${Z.ok}/${Z.all} (${pct(Z)}%)</small></div></div>
       <form class="form" id="lbForm"><input id="fP" maxlength="24" placeholder="Nama pemain Kebun"><input id="fZ" maxlength="24" placeholder="Nama pemain Perosak"><input id="fSekolah" maxlength="40" placeholder="Sekolah" value="${esc(saved.sekolah)}"><button class="btn">Simpan skor</button></form>
       <div id="lbHere"></div>
@@ -1186,24 +1307,25 @@ function endGame(winner) {
     $('lbForm').addEventListener('submit', ev => { ev.preventDefault();
       const sek = $('fSekolah').value.trim(), d = new Date().toLocaleDateString('ms-MY'), lb = store.get(LB2_KEY, []);
       saved.sekolah = sek;
-      const row = (nama, pasukan, skor, s, menang) => ({ nama: nama || pasukan, pasukan, skor, menang, betul: s.ok, soalan: s.all, sekolah: sek, panjang: len, subjek: bank().name, tarikh: d });
+      const row = (nama, pasukan, skor, s, menang) => ({ nama: nama || pasukan, pasukan, skor, menang, betul: s.ok, soalan: s.all, masa: Math.round(S.t), sekolah: sek, panjang: len, subjek: bank().name, tarikh: d });
       lb.push(row($('fP').value.trim(), 'Kebun', sp, P, winner === 'P'), row($('fZ').value.trim(), 'Perosak', sz, Z, winner !== 'P'));
       lb.sort((a, b) => b.skor - a.skor); store.set(LB2_KEY, lb.slice(0, 50)); _set('wiraKebun.pemain', saved);
       $('lbForm').remove(); $('lbHere').innerHTML = lbTable2(len); });
   } else {
     const won = winner === 'win', acc = S.stats.all ? Math.round(S.stats.ok / S.stats.all * 100) : 0;
-    let bonus = 0, stars = 0;
-    if (won) { stars = S.lives >= 3 ? 3 : S.lives === 2 ? 2 : 1; bonus = 100 * S.lives + 2 * acc; S.score += bonus; }
+    let bonus = 0, tb = 0, stars = 0;
+    // faster finish = more points: par is 30 s per question
+    if (won) { stars = S.lives >= 3 && acc >= 80 ? 3 : S.lives >= 2 ? 2 : 1; tb = Math.max(0, Math.round((S.goal * 30 - S.t) * 2)); bonus = 100 * S.lives + 2 * acc + tb; S.score += bonus; }
     const star = n => '<span class="stars">' + '★'.repeat(n) + '<i>' + '★'.repeat(3 - n) + '</i></span>';
     box.innerHTML = `<h2>${won ? 'Tahniah! Kebun selamat!' : 'Kebun telah ditawan!'}</h2>
-      ${won ? star(stars) + `<p>Kamu tahan ${S.wave} gelombang (permainan ${lenName.toLowerCase()}). Bonus nyawa dan ketepatan: +${bonus}</p>` : `<p>Perosak masuk 3 kali pada gelombang ${S.wave} / ${LEN().waves}. Cuba lagi!</p>`}
-      <div class="big"><div><small>Skor</small><b>${S.score}</b></div><div><small>Gelombang</small><b>${S.wave}/${LEN().waves}</b></div><div><small>Jawapan betul</small><b>${S.stats.ok}/${S.stats.all}</b><small>${acc}%</small></div></div>
+      ${won ? star(stars) + `<p>Kamu kalahkan Tikus Raja dalam ${mmss(S.t)} (permainan ${lenName.toLowerCase()}). Bonus nyawa, ketepatan dan masa: +${bonus}</p>` : `<p>Perosak masuk 3 kali selepas ${Math.min(S.P.ok, S.goal)} / ${S.goal} soalan betul. Cuba lagi!</p>`}
+      <div class="big"><div><small>Skor</small><b>${S.score}</b></div><div><small>Masa</small><b>${mmss(S.t)}</b></div><div><small>Jawapan betul</small><b>${S.stats.ok}/${S.stats.all}</b><small>${acc}%</small></div></div>
       <form class="form" id="lbForm"><input id="fNama" maxlength="24" placeholder="Nama" required value="${esc(saved.nama)}"><input id="fKelas" maxlength="16" placeholder="Kelas (cth 4 Bestari)" value="${esc(saved.kelas)}"><input id="fSekolah" maxlength="40" placeholder="Sekolah" value="${esc(saved.sekolah)}"><button class="btn">Simpan skor</button></form>
       <div id="lbHere"></div>
       <div class="row"><button class="btn alt" id="again">Main lagi</button><button class="btn alt" id="toMenu">Menu utama</button></div>`;
     $('lbForm').addEventListener('submit', ev => { ev.preventDefault();
       saved = { nama: $('fNama').value.trim(), kelas: $('fKelas').value.trim(), sekolah: $('fSekolah').value.trim() };
-      const lb = store.get(LB_KEY, []); lb.push({ ...saved, skor: S.score, gelombang: S.wave, menang: won, bintang: stars, panjang: len, betul: S.stats.ok, soalan: S.stats.all, subjek: bank().name, topik: topic, tarikh: new Date().toLocaleDateString('ms-MY') });
+      const lb = store.get(LB_KEY, []); lb.push({ ...saved, skor: S.score, masa: Math.round(S.t), menang: won, bintang: stars, panjang: len, betul: S.stats.ok, soalan: S.stats.all, subjek: bank().name, topik: topic, tarikh: new Date().toLocaleDateString('ms-MY') });
       lb.sort((a, b) => b.skor - a.skor); store.set(LB_KEY, lb.slice(0, 100)); $('lbForm').remove(); $('lbHere').innerHTML = lbTable(len); });
   }
   $('over').classList.add('on');
@@ -1214,14 +1336,14 @@ const lenOf = x => x.panjang || 'sederhana';
 function lbTable(l = len) {
   const lb = store.get(LB_KEY, []).filter(x => lenOf(x) === l);
   if (!lb.length) return `<p class="note">Belum ada skor untuk permainan ${LENS[l].name.toLowerCase()}. Main Mod Cabaran untuk masuk papan markah.</p>`;
-  return `<table><thead><tr><th>#</th><th>Nama</th><th>Kelas</th><th>Skor</th><th>Gel.</th><th>Betul</th></tr></thead><tbody>${
-    lb.slice(0, 10).map((x, i) => `<tr><td>${i + 1}</td><td>${esc(x.nama)}${x.bintang ? ' <span class="stars sm">' + '★'.repeat(+x.bintang || 0) + '</span>' : ''}<br><small>${esc([x.sekolah, x.subjek].filter(Boolean).join(' · '))}</small></td><td>${esc(x.kelas)}</td><td><b>${+x.skor || 0}</b></td><td>${+x.gelombang || 0}</td><td>${+x.betul || 0}/${+x.soalan || 0}</td></tr>`).join('')}</tbody></table>`;
+  return `<table><thead><tr><th>#</th><th>Nama</th><th>Kelas</th><th>Skor</th><th>Masa</th><th>Betul</th></tr></thead><tbody>${
+    lb.slice(0, 10).map((x, i) => `<tr><td>${i + 1}</td><td>${esc(x.nama)}${x.bintang ? ' <span class="stars sm">' + '★'.repeat(+x.bintang || 0) + '</span>' : ''}<br><small>${esc([x.sekolah, x.subjek].filter(Boolean).join(' · '))}</small></td><td>${esc(x.kelas)}</td><td><b>${+x.skor || 0}</b></td><td>${x.menang ? mmss(+x.masa || 0) : '–'}</td><td>${+x.betul || 0}/${+x.soalan || 0}</td></tr>`).join('')}</tbody></table>`;
 }
 function lbTable2(l = len) {
   const lb = store.get(LB2_KEY, []).filter(x => lenOf(x) === l);
   if (!lb.length) return `<p class="note">Belum ada skor Mod Berdua untuk permainan ${LENS[l].name.toLowerCase()}.</p>`;
-  return `<table><thead><tr><th>#</th><th>Nama</th><th>Pasukan</th><th>Skor</th><th>Betul</th></tr></thead><tbody>${
-    lb.slice(0, 10).map((x, i) => `<tr><td>${i + 1}</td><td>${esc(x.nama)}${x.menang ? ' 🏆' : ''}<br><small>${esc([x.sekolah, x.subjek].filter(Boolean).join(' · '))}</small></td><td>${esc(x.pasukan)}</td><td><b>${+x.skor || 0}</b></td><td>${+x.betul || 0}/${+x.soalan || 0}</td></tr>`).join('')}</tbody></table>`;
+  return `<table><thead><tr><th>#</th><th>Nama</th><th>Pasukan</th><th>Skor</th><th>Masa</th><th>Betul</th></tr></thead><tbody>${
+    lb.slice(0, 10).map((x, i) => `<tr><td>${i + 1}</td><td>${esc(x.nama)}${x.menang ? ' 🏆' : ''}<br><small>${esc([x.sekolah, x.subjek].filter(Boolean).join(' · '))}</small></td><td>${esc(x.pasukan)}</td><td><b>${+x.skor || 0}</b></td><td>${mmss(+x.masa || 0)}</td><td>${+x.betul || 0}/${+x.soalan || 0}</td></tr>`).join('')}</tbody></table>`;
 }
 let lbView = 'solo';
 function lbBoth() {
