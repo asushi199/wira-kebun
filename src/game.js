@@ -55,7 +55,7 @@ const TIPS = {
   kumbang: 'Kumbang datang!<small>Kulitnya keras: cili dan serai hampir tak berkesan. Kelapa x2!</small>',
   raja: 'Tikus Raja datang!<small>Sangat kuat dan memanggil tikus lain. Gabungkan semua tanaman!</small>',
 };
-const CAP = 200, WRONG = 20, STEP_COST = 25;
+const CAP = 300, WRONG = 20, STEP_COST = 25;
 const COUNTER = { siput: 'serai', belalang: 'cili', tikus: 'durian', kumbang: 'kelapa' }; // what each pest is weak to (bubble over its head)
 const ROWS = 5, COLS = 9, CW = 100, OX = 90, OY = 92, W = 1060, H = 600, PCOLS = 6;
 const LB_KEY = 'wiraKebun.papan.v2', LB2_KEY = 'wiraKebun.papanBerdua.v2', LEN_KEY = 'wiraKebun.panjang';
@@ -356,7 +356,7 @@ let bannerT = 0;
 function banner(html, secs = 2.2) { $('banner').innerHTML = html; $('banner').classList.add('on'); bannerT = secs; }
 
 // ---------- actions ----------
-function plantCost(k) { let n = 0; if (S) for (const row of S.plants) for (const p of row) if (p && p.k === k) n++; return Math.min(CAP, PLANTS[k].cost + STEP_COST * Math.max(0, n - 2)); } // first 3 of a kind at base price; never above the energy cap
+function plantCost(k) { let n = 0; if (S) for (const row of S.plants) for (const p of row) if (p && p.k === k) n++; return Math.min(CAP, PLANTS[k].cost + STEP_COST * Math.max(0, n - 4)); } // first 5 of a kind (one per row) at base price; never above the energy cap
 function canPlant(r, c) { return r >= 0 && r < ROWS && c >= 0 && c < (S.mode === 'duo' ? PCOLS : COLS) && !S.plants[r][c]; }
 // selecting the trowel remembers the plant, so after one uproot the plant card comes back
 function pick(side, k) { if (k === 'cabut' && side.sel === 'cabut') k = side.lastSel || 'cili'; if (k !== 'cabut' && PLANTS[k]) side.lastSel = k; side.sel = k; }
